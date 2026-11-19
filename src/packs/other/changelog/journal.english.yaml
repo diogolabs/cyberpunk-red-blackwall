@@ -1,0 +1,5521 @@
+_id: 8GlPKxl1B2GGrKH2
+_key: '!journal!8GlPKxl1B2GGrKH2'
+name: Changelog English
+pages:
+  - sort: 92400
+    name: v0.92.4
+    type: text
+    _id: aLVM2iFnCJ2GdZZY
+    _key: '!journal.pages!8GlPKxl1B2GGrKH2.aLVM2iFnCJ2GdZZY'
+    title:
+      show: true
+    image: {}
+    text:
+      format: 1
+      content: >
+        <h3>Action Needed</h3>
+
+        <h3>Bug Fixes</h3>
+
+        <ul>
+
+        <li>Add the Medtech&#39;s <code>Medical Tech Skill</code> &amp;
+        <code>Surgery Skill</code> to the list of available Role Abilities when
+        configuring Active Effects</li>
+
+        <li>Restore <code>Medical Tech (Cryosystem Operation)</code> role
+        ability to Medtech role item in the Core compendium.</li>
+
+        </ul>
+
+        <h3>New Features</h3>
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    system: {}
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: 13
+      createdTime: 1795058286660
+      lastModifiedBy: 00CPRBBuildBot00
+      modifiedTime: 1795058286660
+      systemVersion: 0.1.0
+  - sort: 92300
+    name: v0.92.3
+    type: text
+    _id: 0EIpluJPaLlyhdpu
+    _key: '!journal.pages!8GlPKxl1B2GGrKH2.0EIpluJPaLlyhdpu'
+    title:
+      show: true
+    image: {}
+    text:
+      format: 1
+      content: >
+        <h3>Action Needed</h3>
+
+        <ul>
+
+        <li>Actors with the <code>Medtech</code> role should review their rank
+        abilities and correct any errors<ul>
+
+        <li>Rank allocation follows the same process as described on page 149 of
+        the Core Rule Book</li>
+
+        <li>Allocate one point to Medical Tech Skills for each point allocated
+        to Medical Tech (Cryosystem) &amp; Medical Tech (Pharmaceuticals)</li>
+
+        <li>Allocate two points to Surgery Skill for each point allocated to
+        Surgery</li>
+
+        </ul>
+
+        </li>
+
+        </ul>
+
+        <h3>Bug Fixes</h3>
+
+        <ul>
+
+        <li>Fix bonus damage from <code>Spot Weakness</code> not being included
+        in damage calculations for autofire attacks</li>
+
+        <li>Fix location of upgrade element for equipped armor</li>
+
+        <li>Fixed error where users were incorrectly notified to check their
+        role abilities after allocating ranks for the Medtech Role</li>
+
+        <li>Fix damage calculations to include upgrades for armors</li>
+
+        <li>Update popup weapon cyberware details and register them as
+        <code>concealable</code></li>
+
+        <li>Fix mook crit injuries from not appearing in chat when rolled</li>
+
+        <li>Prevent net combat from dealing critical damage</li>
+
+        <li>Crit injuries rolled on mook sheets now appear in chat properly</li>
+
+        <li>Added <code>Medical Tech Skill</code> &amp; <code>Surgery
+        Skill</code> to Medetech role abilities.<ul>
+
+        <li>Medtech role abilities should no longer notify users to <code>Check
+        your role rank abilities, they don’t look right, Choomba”</code> when
+        correctly allocating rank points.</li>
+
+        <li>Rank allocation follows the same process as described on page 149 of
+        the Core Rule Book. Allocate one point to <code>Medical Tech
+        Skills</code> For each point allocated to <code>Medical Tech
+        (Cryosystem)</code> &amp; <code>Medical Tech (Pharmaceuticals)</code>
+        and allocate two points to <code>Surgery Skill</code> for each point
+        allocated to <code>Surgery</code>.</li>
+
+        </ul>
+
+        </li>
+
+        </ul>
+
+        <h3>New Features</h3>
+
+        <ul>
+
+        <li>Actors created as &quot;Mooks&quot; will now use the mook sheet
+        layout by default. Mooks may still be configured to use the character
+        sheet layout as before.</li>
+
+        <li>Reformat chatcards to make the expanded damage roll calculations
+        easier to read</li>
+
+        </ul>
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    system: {}
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: 13
+      createdTime: 1795058286663
+      lastModifiedBy: 00CPRBBuildBot00
+      modifiedTime: 1795058286663
+      systemVersion: 0.1.0
+  - sort: 92200
+    name: v0.92.2
+    type: text
+    _id: oJ6g6xHTUWEzXMFa
+    _key: '!journal.pages!8GlPKxl1B2GGrKH2.oJ6g6xHTUWEzXMFa'
+    title:
+      show: true
+    image: {}
+    text:
+      format: 1
+      content: >
+        <h3>Action Needed</h3>
+
+        <h4>Weapon Quality/Attack Mod</h4>
+
+        <p>We have fixed a number of Quality/Attack Mod mismatches on weapons in
+        the Compendia for the below weapons. If any of your
+        Characters/Mooks/Containers use any of these weapons the quickest way to
+        fix them is to remove the old weapons from their sheet and replace them
+        from the Compendia.</p>
+
+        <ul>
+
+        <li>Arasaka Weeping Reaver Katana</li>
+
+        <li>SlamDance FangFist</li>
+
+        <li>SlamDance Tasmanskiy Klô</li>
+
+        <li>Malorian Arms 3516</li>
+
+        <li>Arasaka Minami 10</li>
+
+        <li>Arasaka WSSA Sniper System</li>
+
+        <li>Chadran Arms City Reaper</li>
+
+        <li>Chadran Arms Jungle Reaper</li>
+
+        <li>Dai Lung Magnum</li>
+
+        <li>Dai Lung Streetmaster</li>
+
+        <li>Eagletech Bearcat</li>
+
+        <li>Eagletech Scorpion</li>
+
+        <li>Federated Arms Super Chief</li>
+
+        <li>Federated Arms Tech-Assault III</li>
+
+        <li>GunMart Home Defender</li>
+
+        <li>GunMart Snipe-Star</li>
+
+        <li>Militech Avenger</li>
+
+        <li>Militech Boomer Buster</li>
+
+        <li>Militech Bulldog</li>
+
+        <li>Militech Dragon</li>
+
+        <li>Militech Hotshot</li>
+
+        <li>Militech Viper</li>
+
+        <li>Nova Cityhunter</li>
+
+        <li>Towa Manufacturing Type-G</li>
+
+        <li>Towa Manufacturing Type-R</li>
+
+        <li>Tsunami Arms Type-18</li>
+
+        <li>Chainknife</li>
+
+        <li>Sub-Flechette Gun</li>
+
+        <li>Archimedes</li>
+
+        <li>TearJerker</li>
+
+        </ul>
+
+        <h3>New Features</h3>
+
+        <ul>
+
+        <li>Add Ukrainian Language support</li>
+
+        </ul>
+
+        <h3>Bug Fixes</h3>
+
+        <ul>
+
+        <li>Fix term &quot;Optional Slots&quot; to &quot;Option Slots&quot;</li>
+
+        <li>Fix small layout bug with Item Sheet: Source/Page display</li>
+
+        <li>Corrected armor penetration settings for Federated Arms X-9mm</li>
+
+        <li>Fix Weapon Quality/Attack Mod mismatches</li>
+
+        <li>Fix <code>Techtronica Russia BMG 500</code> price/hands</li>
+
+        <li>Fix incorrect option slot details for melee weapons, gear items, and
+        upgrade attachments in the core compendiums</li>
+
+        <li>Fix options slots for exotic weapons</li>
+
+        <li>Fix term &quot;Optional Slots&quot; to &quot;Option Slots&quot;</li>
+
+        </ul>
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    system: {}
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: 13
+      createdTime: 1795058286664
+      lastModifiedBy: 00CPRBBuildBot00
+      modifiedTime: 1795058286664
+      systemVersion: 0.1.0
+  - sort: 92100
+    name: v0.92.1
+    type: text
+    _id: 2mh9RW8ZIYtvQj68
+    _key: '!journal.pages!8GlPKxl1B2GGrKH2.2mh9RW8ZIYtvQj68'
+    title:
+      show: true
+    image: {}
+    text:
+      format: 1
+      content: >
+        <h3>Bug Fixes</h3>
+
+        <ul>
+
+        <li>Fix HP/Humanity interacting with the mouse scrollwheel</li>
+
+        <li>Fix bug preventing extended magazines from modifying weapon ammo
+        count</li>
+
+        <li>Set correct <code>ammoVariety</code> on Westwood Pistol, Hello Cutie
+        1TruLuv, and Timeless WW1 Rifle to Pistol Conversion</li>
+
+        <li>Fix creating weapon item on <code>CPRActorSheet</code> crashing that
+        Actor&#39;s sheet and migrate to fix currently broken weapons</li>
+
+        <li>Fix all container items that contain &quot;programs&quot; in
+        <code>system.installedItems.allowedTypes</code> to correctly be
+        &quot;program&quot;</li>
+
+        <li>Fix shop container config not saving</li>
+
+        <li>Remove items from weapons that do not exist in the game and in the
+        actor owner of the item</li>
+
+        <li>Fix Condition Lab and Triggler configutation styling in Dark
+        Mode</li>
+
+        </ul>
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    system: {}
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: 13
+      createdTime: 1795058286664
+      lastModifiedBy: 00CPRBBuildBot00
+      modifiedTime: 1795058286664
+      systemVersion: 0.1.0
+  - sort: 89200
+    name: v0.89.2
+    type: text
+    _id: 2RWONHZkX8NKCcfb
+    _key: '!journal.pages!8GlPKxl1B2GGrKH2.2RWONHZkX8NKCcfb'
+    title:
+      show: true
+    image: {}
+    text:
+      format: 1
+      content: >
+        <h3>Bug Fixes</h3>
+
+        <ul>
+
+        <li>#1130 - Fixed loading ammo into weapon upgrades.</li>
+
+        <li>#1131 - Fixed issue where migration app would not scroll when many
+        compendia caused overflow.</li>
+
+        <li>Migration error reports now redact host information.</li>
+
+        </ul>
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    system: {}
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: 13
+      createdTime: 1795058286664
+      lastModifiedBy: 00CPRBBuildBot00
+      modifiedTime: 1795058286664
+      systemVersion: 0.1.0
+  - sort: 89100
+    name: v0.89.1
+    type: text
+    _id: 45X6xICsTJKJFyxy
+    _key: '!journal.pages!8GlPKxl1B2GGrKH2.45X6xICsTJKJFyxy'
+    title:
+      show: true
+    image: {}
+    text:
+      format: 1
+      content: >
+        <h3>Bug Fixes</h3>
+
+        <ul>
+
+        <li>#1128 - Fixed visual bug related to weapon firemodes not showing
+        state correctly.</li>
+
+        <li>Fix uprade weapons (e.g., underbarrel weapons) not rolling.</li>
+
+        </ul>
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    system: {}
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: 13
+      createdTime: 1795058286664
+      lastModifiedBy: 00CPRBBuildBot00
+      modifiedTime: 1795058286664
+      systemVersion: 0.1.0
+  - sort: 89000
+    name: v0.89.0
+    type: text
+    _id: F477eJsfeCWO3MW2
+    _key: '!journal.pages!8GlPKxl1B2GGrKH2.F477eJsfeCWO3MW2'
+    title:
+      show: true
+    image: {}
+    text:
+      format: 1
+      content: >
+        <h3>Action Needed</h3>
+
+        <h4>Item Quality</h4>
+
+        <p>We have (re)added item quality data points to Weapons, Cyberdecks,
+        etc. we have migrated items with a best effort (checking for
+        poor/exellent in item names/descriptions) but this migration may not
+        catch 100% of items.</p>
+
+        <p>Please manually review any items in your world/custom compendia/on
+        actors that may need to be adjusted.</p>
+
+        <h4>Skill Types</h4>
+
+        <h5>Removing Old Generic Skills</h5>
+
+        <p>We have removed the old (incorrect) generic skills
+        <code>Science</code>, <code>Play Instrument</code>, <code>Martial
+        Arts</code>, <code>Local Expert</code>, and <code>Language</code> from
+        being added to new Characters/Mooks and We have added new system
+        compendia for <code>Skills (Languages)</code>, <code>Skills (Local
+        Expert)</code>, <code>Skills (Martial Arts)</code>, <code>Skills
+        (Science)</code>, and <code>Skills (Science)</code> which you can use to
+        populate these specific skills for new actors.</p>
+
+        <p>As we do not want to lose any of your data we have not removed these
+        Skills from your actors, we have instead made them deletable so you can
+        add the add the correct specific skills and remove the old ones from
+        character sheets as in your own time.</p>
+
+        <h5>Modifying existing Specific Skills</h5>
+
+        <p>For some functionality in the system we have added a <code>Skill
+        Type</code> to each skill, while we have made a best effort to migrate
+        all skills to the correct type there may be some instances where we were
+        unable to detect the correct Skill Type of a skill. If you have any
+        actors with custom skills for <code>Science</code>, <code>Play
+        Instrument</code>, <code>Martial Arts</code>, <code>Local Expert</code>,
+        and <code>Language</code> you may need to set it&#39;s Skill Type of the
+        skill manually in that skill&#39;s Settings page. You can follow the
+        process on the <a
+        href="https://gitlab.com/cyberpunk-red-team/fvtt-cyberpunk-red-core/-/wikis/System-Documentation/Items/Skills#settings-tab">wiki
+        page</a>.</p>
+
+        <h4>Weapons Ignoring Armor</h4>
+
+        <p>We have added the ability to allow weapons to ignore a percentage of
+        armor or armor under a certian SP. We have migrated all melee weapons to
+        include the new datapoints to ignore 50% armor by default.</p>
+
+        <p>If your players or mooks have any weapons that ignore a different
+        percentage or armor under a certian SP that is not 50%/0SP then you will
+        need to update these manually (or replace from a copy in the system
+        compendia).</p>
+
+        <h4>Get EMP&#39;d Macro</h4>
+
+        <p>If you have imported the <code>Get EMP&#39;d Macro</code> you will
+        need to delete the copy in your world and re-import it from the
+        <code>Other/Macros</code> Compendium as we have updated this Macro.</p>
+
+        <h3>New Features</h3>
+
+        <ul>
+
+        <li>Added compatibility for Foundry v12.</li>
+
+        <li>Removed compatibility for Foundry v11.</li>
+
+        <li>Add Compendia for:<ul>
+
+        <li>Skills (Local Expert)</li>
+
+        <li>Skills (Science)</li>
+
+        <li>Skills (Martial Arts)</li>
+
+        <li>Skills (Play Instrument)</li>
+
+        <li>DLC: 12 Days of Gearmas (thanks to @LordCheesusCrust)</li>
+
+        </ul>
+
+        </li>
+
+        <li>Add a check to characters to see if they are considered
+        &quot;Hardened&quot;<ul>
+
+        <li>Based on the rules in Danger Gal Dossier pg. 150</li>
+
+        <li>Displays an overlay Icon on the Character Sheet Image which lists
+        the reasons a character is considered hardened when hovered</li>
+
+        <li>Programmatically available under the
+        <code>system.derivedStats.isHardened</code> datapoint</li>
+
+        </ul>
+
+        </li>
+
+        <li>Add Quality to Weapons/Cyberdecks</li>
+
+        <li>Add new translations:<ul>
+
+        <li>Chinese (Simplified)</li>
+
+        <li>Chinese (Traditional)</li>
+
+        <li>Japanese</li>
+
+        </ul>
+
+        </li>
+
+        <li>#653 - Enable support for dddice</li>
+
+        <li>Adjust font size of Handle/Name in Character sheets if the name
+        overflows</li>
+
+        <li>Skill Items now have a <code>skillType</code> for programmatic
+        access</li>
+
+        <li>Remove <code>Science</code>, <code>Play Instrument</code>,
+        <code>Martial Arts</code> skills<ul>
+
+        <li>These will remain on existing Characters</li>
+
+        <li>They will not be added to new Characters</li>
+
+        </ul>
+
+        </li>
+
+        <li>Rename default <code>Local Expert</code> skill to <code>Local Expert
+        (Your Home)</code></li>
+
+        <li>Add CSS theme support for Monks Active Tile Triggers Module</li>
+
+        <li>Add Speedheal Macro</li>
+
+        <li>Add &quot;Long-Barrel Pistol&quot; DV Table from 12 Days of REDmas
+        DLC</li>
+
+        <li>Add ability to set weapon ignore percentage</li>
+
+        <li>Add ability to set weapon to ignore armor below set SP amount</li>
+
+        <li>#235 - Added ability to change resource bars for armor from item
+        sheet</li>
+
+        <li>Add Critical Effect Failue datapoint for Weapons</li>
+
+        <li>Display Net Architectures in Character&#39;s gear tab</li>
+
+        <li>Add Basic system API<ul>
+
+        <li>Add <code>GetEMPableItems</code> function to API</li>
+
+        </ul>
+
+        </li>
+
+        <li>Add Q-Workshop dice presets for Dice-So-Nice</li>
+
+        <li>Add a default Black ICE actor when first launching a world</li>
+
+        </ul>
+
+        <h3>Changes</h3>
+
+        <ul>
+
+        <li>Fix actor lookup in Get EMP Macro</li>
+
+        <li>Weapons in fight tab now categorized by Ranged/Melee</li>
+
+        <li>Scrolling with the mousewheel no longer adjusts stats/skills on the
+        Character sheet</li>
+
+        <li>Change Pause Font to Tektur for better internationalization
+        support<ul>
+
+        <li>Remove Orbitron font</li>
+
+        </ul>
+
+        </li>
+
+        <li>Change the styling of <code>&lt;code&gt;</code> elements</li>
+
+        <li>Header elements in text input areas are now styled in a similar way
+        to the core book</li>
+
+        <li>Update netrunning tiles with new tiles from Solution</li>
+
+        <li>Update Macro icons to fit system style</li>
+
+        <li>Update Demon sheet layout to be less wonky</li>
+
+        <li>Change how we handle Branded Items<ul>
+
+        <li>Rename branded items to use the full item name from the source
+        book</li>
+
+        <li>Remove the programatic band name handler</li>
+
+        </ul>
+
+        </li>
+
+        <li>Ensure all SVGs have <code>width</code>/<code>height</code> set
+        corectly to prevent known Firefox/PIXI bug</li>
+
+        </ul>
+
+        <h3>Bug Fixes</h3>
+
+        <ul>
+
+        <li>#933 - Fix multiple compendium errors/missing values, thanks
+        @Alexander Fokin</li>
+
+        <li>#950 - Bolded DV checks in various items of the compendia</li>
+
+        <li>Fix NET Arch image path seperators</li>
+
+        <li>#951 - Fix duplicate page references on item description that are
+        already present in manual/page properties for items</li>
+
+        <li>#979 - Fix styling of inline rolls in chat</li>
+
+        <li>Fix Medtech translation stering on Role Item</li>
+
+        <li>Added several small updates to descriptions to understand various
+        items better</li>
+
+        <li>Fix image overflow on Item Sheets</li>
+
+        <li>Fix typos in some items</li>
+
+        <li>Fix Computer not being isElectronic</li>
+
+        <li>Fix filepicker favorites styling</li>
+
+        <li>#1017 - Fix duplicate effect bonuses being applied to attacks</li>
+
+        <li>Fix program damage type in Chat messages for Programs</li>
+
+        <li>Fix not being able to creat effects on owned items.</li>
+
+        <li>Fix Black ICE actions/skills not being properly translated</li>
+
+        <li>Change description of Warlocks Book to be RTal Homebrew Policy
+        compliant</li>
+
+        <li>Fix more typos in items</li>
+
+        <li>#1089 - Fix missing effects on items split from stacks</li>
+
+        <li>#1077 - Fix DV Ruler button on character sheets not working
+        correctly.</li>
+
+        </ul>
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    system: {}
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: 13
+      createdTime: 1795058286666
+      lastModifiedBy: 00CPRBBuildBot00
+      modifiedTime: 1795058286666
+      systemVersion: 0.1.0
+  - sort: 88200
+    name: v0.88.2
+    type: text
+    _id: Zd7OXz24N2jzwx7j
+    _key: '!journal.pages!8GlPKxl1B2GGrKH2.Zd7OXz24N2jzwx7j'
+    title:
+      show: true
+    image: {}
+    text:
+      format: 1
+      content: >
+        <h3>Changes</h3>
+
+        <ul>
+
+        <li>Switched to using DataModels to enforce data types (#316, #723)</li>
+
+        <li>Fix roll processing to accept lowercase and upper case roll
+        formulas<ul>
+
+        <li>EG: 1d6 &amp; 1D6</li>
+
+        </ul>
+
+        </li>
+
+        <li>Add setting to disable warning when rolling damage without
+        targets</li>
+
+        <li>The fumble recovery skill for Solos is now accounted for</li>
+
+        </ul>
+
+        <h3>Action Needed</h3>
+
+        <p>Our v11 Migrations of Active Effects introduced a bug where modifiers
+        to STATs (and only STATs). Caused them to be multiplied by 3.</p>
+
+        <p>For example, if you had the Grafted Bone and Muscle Lace (BODY +2) on
+        an actor with a base BODY of 6, instead of having a BODY of 8, the actor
+        would now have a BODY of 12.</p>
+
+        <p>Unfortunately we cannot revert this automatically so you will need to
+        fix these issues manually. Either restore from a pre-<code>0.88</code>
+        backup and remgirate or adjust the actors back. This affects all
+        Characters/Mooks who had STAT modifiers.</p>
+
+        <p>**If you are currently migrating from a version prior to
+        <code>0.88</code>, the above does not apply (as the migration script has
+        been fixed).</p>
+
+        <h3>Bug Fixes</h3>
+
+        <ul>
+
+        <li>#856 - Fix token targeting chat cards spoiling actor names, use
+        token names instead.</li>
+
+        <li>Fix weapons moved to stash not applying correct amount of ammo
+        stack</li>
+
+        <li>Fix incorrect Black Chrome Grenade Names</li>
+
+        <li>Fix <code>Heavy Pistol (ArmorPiercing)</code> icon</li>
+
+        <li>Fix Mood Eye Cyberware not being fashionware</li>
+
+        <li>Fix Perfect Fit Cyberfoot not requiring foundational</li>
+
+        <li>Fix HP and Humanity resetting to 40 HP/60 Humanity every time that
+        world and current scene reloaded.</li>
+
+        <li>Fix unlinked character and mook actors resetting back to default 40
+        HP, 60 Humanity</li>
+
+        <li>Fix being unable to edit/toggle the same AE from multiple copies of
+        the same item.</li>
+
+        <li>Fix BlackICE actor program link list not in alphabetical order</li>
+
+        <li>Fix issue where items did not have their dv tables translated.</li>
+
+        <li>Fixed rare issue where container actor would fail migration.</li>
+
+        <li>Fix issue where orphaned effects on actors were causing migrations
+        to fail.</li>
+
+        <li>Fix migration issue where AEs on stats were causing them to be
+        incorrectly recalculated.</li>
+
+        <li>Fix translation issues with translated skills via Babele</li>
+
+        </ul>
+
+        <h3>New Features</h3>
+
+        <ul>
+
+        <li>The Changelog is now a Journal allowing:<ul>
+
+        <li>The entire Changelog to be shown</li>
+
+        <li>Re-opening at any time</li>
+
+        </ul>
+
+        </li>
+
+        </ul>
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    system: {}
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: 13
+      createdTime: 1795058286666
+      lastModifiedBy: 00CPRBBuildBot00
+      modifiedTime: 1795058286666
+      systemVersion: 0.1.0
+  - sort: 88100
+    name: v0.88.1
+    type: text
+    _id: haDurMSi6IjTG6Jm
+    _key: '!journal.pages!8GlPKxl1B2GGrKH2.haDurMSi6IjTG6Jm'
+    title:
+      show: true
+    image: {}
+    text:
+      format: 1
+      content: >
+        <h3>Action Needed</h3>
+
+        <p><strong>WARNING</strong>: IF YOU HAVE UPDATED FROM
+        <code>0.88.0</code>/FOUNDRY V11, THIS WAS WRONG (but not your fault).
+        YOU NEED TO ROLL BACK TO THE BACKUP YOU MADE / FOUNDRY V10, THEN UPDATE
+        TO THIS VERSION. AGAIN, <strong>ROLL BACK TO FOUNDRY V10 AND YOUR BACKUP
+        THAT YOU MADE IN CPR <code>0.87.6</code></strong>, THEN UPDATE DIRECTLY
+        TO <code>V0.88.1</code>. Come to the discord if you are confused.</p>
+
+        <h3>Bug Fixes</h3>
+
+        <ul>
+
+        <li>Actually fix a (Foundry) bug where unlinked tokens were losing all
+        of their items.</li>
+
+        </ul>
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    system: {}
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: 13
+      createdTime: 1795058286670
+      lastModifiedBy: 00CPRBBuildBot00
+      modifiedTime: 1795058286670
+      systemVersion: 0.1.0
+  - sort: 88000
+    name: v0.88.0
+    type: text
+    _id: 10D9Y423LOAhTYfq
+    _key: '!journal.pages!8GlPKxl1B2GGrKH2.10D9Y423LOAhTYfq'
+    title:
+      show: true
+    image: {}
+    text:
+      format: 1
+      content: >
+        <h3>Action Needed</h3>
+
+        <p>We have renamed all Compendia in the system utilizing the new
+        Compendium Folders feature which has meant some changes behind the
+        scenes which mean the pack names themselves have changed.</p>
+
+        <p>This means any instances where you have dragged an item from a
+        compendium into a text field like an Item Description or Journal entry
+        which created a link to the item is now referencing a broken item.
+        Unfortunately this would be very complex and fragile to migrate so we
+        have not provided migrations for this. You can fix it by editing the
+        document and dragging and dropping the item from the compendium
+        again.</p>
+
+        <h3>New Features</h3>
+
+        <ul>
+
+        <li>Add CSS theming to Journals</li>
+
+        <li>New Theming for Tooltips</li>
+
+        <li>Add CSS theming to all TextEditor instances (Notes, Descriptions,
+        etc.)</li>
+
+        <li>Support for editing Active Effects on owned items</li>
+
+        </ul>
+
+        <h3>Bug Fixes</h3>
+
+        <ul>
+
+        <li>A couple of minor CSS fixes</li>
+
+        <li>Facedown rolls correctly include reputation value.</li>
+
+        <li>Fix CSS colors on User Config pop out</li>
+
+        <li>Fix Item Description tooltips in gear sheets to sanitize UUID
+        references</li>
+
+        <li>Fix missing _stats data from all system Compendia/Packs</li>
+
+        <li>Localized Mook skills are now sorted alphabetically</li>
+
+        <li>Fix luck rolls adding luck stat when no luck applied</li>
+
+        <li>Temp fix for Dice so Nice treating reputation as string on facedown
+        rolls</li>
+
+        <li>Fix missing foundational need for Holo Projector Cyberware</li>
+
+        </ul>
+
+        <h3>Changes</h3>
+
+        <ul>
+
+        <li>Update token methods for v11 compatibility</li>
+
+        <li>Update System files for v11</li>
+
+        <li>Update <code>label</code> &gt; <code>name</code> for Active
+        effects</li>
+
+        <li>Hide system only Compendiums from Compendium tab</li>
+
+        <li>Organize Compendiums into Compendium Folders</li>
+
+        <li>Switch all TextEditor instances to use Prosemirror</li>
+
+        <li>Combine &quot;effects&quot; and &quot;notes&quot; field for Black
+        Ice.</li>
+
+        <li>Change font-hero to use same styling as journal headers</li>
+
+        <li>Change styling of release notes pop-up to match journal styling</li>
+
+        <li>All Compendium updated for v11 and now sorted into Folders</li>
+
+        </ul>
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    system: {}
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: 13
+      createdTime: 1795058286670
+      lastModifiedBy: 00CPRBBuildBot00
+      modifiedTime: 1795058286670
+      systemVersion: 0.1.0
+  - sort: 87600
+    name: v0.87.6
+    type: text
+    _id: P3dhKtKxCtnm8cna
+    _key: '!journal.pages!8GlPKxl1B2GGrKH2.P3dhKtKxCtnm8cna'
+    title:
+      show: true
+    image: {}
+    text:
+      format: 1
+      content: >
+        <h3>Bug Fixes</h3>
+
+        <ul>
+
+        <li>Fix a bug where world items with items installed wouldn&#39;t render
+        (introduced in last hotfix).</li>
+
+        </ul>
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    system: {}
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: 13
+      createdTime: 1795058286671
+      lastModifiedBy: 00CPRBBuildBot00
+      modifiedTime: 1795058286671
+      systemVersion: 0.1.0
+  - sort: 87500
+    name: v0.87.5
+    type: text
+    _id: IFAGUtPa4tuv8ylu
+    _key: '!journal.pages!8GlPKxl1B2GGrKH2.IFAGUtPa4tuv8ylu'
+    title:
+      show: true
+    image: {}
+    text:
+      format: 1
+      content: >
+        <h3>Bug Fixes</h3>
+
+        <ul>
+
+        <li>Fix rendering of Actor documents from compendia.<ul>
+
+        <li>Future work: Fix certain updates to compendia documents
+        failing.</li>
+
+        </ul>
+
+        </li>
+
+        </ul>
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    system: {}
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: 13
+      createdTime: 1795058286671
+      lastModifiedBy: 00CPRBBuildBot00
+      modifiedTime: 1795058286671
+      systemVersion: 0.1.0
+  - sort: 87400
+    name: v0.87.4
+    type: text
+    _id: mOf1x3LFQoYpTlTJ
+    _key: '!journal.pages!8GlPKxl1B2GGrKH2.mOf1x3LFQoYpTlTJ'
+    title:
+      show: true
+    image: {}
+    text:
+      format: 1
+      content: >
+        <h3>New Features</h3>
+
+        <ul>
+
+        <li>Add the ability to migrate Locked compendia<ul>
+
+        <li>Adds System Setting: &quot;Migrate Locked Compendia&quot;<ul>
+
+        <li>Default: true</li>
+
+        </ul>
+
+        </li>
+
+        <li>If enabled it will unlock compendia then re-lock them after</li>
+
+        </ul>
+
+        </li>
+
+        <li>Add the ability to migrate Module compendia<ul>
+
+        <li>Adds System Setting: &quot;Migrate module Compendia&quot;<ul>
+
+        <li>Default: false</li>
+
+        </ul>
+
+        </li>
+
+        <li>If enabled we will migrate Module provided compendia</li>
+
+        </ul>
+
+        </li>
+
+        </ul>
+
+        <h3>Bug Fixes</h3>
+
+        <ul>
+
+        <li>Fix some typos/wording in BC+ items</li>
+
+        <li>Add CSS overrides for Dice Tray module buttons</li>
+
+        <li>Fix character sheet filter when using localization</li>
+
+        <li>Fix mook skill mod dialog div overflow</li>
+
+        <li>Fix mook skill mod dialogue translations</li>
+
+        <li>Fix Roll Card chat message scaling with Font Size changes</li>
+
+        <li>Fix localization of skill names in roll dialogs</li>
+
+        <li>Fix localization of Equipped status in the item sheet</li>
+
+        <li>Fix Localization of skills in attack roll cards</li>
+
+        <li>Fix bug in 012-installedItemMigrationFix.js migration script that
+        failed with unconfigured secondary weapons</li>
+
+        <li>Fix description for Micro Hydrogen Combustor in Black Chrome</li>
+
+        <li>Fix migration error in 006-universalInstall script</li>
+
+        <li>Fix #707 - Importing actors from .jsons with installed items should
+        now work as expected.</li>
+
+        <li>Fix an issue where compendia actors erroneously had their installed
+        item data wiped.</li>
+
+        </ul>
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    system: {}
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: 13
+      createdTime: 1795058286671
+      lastModifiedBy: 00CPRBBuildBot00
+      modifiedTime: 1795058286671
+      systemVersion: 0.1.0
+  - sort: 87300
+    name: v0.87.3
+    type: text
+    _id: C5HMsGq5Rzlhc0uK
+    _key: '!journal.pages!8GlPKxl1B2GGrKH2.C5HMsGq5Rzlhc0uK'
+    title:
+      show: true
+    image: {}
+    text:
+      format: 1
+      content: >
+        <h3>Bug Fixes</h3>
+
+        <ul>
+
+        <li>#808 - Installed items in a mook were mapped to the wrong mook _id,
+        this has been fixed.</li>
+
+        <li>#812 - Some roles were missing the bonuses data point as an empty
+        array.</li>
+
+        <li>Fix not being able to open any Items due to the DV Tables compendium
+        setting pointing to the old name</li>
+
+        <li>Fix being unable to delete certain effects from compendium items
+        with Active Effects.</li>
+
+        <li>Fix CSS issues with modules Cautious Gamemaster&#39;s Pack and Item
+        Piles</li>
+
+        <li>#824 - Now when you drag a cyberware item to a mook sheet, if it
+        can&#39;t be auto-installed/equipped, it will delete the newly created
+        item so it does not remain hidden in the inventory.</li>
+
+        <li>Fix Crushed Fingers/Lost Eye Critical Injury Effect Name</li>
+
+        <li>#827 - Fix items not being created when purchased from a
+        vendor/container actor.</li>
+
+        <li>#829 - Fix failure when migrating tokens with broken references to
+        their parent actors.</li>
+
+        <li>Fix issue where unlinked actors were not gaining Active
+        Effects.</li>
+
+        <li>Fix compendia name references for critical injuries which was
+        preventing rolling critical injuries</li>
+
+        <li>#830 - Fix a case where the 0.87 migration would create duplicate
+        and useless active effects</li>
+
+        <li>#846 - Installed items losing their installation data after
+        migration</li>
+
+        <li>Various minor CSS fixes</li>
+
+        <li>#854 - Fix missing Babele translations for Critical Injuries
+        preventing rolling Critical Injuries from character sheets</li>
+
+        <li>Fix rolling custom skills.</li>
+
+        <li>Fix Beta Linear Frames AE mode to be set not add</li>
+
+        <li>Fix Nova Model 757 slots</li>
+
+        </ul>
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    system: {}
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: 13
+      createdTime: 1795058286671
+      lastModifiedBy: 00CPRBBuildBot00
+      modifiedTime: 1795058286671
+      systemVersion: 0.1.0
+  - sort: 87200
+    name: v0.87.2
+    type: text
+    _id: 53p052x23u85p4l4
+    _key: '!journal.pages!8GlPKxl1B2GGrKH2.53p052x23u85p4l4'
+    title:
+      show: true
+    image: {}
+    text:
+      format: 1
+      content: >
+        <h3>Bug Fixes</h3>
+
+        <ul>
+
+        <li>Fix Programs having <code>undefined</code> before their name in
+        character sheets</li>
+
+        <li>Fix call to <code>cprBrandName</code> in Container sheet</li>
+
+        <li>Fix Price of Fuma Kotaro Linear Frame (Implanted) in Black
+        Chrome</li>
+
+        <li>Fix text color on mook sheet for CyberWare Weapons</li>
+
+        <li>Fix migration with container actors</li>
+
+        <li>Increase Black ICE sheet width to acomodate 2 digit REZ values
+        better</li>
+
+        <li>Fix Black ICE tokens/actors not updating when populating with a
+        program</li>
+
+        </ul>
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    system: {}
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: 13
+      createdTime: 1795058286671
+      lastModifiedBy: 00CPRBBuildBot00
+      modifiedTime: 1795058286671
+      systemVersion: 0.1.0
+  - sort: 87100
+    name: v0.87.1
+    type: text
+    _id: kS4zx51KRG5jaHyj
+    _key: '!journal.pages!8GlPKxl1B2GGrKH2.kS4zx51KRG5jaHyj'
+    title:
+      show: true
+    image: {}
+    text:
+      format: 1
+      content: |
+        <h3>Bug Fixes</h3>
+        <p>Fix broken migrations</p>
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    system: {}
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: 13
+      createdTime: 1795058286671
+      lastModifiedBy: 00CPRBBuildBot00
+      modifiedTime: 1795058286671
+      systemVersion: 0.1.0
+  - sort: 87000
+    name: v0.87.0
+    type: text
+    _id: e8sYHyu2dF6fGSUa
+    _key: '!journal.pages!8GlPKxl1B2GGrKH2.e8sYHyu2dF6fGSUa'
+    title:
+      show: true
+    image: {}
+    text:
+      format: 1
+      content: >
+        <h3>Action Needed</h3>
+
+        <h4>New Discord</h4>
+
+        <p>We have moved Discord server! If you need any help with this release,
+        want to help with future releases, or just want to join our community we
+        can now be found in our new <a
+        href="https://discord.gg/TsvcZUEtbJ">Discord server</a>. We hope to see
+        you there!</p>
+
+        <h4>Ammo Modifies Weapon Damage</h4>
+
+        <p>Ammo can now modify weapon damage / autofire maximums. For example,
+        shotgun shells automatically roll 3d6 damage instead of the
+        shotgun&#39;s base damage. We made a best attempt at migrating relevant
+        items on actors, but if you&#39;ve changed the name of compendia items
+        or have homebrew items with this functionality, those items will need to
+        be updated manually.</p>
+
+        <h4>Situational Modifiers</h4>
+
+        <p>Effects with situational modifiers have been given the appropriate
+        settings on all compendium items, but you will have to manually update
+        them on items that already exist on actors. See New Features -&gt; Roll
+        Modifiers section of Changelog for more details.</p>
+
+        <h4>Electronic Items</h4>
+
+        <p>We have migrated all Gear items provided by our Compendia to support
+        <code>isElectronic</code> but you will need to update any homebrew items
+        manually if you want them to support this new data point.</p>
+
+        <h4>CSS Themes / Rewrite</h4>
+
+        <p>Due to a large amount of changes to the way we use CSS and having to
+        overwrite a number of Foundry CSS defaults any modules which also touch
+        Foundry CSS may be incompatible or have conflicts with our CSS
+        changes.</p>
+
+        <p>For example if you are using <a
+        href="https://foundryvtt.com/packages/ernies-modern-layout">Ernies
+        Modern UI</a> and the system provided Dark Mode theme then Ernies needs
+        to be configured to use Dark Mode as well.</p>
+
+        <h3>New Features</h3>
+
+        <h4>Improved Dialogues</h4>
+
+        <ul>
+
+        <li>All dialogues have been given new styling and have been converted to
+        a new system called CPRDialog</li>
+
+        <li>This will allow for more responsive dialogues with complex logic,
+        the first use of which is in new roll dialogues:<ul>
+
+        <li>The UI for roll dialogues has been improved and brought more in-line
+        with the style of our system</li>
+
+        <li>Dialogues are now responsive sheets and can change depending on
+        inputs</li>
+
+        <li>No more detective work: A tool tip (both in dialogues and on roll
+        cards) displays where every bonus/penalty on your roll comes from</li>
+
+        <li>Toggle situational modifiers from active effects, upgrades, and
+        roles right from the dialog</li>
+
+        <li>Toggle the core situational modifiers on page 130 of the core rule
+        book from a drop-down menu</li>
+
+        <li>Add any additional modifiers to the roll as needed</li>
+
+        </ul>
+
+        </li>
+
+        </ul>
+
+        <h4>Roll Modifiers</h4>
+
+        <ul>
+
+        <li>New Active Effect key: All Actions - Modify all actions with a
+        single active effects key. Found in the &#39;Miscellaneous&#39; category
+        in the Active Effect configuration window.</li>
+
+        <li>Each modifier on an effect can be toggled as Situational.
+        Situational modifiers are ones that only apply in certain situations.
+        Situational modifiers can also be toggled On By Default.<ul>
+
+        <li>For example, the TeleOptics cyberware adds a +1 to certain attacks
+        when the target is greater than 51m away. Since we do not want this
+        bonus applying all the time, it is toggled Situational. This way, we can
+        apply it in roll dialogues with one click, only as needed. If your
+        character is a sniper and almost always uses the TeleOptics bonus, you
+        can also toggle the Situational modifier as Default On. This way, the
+        modifier is applied by default, but it can be toggled off during the few
+        times your character moves to closer range.</li>
+
+        </ul>
+
+        </li>
+
+        <li>Modifiers to rolls from Role Abilities also have Situational (and On
+        By Default) options</li>
+
+        <li>Modifiers to rolls from item Upgrades also have Situational (and On
+        By Default) options<ul>
+
+        <li>Note: effects with situational modifiers have been given the
+        appropriate settings on all compendium items but you will have to
+        manually update them on items that already exist on actors</li>
+
+        </ul>
+
+        </li>
+
+        <li>Known Issue:<ul>
+
+        <li>Active Effects on Stats behave differently than all others. Because
+        of this, modifiers on Stat effects currently cannot be toggled
+        Situational. This will be fixed in a future release.</li>
+
+        </ul>
+
+        </li>
+
+        </ul>
+
+        <h4>CSS Themes</h4>
+
+        <p>We have added the functionality for system specific themes. This
+        allows us to ship a few default themes (dark mode!). You can configure
+        this in the <code>Settings &gt; Cyberpunk RED - CORE</code> section.</p>
+
+        <p>If you are interested in making a theme for the system check out the
+        <a
+        href="https://gitlab.com/cyberpunk-red-team/fvtt-cyberpunk-red-core/-/wikis/System-Documentation/CSS-Themes">CSS
+        Themes</a> wiki page which details the process.</p>
+
+        <h4>Compendia</h4>
+
+        <ul>
+
+        <li>Added The 12 Days of Cybermas with help from Miklos</li>
+
+        <li>Added Hornet’s Pharmacy with help from Miklos</li>
+
+        <li>Added Nomad vehicle upgrades with help from WombatCombat</li>
+
+        <li>Added Spinning Your Wheels upgrades with help from Sushimatic</li>
+
+        <li>Added Must Have Cyberware Deals with help from Miklos</li>
+
+        <li>Added Midnight With The Upload with help from Miklos</li>
+
+        <li>Added Night City Tarot content with help from Hakuan Quietpaws</li>
+
+        <li>Added All About Drones with help from Hakuan Quietpaws</li>
+
+        <li>Added Exotics of 2045 with help from Hakuan Quietpaws</li>
+
+        <li>Added Black Chrome Plus DLC with help from H.P. Racha and
+        Sushimatic</li>
+
+        <li>Added Cargo Containers and Cube Hotels with help from Hakuan
+        Quietpaws</li>
+
+        <li>Added Night City Weather with help from Miklos</li>
+
+        <li>Added Branded Weapons with help from Hakuan Quietpaws</li>
+
+        <li>Added Black Chrome with help from, H.P. Racha, Hakuan Quietpaws, and
+        Sushimatic</li>
+
+        <li>Added clothing descriptions with help from Hakuan Quietpaws</li>
+
+        <li>Added Mook Encounter Complication, Hardened Lieutenant Tactics, and
+        Hardened Mini Boss Mini Promotion rolltables</li>
+
+        <li>Added missing Elflines Online items with help from
+        LordCheesusCrust</li>
+
+        <li>Added Elflines Online the Trading Card Game with help from
+        LordCheesusCrust</li>
+
+        <li>Added Achievements And Loot Boxes with help from
+        LordCheesusCrust</li>
+
+        <li>Added language specific skills with help from LordCheesusCrust</li>
+
+        </ul>
+
+        <h4>Other New Features</h4>
+
+        <ul>
+
+        <li>Added a check for <code>core.photosensitivityMode</code> when
+        rendering pause animation</li>
+
+        <li>Added a <code>isElectronic</code> data point to Gear items<ul>
+
+        <li>While it&#39;s not used by the system itself it has been added as a
+        convenience feature for module makers and/or writing macros (e.g. a
+        macro to select which items to disable with an EMP)</li>
+
+        </ul>
+
+        </li>
+
+        <li>Added <code>Get EMP&#39;d Items</code> macro<ul>
+
+        <li>A new Macro that takes actors selected in a scene and returns 2 of
+        Installed Cyberware (without shielding), carried (electronic) Gear
+        items, or Cyberdecks and outputs the results to chat</li>
+
+        </ul>
+
+        </li>
+
+        <li>Added a <code>brand</code> field to physical items<ul>
+
+        <li>All compendia provided by the system have been migrated</li>
+
+        <li>We so not provide any migrations for in world items as there are to
+        many edge cases to reliably do this</li>
+
+        </ul>
+
+        </li>
+
+        <li>Added many many new icons for the new Compendia</li>
+
+        <li>You can now pass an ablation modifier via the /red command<ul>
+
+        <li>Example: <code>/red 6d6a2</code> will generate a 6d6 damage roll as
+        it always did, but when the damage is applied to tokens the armor will
+        be ablated by 2</li>
+
+        <li>Reminder: if using any roll modifiers and the card description
+        modifier (#), the card description modifier must be the last one used on
+        the line. This has always been the case, just calling it out here as
+        this now adds an additional modifier.</li>
+
+        </ul>
+
+        </li>
+
+        <li>Upgrade items can now have ActiveEffects added to them and activated
+        when the item they are installed into is equipped</li>
+
+        </ul>
+
+        <h3>Changes</h3>
+
+        <h4>Sheet Rewrites</h4>
+
+        <p>This release brings lots of Sheet changes to fix a lot of wonk
+        exposed by the font change in the last release, reduce code complexity
+        behind the scenes, and add more information and functionality to the
+        sheets.</p>
+
+        <ul>
+
+        <li>Character Sheet<ul>
+
+        <li>Stats block<ul>
+
+        <li>Refactored for better layout</li>
+
+        <li>Allows 2 digit values for EMP/LUCK</li>
+
+        </ul>
+
+        </li>
+
+        <li>Info block<ul>
+
+        <li>Rewrite to add more functionality</li>
+
+        <li>Move Eurobucks from Gear</li>
+
+        <li>Move Reputation from Lifepath tab<ul>
+
+        <li>Move Facedown roll from Fight tab to Reputation section</li>
+
+        </ul>
+
+        </li>
+
+        <li>Move Sheet Search/Filter from right pane no man&#39;s land<ul>
+
+        <li>This removes the System Option and is displayed for all users</li>
+
+        <li>Enable automatic searching when typing</li>
+
+        </ul>
+
+        </li>
+
+        <li>Remove the HP/Humanity Calculators<ul>
+
+        <li>Recalc functionality moved to Section title</li>
+
+        </ul>
+
+        </li>
+
+        </ul>
+
+        </li>
+
+        <li>Fight Tab<ul>
+
+        <li>Weapons<ul>
+
+        <li>Move Weapon actions (Reload etc.) to take up less space</li>
+
+        <li>Only show <code>Autofire</code> or <code>Suppressive</code> if
+        configured</li>
+
+        <li>Show loaded Ammo Type</li>
+
+        <li>Show weapon stats<ul>
+
+        <li>ROF</li>
+
+        <li>Attack Modifier</li>
+
+        <li>Damage</li>
+
+        <li>Hands Required</li>
+
+        </ul>
+
+        </li>
+
+        </ul>
+
+        </li>
+
+        <li>Armor<ul>
+
+        <li>Add Armor Image</li>
+
+        <li>Update the Layout</li>
+
+        </ul>
+
+        </li>
+
+        <li>Critical Injuries<ul>
+
+        <li>Add Critical Injury Image</li>
+
+        <li>Display <code>Death Save +1</code> if an Injury increases the Death
+        Save</li>
+
+        <li>Display the name of any Active Effects that are applied</li>
+
+        </ul>
+
+        </li>
+
+        </ul>
+
+        </li>
+
+        </ul>
+
+        </li>
+
+        <li>Mook Sheet<ul>
+
+        <li>Use the same Weapon block code as the character sheet</li>
+
+        <li>Use the same Armor block code as the character sheet</li>
+
+        <li>Support item upgrades on the mook sheet (issue #779)</li>
+
+        </ul>
+
+        </li>
+
+        <li>Black Ice Sheet<ul>
+
+        <li>Complete re-write</li>
+
+        <li>Adds <code>damage</code> field</li>
+
+        <li>Copies Image from program along with stats</li>
+
+        </ul>
+
+        </li>
+
+        <li>Item Sheet<ul>
+
+        <li>Slight Rewrite of header</li>
+
+        </ul>
+
+        </li>
+
+        </ul>
+
+        <h4>Ammo Modifies Weapon Damage</h4>
+
+        <p>Ammo can now modify weapon damage / autofire maximums. This supports
+        ammo which overrides the weapon damage (e.g. shotgun shells), ammo which
+        does no damage (e.g. sleep ammo), and ammo which adds/subtracts from the
+        weapon damage (junk ammo). Similarly, ammo can modify the autofire
+        maximum of the base weapon (junk ammo).</p>
+
+        <h4>Other Changes</h4>
+
+        <ul>
+
+        <li>Updated the background and header images to new versions by Rayane
+        Souizi &quot;Wizi&quot;</li>
+
+        <li>Ammo selection dropdown now shows stack size</li>
+
+        <li>Changed the default weapon to use the default weapon icon</li>
+
+        <li><code>source</code> field for items has been split into 2 separate
+        Fields<ul>
+
+        <li><code>source.book</code></li>
+
+        <li><code>source.page</code></li>
+
+        </ul>
+
+        </li>
+
+        <li>Updated compendia icons for armor</li>
+
+        <li>Reordered system systems</li>
+
+        <li>Adjusted the wording of existing Elflines items to better fit their
+        function</li>
+
+        <li>Updated default icons for Black ICE and Demons</li>
+
+        <li>Containers configured as shops now default to buying all at
+        100%</li>
+
+        <li>Removed duplicated suffixes on ammo selection</li>
+
+        <li>Clicking reload when you are out of an ammo type will bring up the
+        switch ammo dialogue</li>
+
+        </ul>
+
+        <h3>Bug Fixes</h3>
+
+        <ul>
+
+        <li>Fixed a capitalisation issue in the medical grade cyber limbs.
+        Thanks ButchAmy!</li>
+
+        <li>Fixed incorrect page reference numbers for medical grade cyber
+        limbs</li>
+
+        <li>Fixed medical grade cyber limbs incorrectly accepting upgrades</li>
+
+        <li>Fixed a typo in the underbarrel grenade launcher description</li>
+
+        <li>Added back the underbarrel shotgun that was accidentally
+        deleted</li>
+
+        <li>Dragging document links to item descriptions links the document
+        correctly</li>
+
+        <li>#703 - Fixed issue where GM dropping tokens on the canvas would
+        cause a Player-facing permissions error</li>
+
+        <li>#700 - Fixed issue where creating BI/Demon/Container tokens on the
+        canvas would cause an error in the console</li>
+
+        <li>Fixed missing tool-tip text in compendia settings</li>
+
+        <li>Fixed incorrect rounding on the flamethrower and thrown weapon
+        Icons</li>
+
+        <li>Removed duplicate Smart Lens Cyberware</li>
+
+        <li>Fixed no DV table being set for the pop-up grenade launcher. Thanks
+        diwako!</li>
+
+        <li>Fixed some incorrect wording for Cyberchairs. Thanks VinceKun!</li>
+
+        <li>Fixed bicycles not being able to accept upgrades</li>
+
+        <li>Fixed description of the Militech Crusher which confused shotgun
+        shells and shotgun slugs</li>
+
+        <li>Fixed not being able to install the correct type of upgrades into a
+        Smart Lens</li>
+
+        <li>#701 - Fixed issue with Black ICE rolling the wrong damage</li>
+
+        <li>Fixed Smart Glasses / Smart Lenses not taking cybereye options</li>
+
+        <li>Fixed issue where GM dropping tokens on the canvas would cause a
+        Player-facing permissions error</li>
+
+        <li>Fixed issue where creating BI/Demon/Container tokens on the canvas
+        would cause an error in the console</li>
+
+        <li>Fixed many places where &#39;NET&#39; was incorrectly formatted as
+        &#39;Net&#39;</li>
+
+        <li>Fixed a couple issues around migration:<ul>
+
+        <li>#681 - Issue where uninstalling installed items was broken if the
+        item was directly installed into the actor and not into a
+        <code>containerType</code> item</li>
+
+        <li>The code was calling createEmbeddedDocument on the TokenDocument
+        however this version of Foundry expects the call to be on the associated
+        actor</li>
+
+        </ul>
+
+        </li>
+
+        <li>#741 - Fixed issue where selling stackable items to a vendor was
+        broken</li>
+
+        <li>Migrating actors that are on scenes in a compendium would fail
+        because the code did UUID lookups and Foundry won&#39;t let you do this
+        synchronously. Added code so if the restoration is for a Compenium
+        actor/item, the lookup is done with an async await.</li>
+
+        <li>Fixed an issue where if migration performs a backup/restore of an
+        installed item, it would delete the original item which was causing the
+        container item to report the incorrect amount of used slots.</li>
+
+        <li>Standardized the passed migration context to
+        actor:*EmbeddedDocuments to isMigrating</li>
+
+        <li>Fixed HTML stripping of item descriptions on the Character
+        sheet</li>
+
+        <li>#705 - When clicking the DV button on a sheet, users would sometimes
+        feel like the Ruler was broken since it wouldn&#39;t show a DV if they
+        did not have the token selected. Functionality has been enhanced:<ul>
+
+        <li>Clicking the DV ruler will now highlight the current set DV table on
+        the associated token</li>
+
+        <li>If the user owns only 1 token of either Character or Mook on a
+        scene, it will default to using the DV settings of that token</li>
+
+        <li>If a user owns multiple tokens of either Character or Mook, a
+        warning message is now thrown when the user clicks the ruler to select a
+        DV telling them they need to select the token before use</li>
+
+        <li>If a user owns multiple tokens of either Character or Mook and has
+        no tokens selected, when they use the ruler, a message is displayed
+        below the distance advising the user to select the token of the DV they
+        want to see</li>
+
+        </ul>
+
+        </li>
+
+        <li>Fixed the usages of restoreOwnedItem to be consistent with
+        backupOwnedItem in that it cleans up the owned item that was
+        created</li>
+
+        <li>#671 - Fixed BlackICE tokens getting corrupted when they were first
+        created because the calls to update the token were passing bad data</li>
+
+        <li>#795 - Fixed incorrect damage from rollcard for programs.</li>
+
+        <li>Fixed Cyberchairs not overriding a users MOVE stat as they should.
+        Thanks Dingo!</li>
+
+        <li>#577 - Restored firemode of weapon after a macro completes to what
+        it was before the macro was executed</li>
+
+        <li>Previously, when unloading ammo that you no longer own the item for,
+        it would leave the bullet count in the weapon but clear the UUID of the
+        ammo in the weapon. This could cause problems when attempting to use
+        that weapon as the bullet type is unknown. Additionally, when reloading,
+        it would only take the bullet difference from the other bullet type
+        instead of the full amount to load the weapon.</li>
+
+        <li>Fixed untranslated skills in active-effect dialog.</li>
+
+        <li>Fixed Combat Utility Belt custom status auto apply an remove
+        handling</li>
+
+        <li>#657 - Fixed issues with dragging various document types to the
+        hotbar.</li>
+
+        </ul>
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    system: {}
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: 13
+      createdTime: 1795058286674
+      lastModifiedBy: 00CPRBBuildBot00
+      modifiedTime: 1795058286674
+      systemVersion: 0.1.0
+  - sort: 86100
+    name: v0.86.1
+    type: text
+    _id: oacwWv5vxSBXhMjl
+    _key: '!journal.pages!8GlPKxl1B2GGrKH2.oacwWv5vxSBXhMjl'
+    title:
+      show: true
+    image: {}
+    text:
+      format: 1
+      content: >
+        <h3>Bug Fixes</h3>
+
+        <ul>
+
+        <li>#683 - Dragging a World Item which has another World Items installed
+        in it and THAT item also has another world item installed in it
+        (Cyberarm-&gt;Cyberdeck (Hardwired)-&gt;Cyberdeck) results in two
+        cyberdecks being created on the actor. This would exponentiate every
+        level of installation if there were more.</li>
+
+        <li>Add text for missing localized string
+        <code>CPR.messages.installInvalidType</code></li>
+
+        <li>#686 - Installing a secondary weapon as a weapon upgrade does not
+        show that upgrade in the Fight Tab</li>
+
+        <li>#693 - The stripHTML() Handlebar helper fails if the passed HTML
+        contains a percentage sign.</li>
+
+        <li>#691 - Actors stored in compendiums and dragged out into worlds were
+        losing information on any items that were installed.</li>
+
+        <li>Fixed the ability to decrement REZ of a running program in the NET
+        tab</li>
+
+        <li>#692 - Code accidentally added <code>programs</code> instead of
+        <code>cyberware</code> for owned cyberware on existing actors. This fix
+        adds <code>cyberware</code> as it should have been however we can&#39;t
+        know if <code>programs</code> was a valid entry for a world, so we are
+        not removing that. It does not impact anything and a GM can manually
+        remove <code>programs</code> from an owned piece of cyberware via the
+        item settings if needed.</li>
+
+        </ul>
+
+        <h3>Changes</h3>
+
+        <ul>
+
+        <li>When <code>Debug Elements in UI</code> is enabled on an item with
+        other installed items in it, the installed items will have their
+        UUID&#39;s displayed to help troubleshooting.</li>
+
+        </ul>
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    system: {}
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: 13
+      createdTime: 1795058286674
+      lastModifiedBy: 00CPRBBuildBot00
+      modifiedTime: 1795058286674
+      systemVersion: 0.1.0
+  - sort: 86000
+    name: v0.86.0
+    type: text
+    _id: M520nWqUlIw7AQ83
+    _key: '!journal.pages!8GlPKxl1B2GGrKH2.M520nWqUlIw7AQ83'
+    title:
+      show: true
+    image: {}
+    text:
+      format: 1
+      content: >
+        <h3>Release Specific Notes</h3>
+
+        <p>If you&#39;re a GM and you linked Black-ICE items to tokens on the
+        canvas, you might have noticed that the description would not transfer.
+        We fixed this for new linkages created (issue #623), but for any created
+        since the last release, you&#39;ll have to copy the description over if
+        you want it.</p>
+
+        <p>We have added the ability for all types of Cyberware to be weapons.
+        This means we have removed the Weapons that duplicated this
+        functionality from the Weapons Compendium. This should not affect
+        already made characters but if you want to streamline your
+        Character/Mook Sheets you can remove the old Cyberware and Weapon items
+        and replace with the new ones to access the new functionality.</p>
+
+        <p>In this release we revamped the underlying code which allowed the
+        installation of items (Cyberware, Programs, Upgrades) into a more
+        universal system. In doing this, it removed the previous limitation that
+        only owned items can be upgraded. This now allows GM&#39;s to pre-create
+        custom upgraded items in the world and use them as needed in their
+        games. More details of the new system and these expanded capabilities
+        can be seen in the CHANGELOG.</p>
+
+        <p>If you have any of these items in your world and you changed the name
+        to be something other than what is in the Compendium (ie changed a
+        <code>Skill Chip</code> name to be <code>Perception Skill Chip</code>),
+        you will need to manually update these items to ensure they are accurate
+        per Rules as Written:</p>
+
+        <ul>
+
+        <li>Any <code>Memory chips</code> and <code>Skill chips</code> should
+        have their size set to 1 (was 0 for the previous system)</li>
+
+        <li>Any renamed <code>Chipware Socket</code> should allow both
+        <code>Upgrades</code> and <code>Cyberware</code> to be installed into
+        them and their slot count should be set to 1</li>
+
+        </ul>
+
+        <p>In testing the new system, it occurred to us that under the previous
+        system, it was possible to accidentally install too many items into
+        another item. For instance, an actor may have too many Fashionware items
+        installed (more than 7). If your world contains items/actors that have
+        too many items installed, a warning banner will be displayed during
+        migration to notify you and there will also be a message in the Console
+        providing the same information. Those items will not allow you to
+        install anything additional into them. You can correct these by
+        accessing the item in your world and uninstalling some of the items.</p>
+
+        <p>We <strong>HIGHLY</strong> recommend that when migration is
+        completed, you <strong>ALWAYS</strong> check the console to ensure you
+        did not miss any important messages about your world. Additional details
+        can be found <a
+        href="https://gitlab.com/cyberpunk-red-team/fvtt-cyberpunk-red-core/-/wikis/Release-Information/migrations">here</a></p>
+
+        <h3>New Features</h3>
+
+        <ul>
+
+        <li>Universal Installation System replaces the back end code for
+        installing Cyberware in Actors, Programs in Cyberdecks and Upgrades in
+        other owned Items. This new system provides the following new
+        features:<ul>
+
+        <li>World Items (aka unowned items) can now be upgraded by World
+        Upgrades to allow GMs to create pre-upgraded weapons, armors, etc<ul>
+
+        <li>World Items can only be upgraded by other World Items, so ensure you
+        import any upgrades you want to install into the world</li>
+
+        <li><code>Hint</code>: Import an item &amp; upgrade to the world, open
+        item sheet &amp; click on Installed Items to select upgrade to
+        install</li>
+
+        </ul>
+
+        </li>
+
+        <li>Upgraded items and Loaded weapons can now be drag/transferred
+        between Actors<ul>
+
+        <li>If the destination actor does not have an ammo of the same type, an
+        ammo item is created in their inventory with a quantity of 0</li>
+
+        </ul>
+
+        </li>
+
+        <li>Upgraded items can now be dragged out to the Item Sidebar creating a
+        World Upgraded Item that can then be dragged to other Actors<ul>
+
+        <li>A folder is created to store copies of the installed items. You can
+        not delete a world item which is installed in another item. You must
+        uninstall it first</li>
+
+        </ul>
+
+        </li>
+
+        <li>You can now install that Cyberdeck into the <code>Cyberdeck
+        (Hardwired)</code> Cyberware Item and it is displayed in the
+        <code>Cyber</code> tab as such<ul>
+
+        <li><code>Hint</code>: Click the <code>Install into</code> arrow next to
+        the Cyberdeck item in the Actor inventory</li>
+
+        </ul>
+
+        </li>
+
+        <li>You can now install Chipware into a Chipware Socket and it is
+        displayed in the <code>Cyber</code> tab as such<ul>
+
+        <li><code>Hint</code>: When installng Chipware, drop down the
+        installation icon and select <code>Chipware Socket</code></li>
+
+        </ul>
+
+        </li>
+
+        <li>Vendors now sum the value of the item they are selling + all
+        installed items (upgrades, programs, etc) to determine the total value
+        of the item they are selling<ul>
+
+        <li>Hovering over an item which has items installed in it will display a
+        tool-tip with what is installed</li>
+
+        </ul>
+
+        </li>
+
+        <li>Attempting to delete a World Item installed in another World Item
+        will result in a dialog preventing the deletion and telling you where
+        that item is installed</li>
+
+        </ul>
+
+        </li>
+
+        <li>#442 - Implement a &quot;Smart Snort&quot; feature for drugs which
+        will auto-activate only specific effects when consumed</li>
+
+        <li>#412 - Duplicate Active Effects in the Item Sheet (and Actor
+        sheet)</li>
+
+        <li>#655 - Enable deleting changes in an Active Effect</li>
+
+        <li>#678 - Migrated cyberdecks did not have &quot;program&quot; as a
+        valid installation type</li>
+
+        <li>All Cyberware can now be a weapon</li>
+
+        <li>Added a note making it more clear how under barrel weapons work</li>
+
+        </ul>
+
+        <h3>Changes</h3>
+
+        <ul>
+
+        <li>Change the Crit Injury icon for head injuries</li>
+
+        <li>Change the Crit Injury icons to display before name</li>
+
+        <li>Update Character sheet to show more information for items</li>
+
+        <li>Update wording for Failed rolls</li>
+
+        <li>Babele translation config files added for DLC. Translations will
+        follow later</li>
+
+        <li>The Item Upgrades pack has been renamed from
+        <code>item-upgrades</code> to <code>upgrade-items</code> to be
+        consistent with other pack names</li>
+
+        <li>Update the main system font to Jost for better readability</li>
+
+        <li>Prior to this release, selling an upgraded item to a vendor renamed
+        the item, pre-pending the word <code>Upgraded</code> to the name. Items
+        are no longer renamed and instead, <code>Upgraded</code> is displayed
+        inline if the item is upgraded without changing the item name.</li>
+
+        <li>#448 - Add the ability to &quot;quick fix&quot; a critical injury -
+        resolved for now by making them all Toggled</li>
+
+        <li>#611 - Default to Body table when rolling critical injuries</li>
+
+        <li>#633 - Uninstall of programs from fight tab is failing</li>
+
+        <li>Resizing sheets is now handled by Foundry, removing our custom code
+        to manage it</li>
+
+        <li>Updated the design of the character Effects tab</li>
+
+        <li>Updated the design of the Effect tab in the active effects
+        sheet</li>
+
+        <li>#658 - Unlinked tokens created from actors that had installed items
+        were not updated to point to the token items</li>
+
+        <li>DV now shows before the DV Table name of the ruler label when
+        measuring</li>
+
+        <li>#628 - Rollcard for programs without damage should not show the
+        damage icon in the Rollcard</li>
+
+        <li>Dialog Affirmations now follow Foundry (<code>Confirm</code>,
+        <code>Cancel</code>)</li>
+
+        <li>Set the price of several unpurchasable items to 0</li>
+
+        <li>Removed the poor quality underbarrel grenade launcher, as it
+        isn&#39;t actually a distinct item from the regular underbarrel grenade
+        launcher</li>
+
+        </ul>
+
+        <h3>Bug Fixes</h3>
+
+        <ul>
+
+        <li>#621 - Add ROF to Cyberware Weapons and Weapon Upgrade Weapons on
+        Mook sheet</li>
+
+        <li>ROF now uses localized strings</li>
+
+        <li>Fixed a few minor active effect UI issues<ul>
+
+        <li>Effects listed on the left of the item sheet are only greyed out for
+        disabled effects on owned items</li>
+
+        <li>The toggle on an unowned (world) item persists state</li>
+
+        <li>A better read-only view when viewing effects on an item in a
+        compendium</li>
+
+        </ul>
+
+        </li>
+
+        <li>#625 - Daemon actor does not display notes</li>
+
+        <li>#610 - Cannot Split Stacks of Drugs</li>
+
+        <li>#623 - Populating Black Ice does not copy description</li>
+
+        <li>#604 - Container tabs not collapsing</li>
+
+        <li>#602 - Items not stacking vendors</li>
+
+        <li>#652 - Damage icon missing from Black Ice Sheet:</li>
+
+        <li>Black-ICE can be renamed again</li>
+
+        <li>#632 - Black Ice and Daemons cannot roll initiative</li>
+
+        <li>#656 - Cannot Delete Items From Duplicated Sheet</li>
+
+        <li>Weapon Fields Should be Hidden for Non-weapons in Upgrade Item
+        Settings</li>
+
+        </ul>
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    system: {}
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: 13
+      createdTime: 1795058286675
+      lastModifiedBy: 00CPRBBuildBot00
+      modifiedTime: 1795058286675
+      systemVersion: 0.1.0
+  - sort: 85200
+    name: v0.85.2
+    type: text
+    _id: hmuXLnTlVGuOiErp
+    _key: '!journal.pages!8GlPKxl1B2GGrKH2.hmuXLnTlVGuOiErp'
+    title:
+      show: true
+    image: {}
+    text:
+      format: 1
+      content: >
+        <h3>Bug Fixes</h3>
+
+        <ul>
+
+        <li>Corrected a capitalisation error that was causing the included
+        Dystopian City Streets map to disappear. Thanks to Latcher for spotting
+        this!</li>
+
+        </ul>
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    system: {}
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: 13
+      createdTime: 1795058286675
+      lastModifiedBy: 00CPRBBuildBot00
+      modifiedTime: 1795058286675
+      systemVersion: 0.1.0
+  - sort: 85100
+    name: v0.85.1
+    type: text
+    _id: atbK3f5P37LwXJW9
+    _key: '!journal.pages!8GlPKxl1B2GGrKH2.atbK3f5P37LwXJW9'
+    title:
+      show: true
+    image: {}
+    text:
+      format: 1
+      content: >
+        <h3>Bug Fixes</h3>
+
+        <ul>
+
+        <li>Fixed #624 - NET architecture sheet can&#39;t click generation
+        button</li>
+
+        </ul>
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    system: {}
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: 13
+      createdTime: 1795058286675
+      lastModifiedBy: 00CPRBBuildBot00
+      modifiedTime: 1795058286675
+      systemVersion: 0.1.0
+  - sort: 85000
+    name: v0.85.0
+    type: text
+    _id: tz0xWBqvX5Kvfv7c
+    _key: '!journal.pages!8GlPKxl1B2GGrKH2.tz0xWBqvX5Kvfv7c'
+    title:
+      show: true
+    image: {}
+    text:
+      format: 1
+      content: >
+        <h3>New Features</h3>
+
+        <ul>
+
+        <li>Added 12 new guns from The 12 Days of Gunmas</li>
+
+        <li>Added 12 new guns and 1 new attachment from Woodchipper’s
+        Garage</li>
+
+        <li>Added 2 new cyberware, 1 new gun, and 1 new clothing from Micro
+        Chrome</li>
+
+        <li>Added 1 new vehicle and 2 new items from Spinning Your Wheels</li>
+
+        <li>Added 2 new items from Cyberchairs</li>
+
+        <li>Added &#39;Paintballs&#39; and &#39;Custom&#39; ammo varieties</li>
+
+        <li>Added &#39;Acid&#39; and &#39;Special&#39; ammo types</li>
+
+        <li>Added Basic, Acid, Biotoxin, and Poison paintballs</li>
+
+        <li>Added new icons for the Basic, Acid, Biotoxin, and Poison
+        paintballs. Thanks Mirrandin!</li>
+
+        <li>Added custom ammo used by the Malorian Arms Sub-Flechette Gun, the
+        Nova Model 757 Cityhunter, and the Sternmeyer M-02 Heavy Rifle</li>
+
+        <li>Added icons for the Underbarrel Shotgun, the Underbarrel Grenade
+        Launcher and the (new) Poor Quality Underbarrel Grenade Launcher</li>
+
+        <li>Added new icons for the Chipware Compartment, the Smart Lens, the
+        Inline Skates, and the Skateboard</li>
+
+        <li>Added 8 new vehicle icons</li>
+
+        <li>Added new icons for the Bodyweight Suit, the Bulletproof Shield, and
+        generic head armor</li>
+
+        <li>Added new icons for the Body and Head Injury Tables</li>
+
+        <li>#565 - The amount ammo reduces SP on hit can now be configured in
+        the item, and compendium items have been updated to make use of
+        this</li>
+
+        <li>Added support for choosing any skill for use with a weapon, covering
+        DLC and potential future source books</li>
+
+        <li>Added descriptions to various upgrades that were missing them</li>
+
+        <li>Added page references to all clothing items and critical
+        injuries</li>
+
+        <li>#444 - Russian Localization Added. Thanks to our translators
+        @openmanv and @kurigohan.</li>
+
+        </ul>
+
+        <h3>Changes</h3>
+
+        <ul>
+
+        <li>#482 - The Babele module should no longer require renaming files or
+        directories to make it work</li>
+
+        <li>#585 - Renamed ammo to list the weapon first and then the type
+        (<code>Basic Rifle</code> -&gt; <code>Rifle (Basic)</code>) to enable
+        easier browsing and consistency with other naming schemes</li>
+
+        <li>Renamed the Extended Magazine and Drum Magazine upgrades (<code>SMG
+        Drum Magazine</code> -&gt; <code>Drum Magazine (SMG)</code>) to enable
+        easier browsing and consistency with other naming schemes</li>
+
+        <li>Changed the Extended Magazine and Drum Magazine upgrades to use the
+        Ammo icon instead of the default icon</li>
+
+        <li>Improved the visibility of the thumbnail image for the included NET
+        Architecture scenes</li>
+
+        <li>Renamed the <code>Free</code> price category to <code>No
+        Price</code></li>
+
+        <li>Use Foundry tooltips instead of browser tooltips</li>
+
+        <li>#600 - Standardised raw <code>.svg</code> graphics to be squares,
+        with any rounding applied later</li>
+
+        <li>Adjusted <code>vial_poison.svg</code> to better match other
+        icons</li>
+
+        <li>Standardised the x-axis and y-axis offsets of the filters applied to
+        <code>.svg</code> graphics</li>
+
+        <li>Capped the drop shadow intensity of the <code>.svg</code> graphics
+        at <code>stdDeviation=&quot;15&quot;</code>. This will make some of the
+        darker graphics easier to read</li>
+
+        <li>Adjusted the formatting of the credits to improve readability</li>
+
+        <li>Where weapon features aren&#39;t currently supported, a note has
+        been added to that weapons description</li>
+
+        <li>Changed the magazine upgrades to use <code>override</code> instead
+        of <code>modifier</code></li>
+
+        </ul>
+
+        <h3>Bug Fixes</h3>
+
+        <ul>
+
+        <li>Aligned the second column on the gear tab so it is not all over the
+        place</li>
+
+        <li>Fixed missing thumbnail image for the included Dystopian City
+        Junction map</li>
+
+        <li>Corrected the name format of the included maps</li>
+
+        <li>Corrected a typo in the name of the Excellent Heavy SMG</li>
+
+        <li>Corrected a typo in the Battery Pack ammo description</li>
+
+        <li>Fixed the Incendiary Shotgun Slug using the wrong icon</li>
+
+        <li>#453 - Fixed strings that could not be translated properly</li>
+
+        <li>Fixed images in the item sheets for a number of compendium
+        items</li>
+
+        <li>#601 - Rolled critical injuries do not apply active effects</li>
+
+        <li>Fixed Dargun doing 8d6 instead of 4d6 damage, thanks Sryth!</li>
+
+        <li>Fixed incorrect grouping in several <code>.svg</code> graphics which
+        caused filters to not be applied correctly</li>
+
+        <li>Fixed the W I D E Wound State heart not displaying properly on the
+        actor sheet</li>
+
+        <li>#592 - Fixed some <code>.svg</code> icons not showing up properly in
+        the UI</li>
+
+        <li>Adjusted the size, spacing, and formatting of the ammo icons. This
+        fixed a few minor GFX bugs, and made them look more cohesive. Thanks
+        Mirrandin!</li>
+
+        </ul>
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    system: {}
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: 13
+      createdTime: 1795058286676
+      lastModifiedBy: 00CPRBBuildBot00
+      modifiedTime: 1795058286676
+      systemVersion: 0.1.0
+  - sort: 84100
+    name: v0.84.1
+    type: text
+    _id: GuXw1xPZmBYA2Pct
+    _key: '!journal.pages!8GlPKxl1B2GGrKH2.GuXw1xPZmBYA2Pct'
+    title:
+      show: true
+    image: {}
+    text:
+      format: 1
+      content: |
+        <h3>Bug Fixes</h3>
+        <ul>
+        <li>Fix HTML Stripping in item descriptions on character sheets</li>
+        <li>Fix Create/Edit Role Ability dialog not submitting.</li>
+        <li>#583 - Using ledger re-applies all Active Effects</li>
+        </ul>
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    system: {}
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: 13
+      createdTime: 1795058286676
+      lastModifiedBy: 00CPRBBuildBot00
+      modifiedTime: 1795058286676
+      systemVersion: 0.1.0
+  - sort: 84000
+    name: v0.84.0
+    type: text
+    _id: EbibDLK6jrJSTia9
+    _key: '!journal.pages!8GlPKxl1B2GGrKH2.EbibDLK6jrJSTia9'
+    title:
+      show: true
+    image: {}
+    text:
+      format: 1
+      content: >
+        <h3>Release Specific Instructions</h3>
+
+        <p>In this release we read Critical Injuries and DV Tables directly from
+        the system compendia. As such if you are using the Critical Injuries
+        unmodified from the RED Corebook you can delete the previously imported
+        &quot;Critical Injuries (Head)&quot; and &quot;Critical Injuries
+        (Body)&quot; items as well as the &quot;Critical Injury Tables&quot; and
+        &quot;DV Rolltables&quot; Roll Table</p>
+
+        <p>If you are using modified Critical Injuries please check out <a
+        href="https://gitlab.com/cyberpunk-red-team/fvtt-cyberpunk-red-core/-/wikis/System-Documentation/Items/Critical-Injuries#configuring-home-brew-injuries">this</a>
+        Wiki article on how to use Homebrew Injuries. The same process can also
+        be used with Homebrew DV Tables following this <a
+        href="https://gitlab.com/cyberpunk-red-team/fvtt-cyberpunk-red-core/-/wikis/System-Documentation/DV-Tables#configuring-home-brew-dv-tables">Wiki</a>
+        article.</p>
+
+        <h3>New Features</h3>
+
+        <ul>
+
+        <li>Revamped automatic damage application:<ul>
+
+        <li>Shields are taken into account</li>
+
+        <li>Damage reduction active effects and role effects are taken into
+        account</li>
+
+        <li>Zap now counts as an &quot;attack&quot; and you can roll damage from
+        the chat card</li>
+
+        <li>Roll damage from program attack cards</li>
+
+        </ul>
+
+        </li>
+
+        </ul>
+
+        <h3>Changes</h3>
+
+        <ul>
+
+        <li>#434 - Users no longer need to import compendia to use DV
+        measurements or roll critical injuries</li>
+
+        <li>Drugs can now be equipped, owned, or carried</li>
+
+        <li>Moved created migrationFolder management on CPRMigration and moved
+        backupOwnedItem to CPRMigration as it will probably become necessary if
+        we have more ActiveEffect changes in the future</li>
+
+        <li>UI Improvements:<ul>
+
+        <li>The gear tab of the character sheet now displays icons and is more
+        readable/clear</li>
+
+        <li>Better spacing to multiple headers in the character sheet</li>
+
+        <li>Added icons to the container inventory</li>
+
+        <li>Removed action label on container sheets since it was poorly aligned
+        and the buttons are self-explanatory</li>
+
+        <li>Add Slot details to Item Upgrade Dialogue</li>
+
+        </ul>
+
+        </li>
+
+        <li>#539 - Add ROF to weapons in the fight tab</li>
+
+        <li>Hide/Show <code>Used Upgrade Slots</code> if an item has slots</li>
+
+        <li>#555 - Create Elflines Online Compendium as a Compendium not a
+        macro</li>
+
+        <li>The Role block in the left pane of the character sheet is now just a
+        simple text box. Active NET Role is now set from the NET section of the
+        Fight tab. This should be a lot clearer to users and require less
+        maintenance.</li>
+
+        </ul>
+
+        <h3>Bug Fixes</h3>
+
+        <ul>
+
+        <li>#553 - Macros can be dragged to the hotbar</li>
+
+        <li>#546 - Techscanner now properly gives bonuses to Cybertech and
+        Weaponstech</li>
+
+        <li>#547 - Fixed the code so upgrades to attackmod are now taken into
+        consideration</li>
+
+        <li>#554 - Introduced new price category <code>Dirt Cheap</code>.
+        Changed the code to store Price Categories as config data
+        (<code>config.js</code>) and altered code to dynamically display the
+        price categories based on the price passed
+        <code>cprGetPriceCategory</code>. The <code>Valueable</code> mixin code
+        was also adjusted to utilize this single location of Price Categories.
+        Any item priced &gt; 0 or &lt; the second category will be lumped into
+        the lowest category tier. Example, while <code>Dirt Cheap</code> is not
+        supposed to start until <code>5 eb</code>, there&#39;s no category for
+        <code>0-4 eb</code> so instead of it being in the <code>free</code>
+        category, it is in the <code>Dirt Cheap</code> category.</li>
+
+        <li>#549 - stop reordering items from the role list of abilities after
+        adding points to them (ex: Tech and Solo)</li>
+
+        <li>#471 - On a Macbook, the <code>Command</code> key can now be used in
+        lieu of the <code>Control</code> key to skip roll dialogs</li>
+
+        <li>#557 - Fix the variety of Shotgun Smart Slugs</li>
+
+        <li>#559 - Fix multiple areas where the skill names were not being
+        translated properly</li>
+
+        <li>#560 - Fixed <code>Initiative Reaction</code> to apply to initiative
+        rolls</li>
+
+        <li>Fixed issued where the image on a sheet would overflow onto the
+        sheet data</li>
+
+        <li>Fixed issue where item images were no longer displaying on the item
+        sheets</li>
+
+        </ul>
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    system: {}
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: 13
+      createdTime: 1795058286676
+      lastModifiedBy: 00CPRBBuildBot00
+      modifiedTime: 1795058286676
+      systemVersion: 0.1.0
+  - sort: 83100
+    name: v0.83.1
+    type: text
+    _id: l1eao2aUlhi123cI
+    _key: '!journal.pages!8GlPKxl1B2GGrKH2.l1eao2aUlhi123cI'
+    title:
+      show: true
+    image: {}
+    text:
+      format: 1
+      content: >
+        <h3>Bug Fixes</h3>
+
+        <ul>
+
+        <li>#529 - Fix non-shop containers having the wrong button</li>
+
+        <li>#536 - Spelling mistake: &quot;Ememies&quot; (English)</li>
+
+        <li>#495 - Ability to use UUID links in Character sheets or Item
+        sheets</li>
+
+        <li>Fixed location of Lifestyle Data for Tragic Love Affairs and
+        Affectations</li>
+
+        <li>Fix rolling initiative before combat has started</li>
+
+        <li>Fix weapon upgrades that are secondary weapons to work
+        correctly</li>
+
+        <li>Fix cyberdeck program installation where it was adding the item._id
+        under item.system</li>
+
+        <li>Fixed regression where filteredItems was re-introduced back into the
+        system. This was replaced with actor.itemTypes in 0.82.0</li>
+
+        <li>Fixed an issue where attempting to delete a ledger line would throw
+        an error</li>
+
+        <li>Fixed a couple migration issues:<ul>
+
+        <li>When a migration failed for any reason, on the next run through it
+        could corrupt upgraded items</li>
+
+        <li>When running migration through multiple levels of migration, it was
+        possible that the world data model version would be set incorrectly
+        because the code did not await the update of the world data model
+        version. This would cause migration to execute a second time which may
+        cause problems.</li>
+
+        </ul>
+
+        </li>
+
+        </ul>
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    system: {}
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: 13
+      createdTime: 1795058286676
+      lastModifiedBy: 00CPRBBuildBot00
+      modifiedTime: 1795058286676
+      systemVersion: 0.1.0
+  - sort: 83000
+    name: v0.83.0
+    type: text
+    _id: OHRvNbMQM0hyNdG7
+    _key: '!journal.pages!8GlPKxl1B2GGrKH2.OHRvNbMQM0hyNdG7'
+    title:
+      show: true
+    image: {}
+    text:
+      format: 1
+      content: >
+        <h3>New Features</h3>
+
+        <ul>
+
+        <li>New UI for modifying Mook skills on the Mook sheet</li>
+
+        <li>Drugs can be used in the Mook sheet</li>
+
+        <li>Stackable items can be dragged to the Mook sheet and stacked
+        properly</li>
+
+        </ul>
+
+        <h3>Changes</h3>
+
+        <ul>
+
+        <li>Automatic babele folder configuration, so that it does not have to
+        be set by the user</li>
+
+        <li>Mook portrait is always shown</li>
+
+        <li>A few minor UI improvements to the Mook sheet</li>
+
+        </ul>
+
+        <h3>Bug Fixes</h3>
+
+        <ul>
+
+        <li>#476 - Vehicles cost can now be edited</li>
+
+        <li>Cyberware &amp; Upgrade templates still had some references to .data
+        causing the shim to fire</li>
+
+        <li>#469 - Fixed icon display for Foreign Object Critical in Rollable
+        Tables</li>
+
+        <li>#507 - Black ICE Class does not appear to save</li>
+
+        <li>#520 - Splitting items works again</li>
+
+        </ul>
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    system: {}
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: 13
+      createdTime: 1795058286677
+      lastModifiedBy: 00CPRBBuildBot00
+      modifiedTime: 1795058286677
+      systemVersion: 0.1.0
+  - sort: 82100
+    name: v0.82.1
+    type: text
+    _id: Dy9b7dO6ERWTNDLv
+    _key: '!journal.pages!8GlPKxl1B2GGrKH2.Dy9b7dO6ERWTNDLv'
+    title:
+      show: true
+    image: {}
+    text:
+      format: 1
+      content: |
+        <ul>
+        <li>Fix an issue where the mook sheet notes were not writeable</li>
+        <li>#494 - Cyberware weapons were corrupting data points</li>
+        </ul>
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    system: {}
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: 13
+      createdTime: 1795058286677
+      lastModifiedBy: 00CPRBBuildBot00
+      modifiedTime: 1795058286677
+      systemVersion: 0.1.0
+  - sort: 82000
+    name: v0.82.0
+    type: text
+    _id: awMUNqXTf3VNKTEJ
+    _key: '!journal.pages!8GlPKxl1B2GGrKH2.awMUNqXTf3VNKTEJ'
+    title:
+      show: true
+    image: {}
+    text:
+      format: 1
+      content: >
+        <h3>New Features</h3>
+
+        <ul>
+
+        <li>Foundry V10 Compatibility</li>
+
+        <li>Spanish translation! Thank you ZRAAA78!</li>
+
+        </ul>
+
+        <h3>Bug Fixes</h3>
+
+        <ul>
+
+        <li>#473 - Fashionware foundational item not migrated to v10</li>
+
+        <li>#472 - EMP &amp; Luck Values/Max greater than 9 mess with the
+        formatting. If a user enters a value &gt; 9, a warning banner is shown
+        letting them know there will be formatting issues and the formatting
+        changes to make it more obvious something is amiss.</li>
+
+        <li>#468 - Actor image goes outside border over text fixed (overflow
+        hidden).</li>
+
+        <li>#474 - Replaced <code>filteredItems</code> on <code>Item</code>
+        types with scoped, relative properties called
+        <code>relativeSkills</code> and <code>relativeAmmo</code> for specific
+        items which require these data points.</li>
+
+        <li>Replaced all instances of filteredItems with actor.itemTypes (native
+        to Foundry). This addressed an issue causing very slow loading times of
+        the resources tab in the token configuration dialog.</li>
+
+        <li>Removed the need for installedPrograms data to be stored on the
+        actor which was noticed during the filteredItems cleanup.</li>
+
+        <li>#490 - Vehicles still using v10 data/system shim.</li>
+
+        <li>#486 - Autofire Skill correctly used when autofire toggle applied in
+        fight tab</li>
+
+        </ul>
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    system: {}
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: 13
+      createdTime: 1795058286677
+      lastModifiedBy: 00CPRBBuildBot00
+      modifiedTime: 1795058286677
+      systemVersion: 0.1.0
+  - sort: 81500
+    name: v0.81.5
+    type: text
+    _id: HtLtjg4QgGsFoN62
+    _key: '!journal.pages!8GlPKxl1B2GGrKH2.HtLtjg4QgGsFoN62'
+    title:
+      show: true
+    image: {}
+    text:
+      format: 1
+      content: >
+        <ul>
+
+        <li>467 - Fix shield ablation arrow in Fight Tab to be functional</li>
+
+        <li>461 - Throw an exception if someone enters a decimal point when
+        modifying eurobucks</li>
+
+        <li>477 - Autofire functionality is not working from the Fight Tab</li>
+
+        <li>468 - Actor image goes outside border over text</li>
+
+        <li>Item Upgrades &amp; Cyberware which are weapons no longer get their
+        item data corrupted when opening the item sheet</li>
+
+        </ul>
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    system: {}
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: 13
+      createdTime: 1795058286677
+      lastModifiedBy: 00CPRBBuildBot00
+      modifiedTime: 1795058286677
+      systemVersion: 0.1.0
+  - sort: 81400
+    name: v0.81.4
+    type: text
+    _id: pc4fk6C25N9TNx1d
+    _key: '!journal.pages!8GlPKxl1B2GGrKH2.pc4fk6C25N9TNx1d'
+    title:
+      show: true
+    image: {}
+    text:
+      format: 1
+      content: >
+        <ul>
+
+        <li>464 - Fix issue where containers corrupt eurobucks amount for
+        non-stackable items</li>
+
+        </ul>
+
+        <h3>New Features</h3>
+
+        <ul>
+
+        <li>Polish support available!</li>
+
+        </ul>
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    system: {}
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: 13
+      createdTime: 1795058286677
+      lastModifiedBy: 00CPRBBuildBot00
+      modifiedTime: 1795058286677
+      systemVersion: 0.1.0
+  - sort: 81300
+    name: v0.81.3
+    type: text
+    _id: B6X1gXZxkqJGG839
+    _key: '!journal.pages!8GlPKxl1B2GGrKH2.B6X1gXZxkqJGG839'
+    title:
+      show: true
+    image: {}
+    text:
+      format: 1
+      content: >
+        <h3>Bug Fixes</h3>
+
+        <ul>
+
+        <li>When installing cyberware and selecting <code>None</code> for the
+        Humanity Loss, the maximum humanity was not being decremented forcing
+        one to re-calculate it using the calculator.</li>
+
+        <li>Corrected an issue with Compendium Migration where
+        <code>Scene</code> type Compendia was not properly being migrated.</li>
+
+        <li>#437 - Chat Card shows armor ablation even if target has no
+        armor</li>
+
+        <li>#419 - Invert function of CTRL Rolls creates an issue with Primary
+        Role Abilities</li>
+
+        </ul>
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    system: {}
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: 13
+      createdTime: 1795058286677
+      lastModifiedBy: 00CPRBBuildBot00
+      modifiedTime: 1795058286677
+      systemVersion: 0.1.0
+  - sort: 81200
+    name: v0.81.2
+    type: text
+    _id: SAfzwjXjNziHWvGb
+    _key: '!journal.pages!8GlPKxl1B2GGrKH2.SAfzwjXjNziHWvGb'
+    title:
+      show: true
+    image: {}
+    text:
+      format: 1
+      content: >
+        <h3>Bug Fixes</h3>
+
+        <ul>
+
+        <li>#458 - The rulers for the DV Calculation is broken for tables with
+        regexp characters in the name [such as (Autofire)]</li>
+
+        <li>#455 - Containers/Vendors issues (non-English settings)</li>
+
+        </ul>
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    system: {}
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: 13
+      createdTime: 1795058286677
+      lastModifiedBy: 00CPRBBuildBot00
+      modifiedTime: 1795058286677
+      systemVersion: 0.1.0
+  - sort: 81100
+    name: v0.81.1
+    type: text
+    _id: RmSoA7BFycBVwMms
+    _key: '!journal.pages!8GlPKxl1B2GGrKH2.RmSoA7BFycBVwMms'
+    title:
+      show: true
+    image: {}
+    text:
+      format: 1
+      content: >
+        <h3>Bug Fixes</h3>
+
+        <ul>
+
+        <li>#456 - Selling non-stackable items to vendors results in a NaN offer
+        from the vendor</li>
+
+        <li>#454 - Kendachi Mono-Three has Incorrect Attack Bonus</li>
+
+        <li>#452 - Migrated Excellent Quality Weapons have no Bonus to
+        Attack</li>
+
+        <li>#451 - All Migrated Weapon Icons Changed to Heavy Pistol</li>
+
+        </ul>
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    system: {}
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: 13
+      createdTime: 1795058286677
+      lastModifiedBy: 00CPRBBuildBot00
+      modifiedTime: 1795058286677
+      systemVersion: 0.1.0
+  - sort: 81000
+    name: v0.81.0
+    type: text
+    _id: 2VAFG0AVSfb3bpHo
+    _key: '!journal.pages!8GlPKxl1B2GGrKH2.2VAFG0AVSfb3bpHo'
+    title:
+      show: true
+    image: {}
+    text:
+      format: 1
+      content: >
+        <h3>New Features</h3>
+
+        <ul>
+
+        <li>#225 - Active effects for Items<ul>
+
+        <li>Active Effects are a Foundry feature that allow items to apply
+        modifications to stats and skills of characters in the game. Active
+        Effects can also be added to Characters arbitrarily without associating
+        to an item.</li>
+
+        <li>An Effects tab on the actor sheet has been added to summarize where
+        active effects are coming from. From there character-level effects can
+        be managed. (create/toggle/edit/delete). Effects from Items cannot be
+        edited or deleted from this tab. Mooks do not yet enjoy Active
+        Effects.</li>
+
+        <li>An Active Effect has a &quot;usage&quot; associated with it on an
+        item. This affects when the effect will be applied. Examples are when
+        carried, when equipped, toggling it on/off yourself or always on. Some
+        specialized ones exist too: Cyberware allows for &quot;when
+        installed.&quot; More may be added in the future.</li>
+
+        <li>The following item types can have Active Effects added to them:
+        armor, clothing, drugs (more on that next), gear, cyberware, weapons,
+        and injuries (see #290).</li>
+
+        <li>Active effects can be applied to stats, skills, role abilities, a
+        handful of derived stats (like HP), or custom keys in a manner similar
+        to what 5E expects. Only plain addition or subtraction modes are
+        supported.</li>
+
+        <li>A MOD column has been added to the Role tab in a manner similar to
+        what we have for skills already. Like skills, this makes it clear which
+        abilities are being affected by an Active Effect.</li>
+
+        <li>Arbitrary skill mods on characters cannot be set in the character
+        sheet any more, that column shows mods coming from active effects now.
+        You can still create skill mods with active effects using the Effects
+        tab.</li>
+
+        <li>Active effects can affect skills on a character, even custom skills.
+        Note that there is a known issue where a custom skill does not always
+        show up the first time any character is opened. (see issue #440 for
+        details) Closing an reopening the sheet fixes it for the rest of that
+        session.</li>
+
+        </ul>
+
+        </li>
+
+        <li>#305 - Drugs and Consumables<ul>
+
+        <li>The Drug item type has been added and has a unique action and usage.
+        This is meant to model consumables, meaning items that stack and can be
+        consumed to enjoy some stat or skill benefit.</li>
+
+        <li>Consuming a drug will reduce the amount by 1 and enable any active
+        effects with the &quot;when consumed&quot; usage set.</li>
+
+        <li>If you implemented drugs with a different item type before you may
+        want to re-create them with the new type.</li>
+
+        </ul>
+
+        </li>
+
+        <li>Feature Request #295: EB Ledger for Shop Container Actors</li>
+
+        <li>Feature Add: Player ability to sell to Vendors by drag/dropping from
+        character sheet to Vendor.<ul>
+
+        <li>Vendors have been enhanced with the ability to allow players to sell
+        to them. The type of items the vendor is willing to purchase is
+        configurable and each item type can have a set percentage to offer for
+        to purchase the item. Example: Setting armor purchase percentage to 80,
+        will offer a player 80eb for a piece of armor that has a value of
+        100eb.</li>
+
+        </ul>
+
+        </li>
+
+        <li>Feature Request #179: Add ability to track reputation and roll face
+        down (Works for Mooks as well since MR !625).</li>
+
+        <li>Add Light/Medium/Heavy/Very Heavy Generic Melee Weapons.</li>
+
+        <li>Support for the Drag Ruler module</li>
+
+        <li>Feature Request #424: Ability to use LUCK on Stat, Skill, Attack,
+        Program, Cyberdeck, and Interface/Charismatic Impact rolls.
+        Automatically deducts from character sheet.</li>
+
+        <li>#414 - German is now a supported language. Most game system text
+        (excluding pre-made items) will appear in this language if set in game
+        settings. Thank you to our German translators: High123, Similar and
+        Tealk.</li>
+
+        </ul>
+
+        <h3>Changes</h3>
+
+        <ul>
+
+        <li>Feature Request #352: Removed the fixed height CSS for the
+        &quot;Player Notes&quot; section in the lifepath tab for a better
+        writing/reading experience</li>
+
+        <li>Consolidated gain, lose and set ledger functions for EB, IP and
+        Reputation to make it more manageable</li>
+
+        <li>#244 - Remove unused data points in the template</li>
+
+        <li>Substantial refactoring of the item code to support Active Effects
+        and improve maintainability.</li>
+
+        <li>Added possibility to describe a &quot;/red&quot; roll with a
+        description, e.g. &quot;/red 1d10 # This is my roll!&quot;. The
+        description of individual dice is not possible</li>
+
+        <li>Feature Request #378: Add ability to share actor artwork to players
+        from the character sheet by right clicking on the Actor&#39;s
+        image.</li>
+
+        <li>Feature Request #379: Added ability to populate a NET architecture
+        with the help of rolltables. It also rolls for the number of floors
+        (3d6) and how many branches there should be (see p. 210 in the
+        book)</li>
+
+        <li>Even more icons!<ul>
+
+        <li>Icons for each street drug</li>
+
+        <li>Icons for each pharmaceutical</li>
+
+        <li>Even more status icons</li>
+
+        </ul>
+
+        </li>
+
+        <li>Change Character sheet Wound State to unique icons rather than the
+        font-awesome smileyfaces</li>
+
+        <li>CUB Condition Map json file, ready to be imported to CUB Condition
+        Lab</li>
+
+        <li>Format Eurobucks displays in a more readable way</li>
+
+        <li>Use fantasy style icons for items when generating the ELO
+        Armory</li>
+
+        <li>Add Head armor generation to ELO Armory Macro</li>
+
+        <li>Add missing Lifepath questions</li>
+
+        <li>Fix ordering of Lifepath items to match Book order</li>
+
+        <li>Rename Excellent/Poor Quality Weapon/Cyberdeck Compendium items for
+        easier sorting</li>
+
+        <li>Add <code>walk</code>/<code>run</code> as derivedStats</li>
+
+        <li>Feature Request #352: Removed the fixed height CSS for the
+        &quot;Player Notes&quot; section in the lifepath tab for a better
+        writing/reading experience</li>
+
+        <li>Consolidated gain, lose and set ledger functions for EB, IP and
+        Reputation to make it more manageable</li>
+
+        <li>Renamed included maps to better differentiate them from other map
+        packs</li>
+
+        <li>Containers now default to neutral token disposition</li>
+
+        <li>Added Medtech drugs to the compendium</li>
+
+        <li>Added thrown weapons to the compendium and a thrown weapon DV
+        table</li>
+
+        <li>Clarified the effect of the whiplash head critical injury</li>
+
+        <li>Added a unique icon to the Flamethrower</li>
+
+        <li>Feature Request #308: Renamed &#39;Datapoint&#39; to
+        &#39;Attribute&#39; and renamed &#39;Item Upgrades&#39; to simply
+        &#39;Upgrades&#39;</li>
+
+        <li>Feature Request #330: added Skin Weave and Subdermal Armor to the
+        Armor compendium</li>
+
+        <li>Added a line break to the deathSaveIncrease summary line to enable
+        easier reading</li>
+
+        <li>Adjusted wording for several critical injuries to reduce
+        ambiguities</li>
+
+        <li>Adjusted the formatting of issues templates for easier filling
+        out</li>
+
+        <li>Set upgrade slots to 0 on melee, cyberware, and exotic weapons in
+        the compendium</li>
+
+        <li>Re-wording of Bows/Crossbows description in compendium</li>
+
+        <li>Fix Item Sheet upgrade display count to correctly show upgrade
+        usage</li>
+
+        <li>Greeter text (the post-migration pop-up window) is displayed as HTML
+        rather than plain text</li>
+
+        <li>Changed migration status to use a status bar instead of flooding the
+        screen with status messages</li>
+
+        <li>Ammo can be concealed, and can no longer be &quot;upgraded&quot;.
+        Different ammo types (rubber, toxic, etc) are still intact</li>
+
+        <li>A few changes to your world may have been made as part of migration
+        activities:<ul>
+
+        <li>Some fields on items were given defaults if they are empty. For
+        example a null price or price category is set to something befitting the
+        item type. It is still a guess, but now there is possibly correct data
+        instead of definitely wrong or useless data.</li>
+
+        <li>Clothing and gear upgrades were converted to active effects</li>
+
+        <li>Armor, programs, netarch, vehicles, and weapons cannot be stacked
+        any more. Duplicate items may have been created (up to 50) in
+        players&#39; inventories</li>
+
+        <li>The <em>quality</em> field has been removed from items (weapons,
+        cyberdecks and vehicles) to avoid confusion about whether to change
+        values in other fields. You can still use the name and other fields
+        (such at attack modifier) to express excellent quality items</li>
+
+        <li>Some item types (weapons, vehicles) no longer &quot;stack.&quot;
+        They do not have an amount field any more</li>
+
+        </ul>
+
+        </li>
+
+        </ul>
+
+        <h3>Bug Fixes</h3>
+
+        <ul>
+
+        <li>Corrected an issue when a player did not have proper permissions on
+        a vendor, the purchase would fail, but the player would still be charged
+        for the item</li>
+
+        <li>Fixed the ability to delete items from the Mook sheet</li>
+
+        <li>Fixed #367: As a GM, if you attempted to use a macro to roll a skill
+        without having an actor selected, it failed with a traceback. We now
+        catch this and throw an appropriate message</li>
+
+        <li>Fixed #373: Expansive Shotgun Slug ammunition is now usable with the
+        Shotgun (and not the Heavy Pistol)</li>
+
+        <li>Fixed #380: Corrected various typos</li>
+
+        <li>Corrected various spelling and formatting issues in the
+        changelog</li>
+
+        <li>Fixed #377: Certain clothes have null as description instead of
+        empty string</li>
+
+        <li>Fixed #374: Mook sheets now correctly show the updated magazine size
+        when an item upgrade that changes it is used</li>
+
+        <li>Fixed actor sheet content filter not working anymore</li>
+
+        <li>Fixed #386: Basic weapons in the compendium didn&#39;t have their
+        range tables set</li>
+
+        <li>Fixed #375: Read attackmod for both cyberware &amp; weapons,
+        previously cyberware was ignored</li>
+
+        <li>Fixed #387: Fixed adding macros for cyberware weapons</li>
+
+        <li>Fixed #390: Rubber Shotgun Slugs are considered Heavy Pistol
+        Ammo</li>
+
+        <li>Fixed #416: Excellent Weapons missing +1 to attack</li>
+
+        <li>Fixed #433: Fixed some hard-coded text to now use the localized
+        strings</li>
+
+        <li>Fixed #431: Mook sheets now correctly show the skill total instead
+        of NaN</li>
+
+        <li>Fixes #446 &amp; #447: Fixes issues with Max Humanity and Empathy
+        getting set properly when installing Cyberware</li>
+
+        <li>Fixes #449: The stat value now shows on a stat roll card</li>
+
+        <li>Fixes #450: Unable to delete ledger lines for a container type
+        actor</li>
+
+        </ul>
+
+        <h3>Maintenance Items</h3>
+
+        <ul>
+
+        <li>Moved preCreateItem hook from actor.js to item.js and combined the
+        code of createItem hook from both actor.js and item.js into item.js</li>
+
+        <li>Added a warning popup if a macro is using actor.addCriticalInjury()
+        alerting a user to the eventual deprecation of the method. <a
+        href="https://gitlab.com/cyberpunk-red-team/fvtt-cyberpunk-red-core/-/wikis/System-Documentation/API/addCriticalInjury">Please
+        see the updated API Wiki for details on the new way to create a Critical
+        Injury from a Macro.</a></li>
+
+        <li>Removed shading from the &quot;Cancel&quot; button on dialogs which
+        may have inadvertently made people believe it was the default</li>
+
+        <li>Renamed method _favoriteVisibility to_toggleSectionVisibility and
+        CSS tag toggle-favorite-visibility to toggle-section-visibility as it
+        accurately describes what happens</li>
+
+        <li>Updated the prompt naming for the cyberware installation to be
+        consistent with code</li>
+
+        <li>Consolidated the interface to get Roll Tables from the system into a
+        method in systemUtils that can either use a regular expression or
+        not</li>
+
+        </ul>
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    system: {}
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: 13
+      createdTime: 1795058286679
+      lastModifiedBy: 00CPRBBuildBot00
+      modifiedTime: 1795058286679
+      systemVersion: 0.1.0
+  - sort: 80100
+    name: v0.80.1
+    type: text
+    _id: 35JMs7QDCNuIfUVE
+    _key: '!journal.pages!8GlPKxl1B2GGrKH2.35JMs7QDCNuIfUVE'
+    title:
+      show: true
+    image: {}
+    text:
+      format: 1
+      content: >
+        <h3>Changes</h3>
+
+        <ul>
+
+        <li>Addressed #352: Removed the fixed height CSS for the &quot;Player
+        Notes&quot; section in the lifepath tab for a better writing/reading
+        experience</li>
+
+        <li>Fixed #354 - Item Upgrades should be removable again and additional
+        upgrades can be installed</li>
+
+        <li>Fixed #355 - Drag and drop to hotbar restored</li>
+
+        <li>Corrected many French translation strings</li>
+
+        </ul>
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    system: {}
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: 13
+      createdTime: 1795058286679
+      lastModifiedBy: 00CPRBBuildBot00
+      modifiedTime: 1795058286679
+      systemVersion: 0.1.0
+  - sort: 80000
+    name: v0.80.0
+    type: text
+    _id: 6Bc4VtafMLzyVA9z
+    _key: '!journal.pages!8GlPKxl1B2GGrKH2.6Bc4VtafMLzyVA9z'
+    title:
+      show: true
+    image: {}
+    text:
+      format: 1
+      content: >
+        <h3>New Features</h3>
+
+        <ul>
+
+        <li>Updated the system for Foundry v9 compatibility. No further updates
+        will be provided to the 0.8.x release. <a
+        href="https://www.youtube.com/watch?v=OmbxMmqNNXU">Please backup your
+        data before attempting any major upgrade!</a></li>
+
+        <li>Added functionality to delete single ledger lines for the GM.
+        Players are not able to do so.<ul>
+
+        <li>It is possible to not only delete the line in the ledger, but also
+        change the value up or down upon deletion.</li>
+
+        </ul>
+
+        </li>
+
+        <li>Added functionality to manually increase the Death Save Penalty of a
+        character. This is useful in case a character gets hit, while Mortally
+        Wounded.</li>
+
+        <li>Many new icons added to items in the compendiums! See CREDITS.md for
+        attribution and thanks!</li>
+
+        </ul>
+
+        <h3>Changes</h3>
+
+        <ul>
+
+        <li>When a release update is applied, a pop up window will now display
+        with relevant information:<ul>
+
+        <li>At a minimum, there will be a link to the CHANGELOG for the
+        release</li>
+
+        <li>If there is a corresponding video which demonstrates new feature
+        functions, it will also be linked off of the popup<ul>
+
+        <li>DEV NOTE: To add this, simply configure the flag for the Video URL
+        <code>system.json</code> and it will be automatically displayed</li>
+
+        </ul>
+
+        </li>
+
+        <li>If there are specific configuration instructions for a release
+        (example: import the DV Tables Rolltable, or import Critical Injuries),
+        they will also be provided in this pop-up.<ul>
+
+        <li>DEV NOTE: To add this, simply create a new text file with the
+        instructions in <code>lang/release-notes</code> with the name
+        <code>v${version}-${lang}</code> and it will be automatically
+        displayed</li>
+
+        </ul>
+
+        </li>
+
+        </ul>
+
+        </li>
+
+        <li>Actor damage application function has a new boolen argument to
+        specify if the damage is lethal or not. Non-lethal damage will not
+        reduce an actor below 1 hit point.</li>
+
+        <li>Mook sheets have been modified to correct a few problems:<ul>
+
+        <li>Additional item types will now appear on a mook sheet, including
+        clothing and cyberdeck items (they were previously invisible if
+        something went wrong).</li>
+
+        <li>Cyberware can be installed or uninstalled by pressing Shift-Click
+        (SHIFT key + Mouse Click) on the cyberware item. By default when
+        dragging cyberware it will still prompt you to install it. Installed
+        cyberware cannot be dragged, so must be uninstalled first.</li>
+
+        <li>All items on a mook can be dragged between sheets, allowing the GM
+        to &quot;loot&quot; mooks on behalf of player characters.</li>
+
+        <li>Several changes to the GitLab README to assist with introducing new
+        developers to the system (Join Us!)</li>
+
+        </ul>
+
+        </li>
+
+        </ul>
+
+        <h3>Bug Fixes</h3>
+
+        <ul>
+
+        <li>Rubber ammunition no longer ablates armor and will not reduce an
+        actor to below 1 hit points per RAW.</li>
+
+        <li>Fixed #286 - The item data was not being passed when dragging from a
+        Mook sheet causing the drag/drop to fail. This has been resolved.</li>
+
+        <li>Fixed #298 - DV ruler will attempt to automatically use the Autofire
+        DV Table if an Autofire DV Table exists.<ul>
+
+        <li>NOTE: If your wielded weapon does not have a DV Table associated
+        with the weapon item settings (example Assault Rifle), there is no way
+        to know what the &quot;proper DV&quot; table is for this weapon,
+        therefore if your Token already has a DV Table set on it of a weapon
+        that also has an Autofire mode (example SMG), when you enable the
+        Autofire radio button on the Assault Rifle, it will change to the SMG
+        Autofire DV Table. Best practice: Set DV Tables on the weapons
+        themselves.</li>
+
+        </ul>
+
+        </li>
+
+        <li>Fixed #328 - Deletion Icon for some Roles was hidden, due to a short
+        name of the role abilities compared to the role name.</li>
+
+        <li>Fixed #254 - Deleting an unlinked token that has a sheet open will
+        now close that sheet as it is rendered useless.</li>
+
+        <li>Fixed #329 - Containers are not randomly forgetting their settings
+        anymore.</li>
+
+        <li>Fixed comments in the default macro that gets created when you drag
+        a weapon to the hotbar to correctly provide the settings for a ranged
+        weapon attack.</li>
+
+        <li>Fixed #331 - The actor role tab now uses the proper localisation
+        string for deleting the role item.</li>
+
+        <li>Fixed #337 - Added missing Bohemian Jacket. Corrected name of Asia
+        Pop Mirrorshades and Mr. Studd.</li>
+
+        <li>Fixed #339 - Added missing Tracer Button.</li>
+
+        <li>Fixed #335 - The Media Role Ability now uses the associated rank as
+        a modifier.</li>
+
+        <li>Fixed #342 - Medical Grade Cyberlimbs are missing</li>
+
+        <li>Fixed #343 - Allow Smartglasses to take cybereye options. Add Smart
+        Lens from Microchrome. Move Battleglove to gear.</li>
+
+        <li>Fixed #334 - Missing translation strings for initiative (Meat/NET
+        option) has been re-added and cyberware-based initiative is now working
+        correctly.This requires a Netrunner to have the &#39;Netrunner&#39; role
+        assigned. Rezzed programs granting SPEED bonuses will be added as a
+        modifier in accordance with pg. 205 of the core rulebook.</li>
+
+        <li>Fixed #349 - Installed cyberware properly supports
+        &quot;Ctrl+Click&quot; to send details to the chat window.</li>
+
+        <li>Fixed #350 - Fixed uninstalled cyberware on a mook sheet being
+        impossible to delete if the original install failed.</li>
+
+        <li>Fixed a couple missing translation strings related to synchronizing
+        armor SP to resource bars</li>
+
+        </ul>
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    system: {}
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: 13
+      createdTime: 1795058286680
+      lastModifiedBy: 00CPRBBuildBot00
+      modifiedTime: 1795058286680
+      systemVersion: 0.1.0
+  - sort: 79100
+    name: v0.79.1
+    type: text
+    _id: gtVD0ZXXGphYU6k3
+    _key: '!journal.pages!8GlPKxl1B2GGrKH2.gtVD0ZXXGphYU6k3'
+    title:
+      show: true
+    image: {}
+    text:
+      format: 1
+      content: |
+        <ul>
+        <li>Fixed #325 - DV ruler broken. Restored by naming the function.</li>
+        </ul>
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    system: {}
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: 13
+      createdTime: 1795058286680
+      lastModifiedBy: 00CPRBBuildBot00
+      modifiedTime: 1795058286680
+      systemVersion: 0.1.0
+  - sort: 79000
+    name: v0.79.0
+    type: text
+    _id: 3xYwi1ffmJgRiFLt
+    _key: '!journal.pages!8GlPKxl1B2GGrKH2.3xYwi1ffmJgRiFLt'
+    title:
+      show: true
+    image: {}
+    text:
+      format: 1
+      content: >
+        <h3>New Features</h3>
+
+        <ul>
+
+        <li>Added support for automatic damage application on Characters and
+        Mooks.<ul>
+
+        <li>The damage chat card of weapon attacks now has an additional button
+        to apply the damage to the selected tokens.</li>
+
+        <li>A prompt showing the tokens, which will be damaged is shown. It can
+        be skipped by holding the ctrl key while clicking.</li>
+
+        <li>Double damage for the head location and half SP for melee and
+        martial arts attacks are respected.</li>
+
+        <li>Bonus damage from critical injuries is always applied, as it
+        penetrates the armor.</li>
+
+        <li>Damage dealt by programs is directly applied to the HP. No rezzed
+        defender program (e.g. Armor) is considered. If you have any damage
+        reduction while netrunning please apply the damage yourself.</li>
+
+        <li>Any damage will be applied to a Demon or Black ICE, even if it is
+        meat space damage. It is not checked, that the damage came from a
+        program.</li>
+
+        <li>For each token, where the damage was applied a chat card with the HP
+        reduction and armor ablation will be shown. In case the armor prevented
+        all damage it will also be told.</li>
+
+        <li>The damage application does not consider any Solo role abilities, as
+        the damage reduction of it is only applicable once per round.</li>
+
+        </ul>
+
+        </li>
+
+        <li>Implemented Critical Initiative per RTG release of FAQ 1.3 (FR Issue
+        #288).<ul>
+
+        <li>NOTE: This feature is ENABLED by default as it follows RAW, however
+        may be disabled via the System Settings.</li>
+
+        </ul>
+
+        </li>
+
+        <li>Implemented CPR Roll Cards for Initiative.<ul>
+
+        <li>Solo Role Ability <code>Initiative Reaction</code> is taken into
+        account when rolling Initiative.</li>
+
+        </ul>
+
+        </li>
+
+        <li>Implemented proper initiative rules for NET Combat.<ul>
+
+        <li>If a character or mook has a cyberdeck equipped when rolling
+        initiative, you will be prompted whether you are rolling for Meat or NET
+        combat as the calculation used depends on this.</li>
+
+        </ul>
+
+        </li>
+
+        <li>Roles are now items which allows for creation of custom roles and
+        better handling of their functionality.<ul>
+
+        <li>Can configure role abilities to roll with different skills for
+        different situations like the Tech&#39;s Upgrade Expertise ability.</li>
+
+        <li>Can configure flat bonuses to attack, damage, and skill rolls for
+        situations like the Solo&#39;s Precision Attack or the Nomad&#39;s
+        Moto.</li>
+
+        <li>Compendium of all the core Roles is included for ease of getting
+        started.</li>
+
+        <li>BREAKING: Netrunners must select which role should be utilized for
+        netrunning from the &quot;Configure Active Role&quot; dialog on the main
+        part (left) of the character sheet, otherwise you will not be able to
+        utilize the cyberdeck tab of the character sheet. This will be selected
+        for you on migration if you had the Netrunner role selected on a
+        character previously, but will need to be configured on new
+        characters.</li>
+
+        </ul>
+
+        </li>
+
+        <li>Added filter capability for Skills &amp; Gear. This is a client side
+        option which can be enabled/disabled in the System Settings.</li>
+
+        </ul>
+
+        <h3>Changes</h3>
+
+        <ul>
+
+        <li>Feature Request #296: Exotic Weapons from the Core Rulebook are now
+        present in the Weapons Compendium. The Battleglove has been placed into
+        Cyberware Compendium, and Battery Pack has been placed into the Ammo
+        Compendium.</li>
+
+        <li>Feature Request #319: Item Upgrades are now accessible on a Mook
+        sheet. This includes support for Underbarrel weapons which will display
+        as a usable weapon.</li>
+
+        </ul>
+
+        <h3>Bug Fixes</h3>
+
+        <ul>
+
+        <li>Fixed #292: Attempting to delete installed cyberware is prevented
+        now, as it can leave the actor in a broken state.</li>
+
+        <li>Fixed #294: Cybersnake and Vampyres cyberware items from the
+        compendium now display their weapon stats in the fight tab.</li>
+
+        <li>Fixed #318: Underbarrel attachment item upgrades in the compendium
+        now pre-select the appropriate ammo types.</li>
+
+        <li>Fixed #320: The missing Scorpion.png file is now available in the
+        system icons/netrunning folder. Thanks again to Verasunrise and Hyriu33
+        for the artwork.</li>
+
+        <li>Fixed #322: Cyberware ranged weapons were not having their
+        ammunition auto-decrement.</li>
+
+        <li>Fixed #323: Cyberware weapons now show as weapons in the Mook
+        Sheet.</li>
+
+        <li>Fixes #317: Before adding a Role Item during migration, added a
+        check to see if one exists already. Also added code to the data model
+        migration to remove the <code>roleskills</code> data point which should
+        result in zeroing all of the role skills on that actor. This datapoint
+        can be removed next release.</li>
+
+        <li>Fixes #324: This bug was introduced with the new initiative code so
+        it never made it to master. Critical damage should work again.</li>
+
+        <li>Fixed #325 - DV rulers broken when a DV table is set</li>
+
+        </ul>
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    system: {}
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: 13
+      createdTime: 1795058286680
+      lastModifiedBy: 00CPRBBuildBot00
+      modifiedTime: 1795058286680
+      systemVersion: 0.1.0
+  - sort: 78200
+    name: v0.78.2
+    type: text
+    _id: yn684ZwaCE999fTz
+    _key: '!journal.pages!8GlPKxl1B2GGrKH2.yn684ZwaCE999fTz'
+    title:
+      show: true
+    image: {}
+    text:
+      format: 1
+      content: >
+        <ul>
+
+        <li>Fix missing import statement in macro code, which prevented all
+        macros generated by dragging items to the hotbar from functioning.</li>
+
+        </ul>
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    system: {}
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: 13
+      createdTime: 1795058286680
+      lastModifiedBy: 00CPRBBuildBot00
+      modifiedTime: 1795058286680
+      systemVersion: 0.1.0
+  - sort: 78100
+    name: v0.78.1
+    type: text
+    _id: yyZYZYcMQqOkIjOy
+    _key: '!journal.pages!8GlPKxl1B2GGrKH2.yyZYZYcMQqOkIjOy'
+    title:
+      show: true
+    image: {}
+    text:
+      format: 1
+      content: >
+        <ul>
+
+        <li>Fixes issue #289: There was a naming conflict on Handlebar helpers
+        between <code>CPR</code> and the module <code>Better Roll Tables</code>.
+        This hotfix prefixes our helper with <code>cpr</code> to avoid this
+        conflict. A more permanent solution will be implemented for all helpers
+        next release.</li>
+
+        </ul>
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    system: {}
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: 13
+      createdTime: 1795058286680
+      lastModifiedBy: 00CPRBBuildBot00
+      modifiedTime: 1795058286680
+      systemVersion: 0.1.0
+  - sort: 78000
+    name: v0.78.0
+    type: text
+    _id: vkeUBEVelOPi9jh2
+    _key: '!journal.pages!8GlPKxl1B2GGrKH2.vkeUBEVelOPi9jh2'
+    title:
+      show: true
+    image: {}
+    text:
+      format: 1
+      content: >
+        <h3>New Features</h3>
+
+        <ul>
+
+        <li>Cyberware Items which act as weapons can now be configured as
+        such<ul>
+
+        <li>Core Rule Book Examples: Popup Weapons, Big Knucks, Wolvers,
+        etc</li>
+
+        <li>These weapons will show in the Fight Tab as Cyberware Weapons under
+        the standard weapons</li>
+
+        </ul>
+
+        </li>
+
+        <li>Introduction of the Item Object: Item Upgrade<ul>
+
+        <li>Initial implementation of the Item Upgrade Object enables:<ul>
+
+        <li>Upgrades to Weapons, Cyberdecks, Cyberware, Clothing, Armor and
+        Gear</li>
+
+        <li>Weapons<ul>
+
+        <li>Adding weapon attachments to weapons to can modify settings for ROF,
+        Attack Modifier, Magazine Size &amp; Damage<ul>
+
+        <li>For each of these data points, you have the option to modify or
+        override the value of them allowing for flexibility in upgrade
+        attachments</li>
+
+        <li>Core Rule Book Examples: Drum Magazine, Extended Magainze</li>
+
+        </ul>
+
+        </li>
+
+        <li>Adding a secondary weapon as an attachment<ul>
+
+        <li>Core Rule Book Examples: Grenade Launcher Underbarrel, Shotgun
+        Underbarrel, Bayonet</li>
+
+        </ul>
+
+        </li>
+
+        </ul>
+
+        </li>
+
+        <li>Cyberdecks<ul>
+
+        <li>Item Upgrades occupy Option Slots, so it is now possible to use Item
+        Upgrades to install &amp; track Hardware Upgrades to the Cyberdeck<ul>
+
+        <li>Core Rule Book Examples: Backup Drive, DNA Lock, Range Upgrade,
+        etc.</li>
+
+        </ul>
+
+        </li>
+
+        <li>Item Upgrades can be added to expand the amount of slots in the
+        Cyberdeck. While there&#39;s no RAW for this, it has been added to
+        support Homebrew.<ul>
+
+        <li>Example: USB Drive, External Drive, etc..</li>
+
+        </ul>
+
+        </li>
+
+        </ul>
+
+        </li>
+
+        <li>Cyberware<ul>
+
+        <li>As some Cyberware is now Weapon Items, Item Upgrades can be used to
+        add Attachment to these Weapon Types<ul>
+
+        <li>Example: Popup Assault Rifle w/ Underbarrel Grenade Launcher</li>
+
+        <li>Note: While it is possible to install an Item Upgrade Weapon
+        Attachment on a non-weapon cyberware, it will NOT display on the Fight
+        Tab as it is not associated with a Cyberware Weapon</li>
+
+        </ul>
+
+        </li>
+
+        </ul>
+
+        </li>
+
+        <li>Clothing<ul>
+
+        <li>Clothing can now have upgrades applied to them to modify COOL and
+        the &quot;Wardrobe &amp; Style&quot; Skill Rolls.<ul>
+
+        <li>Overriding stats/skills is not supported, all values will be treated
+        as a modifier.</li>
+
+        <li>Note: If the upgrade applies to COOL, it will affect ALL rolls of
+        COOL (COOL Skills too).</li>
+
+        </ul>
+
+        </li>
+
+        </ul>
+
+        </li>
+
+        <li>Armor<ul>
+
+        <li>Armor can now have upgrades applied to modify their SP on the head
+        and/or body as well as to increase the HP on shields</li>
+
+        <li>NOTE: Due to the way the shield mechanics work, you&#39;ll have to
+        repair the shield after installing the item upgrade</li>
+
+        </ul>
+
+        </li>
+
+        <li>Gear<ul>
+
+        <li>Gear can now have upgrades applied to them that will allow equipping
+        of the Gear to affect rolls of a base stat.<ul>
+
+        <li>This will allow capability to create Gear items, such as certain
+        drugs (Black Lace, Boost and Synthcoke) and add an Item Upgrade to
+        affect the core stat. Ideally this will be covered with Active Effects,
+        when we get to implementing that, but this is one way to do it for
+        now.</li>
+
+        </ul>
+
+        </li>
+
+        </ul>
+
+        </li>
+
+        </ul>
+
+        </li>
+
+        </ul>
+
+        </li>
+
+        <li>Inventory items which are upgraded will have a unique &quot;U&quot;
+        identifier appended to their name</li>
+
+        <li>When actors own an Item Upgrade Object, any items they own which
+        match the Item Upgrade Type will have an action item added to their line
+        in the inventory allowing you to easily install the upgrade to that
+        item.</li>
+
+        <li>An &quot;Item Upgrade&quot; compendium has now been provided with
+        examples of Cyberdeck and Weapon Upgrades.</li>
+
+        <li>Added possibility to split items into separate stacks for ammo, gear
+        and clothing.</li>
+
+        <li>Some Items can now be automatically stacked, when dragged onto the
+        character sheet or being purchased/taken from a container. This is
+        enabled for the following Item types: Ammo, Gear, Clothing</li>
+
+        <li>Added feature to purchase/take only a part of the items offered in a
+        container actor.</li>
+
+        <li>Elflines Online<ul>
+
+        <li>A compendium has been added with 2 macros<ul>
+
+        <li><code>Create an Elflines Online Character</code>: This macro will
+        create a blank Elfline Online Character with skills as defined from the
+        Elflines Online Skill List in the Elfline Online compendium released by
+        RTG.</li>
+
+        <li><code>Create Elflines Online Armory</code>: This macro will create a
+        folder of items as defined from the Elflines Online Armory in the
+        Elfline Online compendium released by RTG.</li>
+
+        </ul>
+
+        </li>
+
+        </ul>
+
+        </li>
+
+        <li>Added Martial Arts weapon type, as it is slightly different from the
+        Unarmed weapon type with the scaling for the damage in the case of a
+        BODY of 4 or under while having a cyberarm (rule book pages 176 and
+        178)</li>
+
+        <li>Introduced a limited view of the mook sheet when a player only has
+        limited permission on the mook</li>
+
+        <li>A compendium for clothing has been added (thanks @aarong123!)</li>
+
+        <li>Help article buttons (?) are now available on items when viewing
+        them in the top-right corner. This will redirect you to the associated
+        item help page on our wiki.</li>
+
+        </ul>
+
+        <h3>Changes</h3>
+
+        <ul>
+
+        <li>Newly created actors and items will automatically have default icons
+        configured.</li>
+
+        <li>Restructured the language file for easier translations.</li>
+
+        <li>Added test cases for code quality: The english language file is
+        checked for unused strings and the changelog is checked for changes with
+        each merge request.</li>
+
+        <li>Skills are now also sorted alphabetically on the character sheet if
+        translated into languages other than English.</li>
+
+        <li>The price of an item is interpreted as the price of a single unit of
+        an item. This has been now clarified with a text upon hovering over the
+        word &quot;Price&quot; in the item setting page.<ul>
+
+        <li>The single unit of an item is 1, with an exception for some of the
+        ammunition, where it is 10. Please have a look at the rule book page 344
+        for that.</li>
+
+        </ul>
+
+        </li>
+
+        <li>The container sheet inventory will now stretch with the window
+        length vertically</li>
+
+        <li>Many, many little tweaks and improvements to the French translation
+        (thank you @h.gelis and @thevincekun)</li>
+
+        </ul>
+
+        <h3>Bug Fixes</h3>
+
+        <ul>
+
+        <li>Fixed #263: New containers now show infinite stock option, as they
+        are initialized as a shop.</li>
+
+        <li>Fix #265, #266, #267: Gear tab now remembers scroll position.</li>
+
+        <li>Fix #276: Items can be transferred from unlinked actors</li>
+
+        <li>Fixed, that number of options slots were not displayed in the item
+        sheet description tab for foundational cyberware.</li>
+
+        <li>Fixed #262: Missing Expansive, Rubber and Smart Ammo for Very Heavy
+        Pistols has been added to the compendium. Basic Grenade and Basic Rocket
+        have been removed and should not exist according to allowed ammo type
+        rules.</li>
+
+        <li>Fixed #287: Typing &quot;/red Xd6&quot; would produce
+        &quot;criticals&quot; whenever the initial result was 6. This has been
+        fixed to behave like a normal damage roll.</li>
+
+        <li>Fixed #285: Character sheet, Roll Tab, Abilities&#39; names are
+        truncated unless you have Medtech on the list.</li>
+
+        <li>Fixed #260: Players can move container actors - added another
+        configurable option to allow players to move containers. The defaults
+        are: Stash:yes, Loot:no, Shop:no, Custom:configurable</li>
+
+        <li>Fixed #261: Container actor tokens are not persisting their
+        configuration when the token is unlinked - Foundry appears to share flag
+        settings between actor &amp; tokens so to solve this issue, the
+        container settings were moved to persisting flags to the token actor.
+        Configuring non-token actors has been disabled. Existing containers may
+        need to be re-configured on the token post-migration.</li>
+
+        <li>Fixed an issue with Firefox browsers throwing an error when using
+        our default SVG images. The SVG tag we were using defined the
+        height/width using a style property, however, Firefox perfers individual
+        height and width properties.</li>
+
+        </ul>
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    system: {}
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: 13
+      createdTime: 1795058286681
+      lastModifiedBy: 00CPRBBuildBot00
+      modifiedTime: 1795058286681
+      systemVersion: 0.1.0
+  - sort: 77100
+    name: v0.77.1
+    type: text
+    _id: AcByuZeRmjc0JSPD
+    _key: '!journal.pages!8GlPKxl1B2GGrKH2.AcByuZeRmjc0JSPD'
+    title:
+      show: true
+    image: {}
+    text:
+      format: 1
+      content: >
+        <ul>
+
+        <li>Corrected localization issue of text on chat cards when rolling NET
+        Damage</li>
+
+        <li>Added Zap as a rollable interface ability as it was missing from the
+        list (Zap damage will be handled in a future release)</li>
+
+        </ul>
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    system: {}
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: 13
+      createdTime: 1795058286681
+      lastModifiedBy: 00CPRBBuildBot00
+      modifiedTime: 1795058286681
+      systemVersion: 0.1.0
+  - sort: 77000
+    name: v0.77.0
+    type: text
+    _id: s8JTDZmJSDYu7s5n
+    _key: '!journal.pages!8GlPKxl1B2GGrKH2.s8JTDZmJSDYu7s5n'
+    title:
+      show: true
+    image: {}
+    text:
+      format: 1
+      content: >
+        <h3>Migration to foundry 0.8.X</h3>
+
+        <ul>
+
+        <li><strong>BREAKING:</strong> This version of our system will not work
+        with Foundry version 0.7.X and below. Do not update this system until
+        you are ready to update your Foundry to version 0.8.X. And as always,
+        <strong>make a backup of your user data</strong> before updating!</li>
+
+        <li>Migrated the source code to work with foundry version 0.8.X</li>
+
+        <li>Rewrote the migration code support new features from foundry
+        0.8.X</li>
+
+        </ul>
+
+        <h3>New Features</h3>
+
+        <ul>
+
+        <li>Improvements have been added to the cyberware tab. For foundational
+        cyberware that has no optional slots (such as Borgware), no Used/Total
+        is displayed in the title.</li>
+
+        <li>Added options to choose how to display the skill values for the mook
+        character sheet. Now one can show it in the same way as it is printed in
+        the book. Please look at the settings for this.</li>
+
+        <li>Improved Ledger functionality of the Eurobucks/wealth and
+        Improvement Points of characters<ul>
+
+        <li>A new display of the ledger of both of these properties, to show all
+        transactions done in the past, is now available.</li>
+
+        <li>Modification now gives the possibility to give a reason for the
+        change and it is recorded who did the change.</li>
+
+        </ul>
+
+        </li>
+
+        <li>Added container actor sheet, which can be used for shops, loot or
+        storage purposes.<ul>
+
+        <li><strong>Please note, that the players have to be owners of the
+        container actor for full functionality.</strong></li>
+
+        <li>Type Shop: Items cost their configured price and can be bought by
+        the players with the click of a button. The GM has the option to make
+        the stock of the shop be infinite or not. If it is not infinite the item
+        will be removed after purchase.</li>
+
+        <li>Type Loot: Items are free to take and will be removed after taking
+        them.</li>
+
+        <li>Type Stash: In addition to the same functionality as
+        &quot;Loot&quot;, the players can also modify the contents of the
+        container, e.g. to use it as a group stash.</li>
+
+        <li>Type Custom: The GM has the option to specify the settings as
+        desired.<ul>
+
+        <li>Are all items free? - Makes taking an item from the container not
+        cost anything. (On for Loot and Stash, Off for Shop)</li>
+
+        <li>Infinite Stock? - Items are not removed from the container after
+        purchasing/taking them. (Off for Loot and Stash, GM can decide in case
+        of Shop)</li>
+
+        <li>Players can create items? - Allows to add new items with the plus
+        sign in the header of each category for the players. Also allows players
+        to drag items into the container. (On for Stash, else Off)</li>
+
+        <li>Players can delete items? - Allows players to delete items with the
+        trash can symbol. (On for Stahl, else Off)</li>
+
+        <li>Players can modify items? - Allows modification of the items. If
+        enabled the item sheets render in an editable way, otherwise they render
+        in a non-editable way. (On for Stash, else Off)</li>
+
+        </ul>
+
+        </li>
+
+        <li>Players are not allowed to drag an item out of the container actor
+        to their character sheet. This is only enabled for the GM, as otherwise
+        the players could &quot;steal&quot; items from the container. Players
+        have to use the take/purchase button for that.</li>
+
+        <li><strong>KNOWN ISSUE:</strong> Currently, there is a <a
+        href="https://gitlab.com/cyberpunk-red-team/fvtt-cyberpunk-red-core/-/issues/261">bug</a>
+        affecting unlinked container actors therefore we recommend to workaround
+        this bug, when you create a new container actor, change the Prototype
+        Token to Link Actor Data. This bug will be addressed in a future
+        release.</li>
+
+        </ul>
+
+        </li>
+
+        <li>We now support an Italian translation! (thank you Misthero!)</li>
+
+        <li>Netrunning Initial Implementation<ul>
+
+        <li>Introduction of the Item Object: Cyberdeck<ul>
+
+        <li>Migration code added for existing &quot;Gear&quot; items which have
+        the word &quot;cyberdeck&quot; in the name. These items will be
+        pre-pended with a &#39;[MIGRATED]&#39; tag on it to help identify that
+        the item should be replaced with a new Cyberdeck Item. We have opted to
+        not automate this replacement as people may update just prior to hosting
+        a game and this would/could cause issues for planned sessions.</li>
+
+        <li>Cyberdeck items in the Shipped Gear Compendium have been replaced
+        with versions utilizing the new Cyberdeck Item Object</li>
+
+        </ul>
+
+        </li>
+
+        <li>Ability to equip one (1) Cyberdeck enables Meat/NET toggle on Fight
+        Tab</li>
+
+        <li>Ability to install Programs on the Cyberdeck from the Cyberdeck
+        Settings Page and directly from the Gear Tab</li>
+
+        <li>Programs (Booster) have been enhanced to allow the addition of Roll
+        Modifiers for Interface Abilities (i.e. Eraser gives a +2 to Cloak)</li>
+
+        <li>Booster Roll Modifiers exposed in Roll verification dialog and added
+        to the roll for Rezzed Boosters Only<ul>
+
+        <li>Shipped Program Compendium updated to include these roll modifiers
+        (Any imported items should be re-imported or manually updated to add
+        these)</li>
+
+        </ul>
+
+        </li>
+
+        <li>Programs (Attacker) have been enhanced to allow the setting of
+        Damage. For Anti-Program Attackers, both BlackICE and non-BlackICE
+        damage rolls may be configured<ul>
+
+        <li>Attack rolls for Anti-Program Attack Rolls will prompt on which
+        damage type to roll</li>
+
+        </ul>
+
+        </li>
+
+        <li>When equipping a Cyberdeck in inventory, the Fight Tab exposes a
+        toggle between Meat and NET space. NET space enables quick access
+        to:<ul>
+
+        <li>Roll Interface Abilities</li>
+
+        <li>Roll Speed against a Black-ICE encounter</li>
+
+        <li>Roll Defense against a NET Attack<ul>
+
+        <li>Includes any Rezzed Boosters that may have a DEF rating in the
+        Modifiers field</li>
+
+        </ul>
+
+        </li>
+
+        <li>Activate/Deactivate &amp; track Rezzed Boosters, Defenders &amp;
+        Black ICE<ul>
+
+        <li>Ability to manage (reduce &amp; reset) the REZ on Boosters and
+        Defenders programs when they take an attack</li>
+
+        <li>Capability to install a Booster twice to a Cyberdeck (requires 2 of
+        the same program item in inventory) and REZ both thereby stacking their
+        bonus modifiers per discussion with RTG on Discord</li>
+
+        </ul>
+
+        </li>
+
+        </ul>
+
+        </li>
+
+        <li>Deletion of the Cyberdeck Item will auto-return all programs to
+        Actors inventory</li>
+
+        <li>Black ICE changes/enhancements<ul>
+
+        <li>Black ICE Program type added</li>
+
+        <li>The ability to REZ a Black ICE Program on the Cyberdeck will create
+        a Black ICE Actor next to the Token performing the REZ<ul>
+
+        <li><strong>NOTE: In order for Players to REZ Black ICE Actors, they
+        will need Foundry Permissions to create actors and tokens in the World
+        otherwise the GM will need to REZ/deREZ the Black ICE for the
+        players.</strong></li>
+
+        </ul>
+
+        </li>
+
+        <li>Rezzing a Black ICE Program will:<ul>
+
+        <li>Try to find a Black ICE Actor of the same name</li>
+
+        <li>If a Black ICE Actor is not found:<ul>
+
+        <li>Look for an Actor folder called &quot;CPR Autogenerated&quot; and if
+        it does not exist, create it</li>
+
+        <li>Create a Black ICE Actor of the same name as the Black ICE Program
+        in the Actor Folder &quot;CPR Autogenerated&quot;</li>
+
+        <li>Configure the new Black ICE Actor according to the specs stored on
+        the Black ICE Program</li>
+
+        </ul>
+
+        </li>
+
+        <li>Place a Token on the Active Scene with unlinked Actor Data to the
+        previously mentioned Black ICE Actor</li>
+
+        <li>Token Actor Data is updated with the numbers from the Black ICE
+        Program regardless if it is a new Actor or not</li>
+
+        </ul>
+
+        </li>
+
+        <li>Deleting or de-rezzing a Black ICE on a Cyberdeck will delete the
+        Token from the scene</li>
+
+        <li>Black ICE Rez numbers are synchronized between the Cyberdeck Rezzed
+        section and the associated Black ICE Token</li>
+
+        <li>GM Only Enhancement: When using the &quot;Character Sheet&quot;
+        Sheet for Mooks, GM&#39;s have added functionality in the Rezzed
+        Section:<ul>
+
+        <li>Ability to execute Black ICE attack, damage and defense rolls</li>
+
+        <li>Ability to decrement REZ</li>
+
+        </ul>
+
+        </li>
+
+        <li>Black ICE Actors unassociated with a Netrunner have had
+        functionality added to them to quickly configure them using Black ICE
+        Program Items<ul>
+
+        <li>If a player opts to do this configuration, it further enables the
+        ability to roll Damage from the Black ICE Actor<ul>
+
+        <li>In a later release, we may decouple this and allow the ability to
+        configure damage right on the Black ICE Actor</li>
+
+        </ul>
+
+        </li>
+
+        </ul>
+
+        </li>
+
+        </ul>
+
+        </li>
+
+        <li>Cyberdeck Loading Requirement<ul>
+
+        <li>Actors must own the Cyberdeck + Programs to install onto the
+        Cyberdeck. ie inability to pre-load the Cyberdeck with programs before
+        adding to an Actor. This is due to the direct relationship of the
+        Program Items and the Cyberdeck.</li>
+
+        </ul>
+
+        </li>
+
+        <li>Netrunning TODO<ul>
+
+        <li>Booster Speed is not taken into account for Foundry Initiative
+        rolls.</li>
+
+        </ul>
+
+        </li>
+
+        <li>Netrunning icons for actors (and some other things) are now included
+        in the system. They can be accessed from the tile browser in
+        &quot;systems/cyberpunk-red-core/icons/netrunning&quot;. Big big thanks
+        to Verasunrise (the artist) and Hyriu33 for letting us provide this
+        awesome artwork with our system!</li>
+
+        </ul>
+
+        </li>
+
+        <li>Street Drugs have been added to the &quot;Gear&quot;
+        compendium.</li>
+
+        </ul>
+
+        <h3>Changes</h3>
+
+        <ul>
+
+        <li>Restructured the code for character and mook sheets for ease of
+        development</li>
+
+        <li>Changed the scene activation when generating a scene from a net
+        architecture to just viewing the scene. This allows to show the new
+        scene to the GM, but not the players in order to do some more
+        preparation if needed.</li>
+
+        <li>Fixed various formatting issues on the mook sheet - i.e. whitespace
+        trimmed; trailing commas and erroneous parentheses removed for Skills,
+        Cyberware/Gear, Programs, and Critical Injuries lists.</li>
+
+        <li>Added icon artwork for many of the items in the shipped Weapons
+        Compendium. Artwork provided by <a
+        href="https://twitter.com/Flintwyrm">Flintwyrm</a>.</li>
+
+        <li>Renamed some compendia to make it more clear which are necessary to
+        import and which should not be imported.</li>
+
+        <li>Default images added for compendia. Images from <a
+        href="https://game-icons.net">https://game-icons.net</a>. They can be
+        accessed from the file browser in
+        &quot;systems/cyberpunk-red-core/icons/compendium/default&quot;.</li>
+
+        <li>The French translation has been updated to account for all strings
+        in this release. (Thank you VinceKun!)</li>
+
+        </ul>
+
+        <h3>Bug Fixes</h3>
+
+        <ul>
+
+        <li>Borgware items (Shoulder Mount / Implanted Frames / MultiOptic Mount
+        / Shoulder Array) are now classified as foundational cyberware and do
+        not require a missing foundational item.</li>
+
+        <li>Code added so New Worlds will not immediately go through
+        migration</li>
+
+        <li>Fixed warning when the medtech would put the proper amount of points
+        into surgery. The intention is, that per time you choose the surgery
+        skill you should add two points there.</li>
+
+        <li>Fixed #226 - Lock Pick is now &quot;Lock Picking Set&quot;. Meat
+        arms and legs now exist and operate correctly with standard hands, feet
+        and usable accessories.</li>
+
+        <li>Fixed #232 - Cancelling dialog boxes no longer creates errors in dev
+        log</li>
+
+        <li>Fixed #234 - Attempting to install cyberware, where there is no
+        suitable foundation no longer throws an error in the console.</li>
+
+        <li>Fixed Issue, with netrunning tile naming case. This caused tiles to
+        not be displayed on linux systems.</li>
+
+        </ul>
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    system: {}
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: 13
+      createdTime: 1795058286683
+      lastModifiedBy: 00CPRBBuildBot00
+      modifiedTime: 1795058286683
+      systemVersion: 0.1.0
+  - sort: 76200
+    name: v0.76.2
+    type: text
+    _id: YFCqs4xAteDAUc8M
+    _key: '!journal.pages!8GlPKxl1B2GGrKH2.YFCqs4xAteDAUc8M'
+    title:
+      show: true
+    image: {}
+    text:
+      format: 1
+      content: >
+        <ul>
+
+        <li>Non owned actor sheets (Limited and Observer permissions) render
+        again, the content is also shown now.</li>
+
+        <li>Borgware items are now configured correctly as foundational in
+        compendium.</li>
+
+        <li>Borgware no longer displays &quot;0/0 Optional slots&quot; when
+        installed on character sheet.</li>
+
+        <li>Observer/limited view permissions for character sheets now work
+        correctly.</li>
+
+        <li>Core skills/cyberware now cannot be added to unlinked tokens.</li>
+
+        <li>Auto-install cyberware prompt now correctly shows based on sheet
+        type rather than actor type.</li>
+
+        <li>Auto-install cyberware prompt for mook sheets now only displays to
+        the user who initiated the prompt.</li>
+
+        <li>Internal, external, and fashionware cyberware now display correctly
+        on mook sheets.</li>
+
+        <li>Deleting/uninstalling optional cyberware from mook sheets now works
+        correctly.</li>
+
+        <li>Cleaned up of many (but not all) trailing commas in mook sheet.</li>
+
+        </ul>
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    system: {}
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: 13
+      createdTime: 1795058286683
+      lastModifiedBy: 00CPRBBuildBot00
+      modifiedTime: 1795058286683
+      systemVersion: 0.1.0
+  - sort: 76100
+    name: v0.76.1
+    type: text
+    _id: TSfl5h6YktJ8SdJX
+    _key: '!journal.pages!8GlPKxl1B2GGrKH2.TSfl5h6YktJ8SdJX'
+    title:
+      show: true
+    image: {}
+    text:
+      format: 1
+      content: >
+        <ul>
+
+        <li>Programs can now be displayed in gear tab and on mook sheets for
+        easier tracking.</li>
+
+        </ul>
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    system: {}
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: 13
+      createdTime: 1795058286683
+      lastModifiedBy: 00CPRBBuildBot00
+      modifiedTime: 1795058286683
+      systemVersion: 0.1.0
+  - sort: 76000
+    name: v0.76.0
+    type: text
+    _id: RyOiMHDGAAj7sM3A
+    _key: '!journal.pages!8GlPKxl1B2GGrKH2.RyOiMHDGAAj7sM3A'
+    title:
+      show: true
+    image: {}
+    text:
+      format: 1
+      content: >
+        <h3>New Features</h3>
+
+        <ul>
+
+        <li>FnWeather made a great video demonstrating some of the following
+        changes which you can find here: <a
+        href="https://www.youtube.com/watch?v=csgB6c5KhkU">https://www.youtube.com/watch?v=csgB6c5KhkU</a>.
+        Thanks to him!</li>
+
+        <li>Added &quot;Option Slots Size&quot; for optional cyberware. This
+        allows proper tracking of cyberware that can use no slots, or multiple
+        slots. By default when first updating to this version all cyberware has
+        an assumed slot size of 1. Please update your optional cyberware
+        accordingly in line with the core rulebook.</li>
+
+        <li>Added extra content to the cyberware tab to display the amount of
+        &#39;used&#39; slots for foundational cyberware.</li>
+
+        <li>Added option to reroll duplicate critical injuries. There is a
+        system setting to decide if you want to use it, with the default being
+        off.</li>
+
+        <li>Added functionality to automatically resize the character and item
+        sheets. There is a system setting to decide if you want to use it, with
+        the default being off.</li>
+
+        <li>Added Debug Elements setting for developers.</li>
+
+        <li>Added &quot;Unarmed&quot; weapon type with optional (on by default)
+        automatic damage determination based on BODY.</li>
+
+        <li>Added new functionality for the NET architectures.<ul>
+
+        <li>It can now be configured on its item sheet, adding, removing and
+        editing the floors.</li>
+
+        <li>If a specific black ICE is selected it is linked to the
+        corresponding black ICE item sheet if it exists. You have to create
+        these black ICE items yourself.</li>
+
+        <li>In addition one can automatically generate a scene showing the NET
+        architecture. This scene generation allows for floors up to eight (8)
+        deep and up to four (4) branches to be displayed.</li>
+
+        <li>Experimental: The scene generation can be customized to use custom
+        assets and custom sizes to allow for maximum flexibility.</li>
+
+        <li>As these new features of the NET architecture are experimental,
+        there might be some problems or bugs. If you find any, please let us
+        know.</li>
+
+        </ul>
+
+        </li>
+
+        <li>Two built-in scenes (maps) are now available in the compendium,
+        alongside the NET architecture tiles. These have been graciously
+        provided by <a
+        href="https://www.patreon.com/solutionmaps">SolutionMaps</a>.</li>
+
+        <li>The system compendium has now been updated to include ammo, armor,
+        additional cyberware, gear, programs, vehicles and weapons. Simple
+        descriptions are provided to align with the R. Talsorian &quot;Homebrew
+        Content Policy&quot;. Please ensure you always reference an official,
+        legally-owned rulebook for the full item description and information. No
+        Actors or &quot;Black ICE&quot; programs are provided, as these count as
+        NPCs under the policy rules and cannot be distributed. If you find any
+        mistakes or typos in the compendia, please let us know in issue
+        #226.</li>
+
+        <li>One can now change item-amount from character sheet for Ammo,
+        Clothing, and Gear item-types.</li>
+
+        <li>If an item has a source set, it now displays in the header of the
+        item sheet.</li>
+
+        <li>Armor SP can now be displayed in resource bars! Select the Star Icon
+        next to equipped armor to make that armor active. Then, set the token up
+        to display the resource(s) named externalData.currentArmorHead,
+        externalData.currentArmorBody, and/or
+        externalData.currentArmorShield.</li>
+
+        <li>Mook sheet improvements<ul>
+
+        <li>Cyberware can be dragged on the sheet and it will automatically be
+        installed.</li>
+
+        <li>The automatic calculations for hp, humanity, and emp has been
+        disabled.</li>
+
+        <li>Mook names can be changed on the sheet.</li>
+
+        <li>The ruler glyph for calculating range DVs has been added.</li>
+
+        <li>Custom skills work as designed and can be edited.</li>
+
+        <li>Critical injuries added (same as character sheets).</li>
+
+        <li>Fixed an alignment issue on weapon section.</li>
+
+        <li>A notes section has been added for free-form text about the
+        mook.</li>
+
+        <li>All gear and cyberware can be removed by hovering over and pressing
+        DEL. The tooltips reflect this.</li>
+
+        <li>Skills can be reset to 0 using the DEL key in the same manner as
+        deleting items.</li>
+
+        <li>The suppressive fire option is now considered in mook sheets (same
+        as character sheets, see issue #195).</li>
+
+        <li>Portrait added in an expandable frame.</li>
+
+        </ul>
+
+        </li>
+
+        </ul>
+
+        <h3>Changes</h3>
+
+        <ul>
+
+        <li>Setting the autofire maximum multiplier on an item will now be taken
+        into account when rolling damage for autofire damage rolls. For weapons
+        defined in the core rules (SMG, H. SMG &amp; Assault Rifles) leaving
+        this as 0 will utilize the core rule set for those items. You can
+        over-ride the core rules (for homebrew) by actually setting this to a
+        non-zero amount. If you set the multiplier in the roll dialog to a value
+        higher than the allowable value, it will default to the maximum
+        allowable multiplier.</li>
+
+        <li>Characters are now linked to their token by default, Mooks are
+        not.</li>
+
+        <li>Hoverable input fields now remain visible if field is focused and
+        fade out for a more visually pleasing transition from visible to
+        not-visible. (Thanks to sdenec#3813 because I borrowed some of his code
+        from Tidy5e Sheet to accomplish this.)</li>
+
+        <li>Critical damage roll cards no longer show the bonus damage added to
+        the total, since the bonus damage is directly applied to the hp and does
+        not consider armor (issue #214).</li>
+
+        <li>Added localization to places where it was not implemented.
+        (!325)</li>
+
+        <li>Removed &quot;Core&quot; tag from Critical Injury and DV compendia
+        (which should be imported) to make them distinct from &quot;Skills -
+        Core&quot; and &quot;Cyberware - Core&quot; (which should NOT be
+        imported). (!379)</li>
+
+        </ul>
+
+        <h3>Bug Fixes</h3>
+
+        <ul>
+
+        <li>fixed #49 - The equipped glyph now takes the same space as the other
+        two</li>
+
+        <li>fixed #158 - Stat padding fixed for LUCK and EMP, so that they have
+        the same font size as the others</li>
+
+        <li>fixed #176 - Game paused animation properly translates now</li>
+
+        <li>fixed #187 - Item icons are now resizing correctly to fit into their
+        frame</li>
+
+        <li>fixed #189 - EMP stat on new mook sheet can now be modified</li>
+
+        <li>fixed #192 - Fixed that double quotes in weapon names break
+        macros</li>
+
+        <li>fixed #195 - Fixed that &#39;Has Suppressive Fire&#39; option
+        didn&#39;t do anything</li>
+
+        <li>fixed #198 - Removes DV display when others are measuring</li>
+
+        <li>fixed #204 - Fixed IP and Eurobucks Ledger functions to work with
+        unlinked tokens</li>
+
+        <li>fixed #215 - A bug where a newly created, non-edited cyberware would
+        vanish upon install</li>
+
+        <li>fixed #221 &amp; #222 - Correction of two critical injuries</li>
+
+        <li>fixed #224 - Med Tech and Fixer role abilities should now roll
+        correctly, as per RAW</li>
+
+        <li>fixed #228 - Fixed some mook sheet weapon/armor section alignment
+        issues</li>
+
+        <li>fixed !366 - Body ablation not being shown in description tab due to
+        typo</li>
+
+        </ul>
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    system: {}
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: 13
+      createdTime: 1795058286683
+      lastModifiedBy: 00CPRBBuildBot00
+      modifiedTime: 1795058286683
+      systemVersion: 0.1.0
+  - sort: 75400
+    name: v0.75.4
+    type: text
+    _id: yGOgFBqR2Gb8O8GF
+    _key: '!journal.pages!8GlPKxl1B2GGrKH2.yGOgFBqR2Gb8O8GF'
+    title:
+      show: true
+    image: {}
+    text:
+      format: 1
+      content: >
+        <ul>
+
+        <li>Fixed release manifest to not lock users into version 0.75.2 without
+        possibility to update</li>
+
+        </ul>
+
+        <h3>Please Note</h3>
+
+        <ul>
+
+        <li>Version 0.74.2 had an error in the release manifest causing issues
+        with updating. This was attempted to be fixed a first time but sadly
+        that fix contain a further issue. A second attempt was made and this was
+        successful. During this however the version numbers appear to have got
+        confused slightly, leading to the strange jump between the version
+        number below (0.74.2) and above (0.75.4).</li>
+
+        <li>In more specific terms:<ul>
+
+        <li>Hotfix 0.74.2 is created with the fix below. The version number in
+        <code>system.json</code> is changed, but the manifest and download links
+        aren&#39;t updated</li>
+
+        <li>Another hotfix is created numbered 0.75.3. This changes the manifest
+        and download links to be that of 0.75.3, but contains a typo in the
+        download link</li>
+
+        <li>The typo is then fixed, but without a bump in the version
+        number</li>
+
+        <li>0.75.4 is created, with a new version agnostic manifest link but the
+        download link from 0.75.3</li>
+
+        </ul>
+
+        </li>
+
+        <li>This history was initially preserved in a branch containing the
+        various release manifests, but in April 2023 Zankoas deleted that branch
+        in a clean-up. In doing so this note was added to avoid losing the
+        record entirely</li>
+
+        <li>Three commits from that branch containing the
+        <code>system.json</code> changes between 0.74.2 and 0.75.4 hadn&#39;t
+        been merged in, and as such were deleted</li>
+
+        <li>0.74.2 wasn&#39;t tagged, but can be found at commit hash
+        <code>1fdb27abbcfbf57152690e76992c109a464d57f7</code> on date
+        <code>03/05/21 16:48:36</code></li>
+
+        </ul>
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    system: {}
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: 13
+      createdTime: 1795058286683
+      lastModifiedBy: 00CPRBBuildBot00
+      modifiedTime: 1795058286683
+      systemVersion: 0.1.0
+  - sort: 74200
+    name: v0.74.2
+    type: text
+    _id: zyO260CTbvb1jJuP
+    _key: '!journal.pages!8GlPKxl1B2GGrKH2.zyO260CTbvb1jJuP'
+    title:
+      show: true
+    image: {}
+    text:
+      format: 1
+      content: >
+        <ul>
+
+        <li>Role ability settings were lost when changing other data on the
+        sheet. <a
+        href="https://gitlab.com/cyberpunk-red-team/fvtt-cyberpunk-red-core/-/issues/203">issue
+        #203</a></li>
+
+        </ul>
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    system: {}
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: 13
+      createdTime: 1795058286683
+      lastModifiedBy: 00CPRBBuildBot00
+      modifiedTime: 1795058286683
+      systemVersion: 0.1.0
+  - sort: 74100
+    name: v0.74.1
+    type: text
+    _id: Qz312tvB1mfqRRE5
+    _key: '!journal.pages!8GlPKxl1B2GGrKH2.Qz312tvB1mfqRRE5'
+    title:
+      show: true
+    image: {}
+    text:
+      format: 1
+      content: >
+        <ul>
+
+        <li>Macros were not working due to a change in the way rolls were
+        handled.</li>
+
+        </ul>
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    system: {}
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: 13
+      createdTime: 1795058286683
+      lastModifiedBy: 00CPRBBuildBot00
+      modifiedTime: 1795058286683
+      systemVersion: 0.1.0
+  - sort: 74000
+    name: v0.74.0
+    type: text
+    _id: VsPLhrzQ6lyksRyb
+    _key: '!journal.pages!8GlPKxl1B2GGrKH2.VsPLhrzQ6lyksRyb'
+    title:
+      show: true
+    image: {}
+    text:
+      format: 1
+      content: >
+        <h3>UI/UX</h3>
+
+        <ul>
+
+        <li>FnWeather made a great video demonstrating some of the following
+        changes which you can find here: <a
+        href="https://www.youtube.com/watch?v=Q8DP0qcR4AU">https://www.youtube.com/watch?v=Q8DP0qcR4AU</a>.
+        Thanks to him!</li>
+
+        <li>Added the ability to show DV for ranged weapons when using the ruler
+        for measurement<ul>
+
+        <li>Right clicking a token, you can select a DV table to use and after
+        setting this, any ruler measurements will show the DV along with the
+        measured range.</li>
+
+        <li>Ranged Weapons can be also configured to use a specific DV table in
+        the item settings. Weapons with DV Tables associated with them will have
+        a ruler in their Fight Tab which can be clicked to set the DV Table for
+        the associated token to quickly switch DV tables when using the Ruler
+        Measurement Tool.</li>
+
+        </ul>
+
+        </li>
+
+        <li>Added a Compendium with Roll Tables for Core Ranged DV Measurements
+        from the book also providing a page reference in the description field.
+        Compendium contains a &quot;DV Generic&quot; table that has a
+        description explaining how to create custom DV tables and how they work
+        with the system.</li>
+
+        <li>Added a &quot;MOD&quot; column to the Skills section of the
+        character sheet and as a field on the Skill Item. When skills (or
+        attacks) are rolled, the dialog will auto-populate with the mod. Skill
+        mods on the character sheet only show non-zero values.</li>
+
+        <li>Introduced some code so that the core skills on the character sheet
+        are localized, which will help with current and future
+        translations.</li>
+
+        <li>Added a &quot;Clothing&quot; item for those stylish chooms (per
+        feature request #165).</li>
+
+        <li>Localized the new item and actor drop-down menus so that they appear
+        more professional.</li>
+
+        <li>Critical Injuries are now items so that injuries can be premade,
+        dragged to the character sheet, and used more easily in critical injury
+        tables.<ul>
+
+        <li>Even better, once you have critical injury tables, you can roll
+        right from the character sheet and it will automatically add a
+        randomized critical injury.</li>
+
+        </ul>
+
+        </li>
+
+        <li>Wound State penalties automatically apply as mods on the roll (e.g.
+        if the token is Seriously Wounded all actions will automatically have a
+        -2 penalty)</li>
+
+        <li>You can now change the amount of ammo in a weapon&#39;s clip right
+        from the fight tab. In addition, you can type &quot;+X&quot; or
+        &quot;-Y&quot; (where X and Y are numbers) into the input and it will
+        perform the math.</li>
+
+        <li>Mook sheet introduced. Please use <a
+        href="https://gitlab.com/cyberpunk-red-team/fvtt-cyberpunk-red-core/-/issues/181">issue
+        #181</a> to suggest improvements or point out rough edges.</li>
+
+        <li>Added &quot;Source&quot; field to item sheets to keep track of where
+        items came from (e.g. Core Rules Pg. 351)</li>
+
+        <li>&quot;Thrown Weapon&quot; is now a weapon type and
+        &quot;Athletics&quot; is now a weapon skill for throwing grenades, etc.
+        Weapons that use the athletics skill also use DEX as the stat, which is
+        consistent with the rules.</li>
+
+        <li>Weapon section of the Fight Tab has been slightly redesigned.</li>
+
+        <li>Shields have been implemented (they are an armor type item).</li>
+
+        <li>Added the ammunition type to the attack and damage roll cards.</li>
+
+        <li>Added &quot;N/A&quot; as a choice for cyberware install
+        location.</li>
+
+        <li>New beautiful artwork for the d6s and d10s (thank you to
+        Flintwyrm!)</li>
+
+        <li>Cleaned up display of chat cards. Most of the data is now by-default
+        hidden and can be opened by clicking on the roll total.</li>
+
+        <li>Rolls now indicate if they are whispered, blind, or self.</li>
+
+        <li>Can now roll damage from the chat card for attack rolls.</li>
+
+        <li>Added ability to unload a weapon.</li>
+
+        <li>Added a field for a static attack modifier on weapons.</li>
+
+        <li>Added a warning on cyberware install to remind users that installing
+        cyberware also deducts from maximum humanity.</li>
+
+        </ul>
+
+        <h3>Bug Fixes</h3>
+
+        <ul>
+
+        <li>&#39;Basic&#39; skills (the ones that all characters have points in)
+        now display as bold again (no issue to reference)</li>
+
+        <li>Token name now correctly displays in chat when rolling from a
+        macro.</li>
+
+        <li>Fixed a bug which caused unlinked tokens to erroneously pull certain
+        data from the parent actor.</li>
+
+        <li>Fixed a bug which caused collapsed gear categories to not retain
+        their state upon character sheet update.</li>
+
+        </ul>
+
+        <h3>Plumbing</h3>
+
+        <ul>
+
+        <li>Refactored data model to conform with plans going forward.</li>
+
+        <li>Logging has been overhauled.</li>
+
+        </ul>
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    system: {}
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: 13
+      createdTime: 1795058286684
+      lastModifiedBy: 00CPRBBuildBot00
+      modifiedTime: 1795058286684
+      systemVersion: 0.1.0
+  - sort: 66000
+    name: v0.66.0
+    type: text
+    _id: yuezBPRKBL1l4qrY
+    _key: '!journal.pages!8GlPKxl1B2GGrKH2.yuezBPRKBL1l4qrY'
+    title:
+      show: true
+    image: {}
+    text:
+      format: 1
+      content: >
+        <ul>
+
+        <li>Aimed shot was using the Autofire Skill when attacking instead of
+        using the Weapon Skill</li>
+
+        <li>Suppressive Fire was using the Weapon Skill when attacking instead
+        of using the Autofire Skill</li>
+
+        </ul>
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    system: {}
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: 13
+      createdTime: 1795058286684
+      lastModifiedBy: 00CPRBBuildBot00
+      modifiedTime: 1795058286684
+      systemVersion: 0.1.0
+  - sort: 65000
+    name: v0.65.0
+    type: text
+    _id: TLiLrUOSfo1cQw12
+    _key: '!journal.pages!8GlPKxl1B2GGrKH2.TLiLrUOSfo1cQw12'
+    title:
+      show: true
+    image: {}
+    text:
+      format: 1
+      content: >
+        <h3>UI/UX</h3>
+
+        <ul>
+
+        <li>Implemented a chat command “/red” which will roll 1d10 and explode
+        on a 10 or negatively explode (implode?) on a 1. Rolls of the form
+        “/red+X”, “/red-X”, and “/red XdY” are also supported (though there are
+        no dice icons if Y isn’t a 6 or a 10).</li>
+
+        <li>Macros can now be made for weapons, skills, journal entries and
+        actors by dragging and dropping to the macro bar. Weapon macros can be
+        easily edited to roll for damage, aimed shots, autofire, and suppressive
+        fire.</li>
+
+        <li>Improvement Points now trackable and exist on the front of the
+        character sheet, underneath Humanity.</li>
+
+        <li>Eurobucks tracked in the gear tab.</li>
+
+        <li>Can now view details of installed cyberware in ‘read-only’
+        mode.</li>
+
+        <li>Being able to edit installed cyberware causes issues so the original
+        fix was to make it so that installed cyberware could not be edited. This
+        had the unintended consequence that you could no longer click on the
+        item to see its description if you wanted to reference how it worked.
+        This solves that issue.</li>
+
+        <li>System setting to allow skipping of the roll dialogue. This
+        basically inverts the function of ctrl-click. This rolls default values
+        on a regular click and brings up the roll modification dialogue on
+        ctrl-click.</li>
+
+        <li>Early implementation for keeping track of critical injuries.</li>
+
+        <li>New glyphs/buttons for autofire and suppressive fire.</li>
+
+        <li>Death saves are now rollable, trackable, and relate to critical
+        injuries.</li>
+
+        <li>Added the option to apply no humanity loss on installation of
+        cyberware. This is useful if the user realizes a mistake after
+        installation. They can uninstall, edit the item and reinstall without
+        having to worry about fixing humanity loss afterwards. Also useful for
+        reinstallation of items like Skill Chips and extra cyberarms for the
+        quick-change mounts.</li>
+
+        <li>Added support for damage formulas like 2d6+2, 3d6-4, etc. for all
+        your homebrew and 2020 conversions.</li>
+
+        <li>Ctrl-click an item name to send its description to chat. This
+        feature is still in the early stages of development and may have some
+        formatting issues on the chat card. These will be addressed as the
+        feature is refined.</li>
+
+        <li>Rolling for cyberware is now printed to chat.</li>
+
+        <li>Items of type ‘gear’ are now equippable (just a cosmetic feature for
+        keeping track of what is on your person vs. somewhere else).</li>
+
+        <li>Improved alignment when there are multiple Roles selected to
+        display.</li>
+
+        </ul>
+
+        <h3>Plumbing</h3>
+
+        <ul>
+
+        <li>All rolls moved off of the character sheet to allow for drag n’ drop
+        macros.</li>
+
+        <li>Foundation for roll glyphs embedded into chat cards
+        implemented.</li>
+
+        <li>Many changes and fixes for data migration during updates.</li>
+
+        </ul>
+
+        <h3>Bug Fixes</h3>
+
+        <ul>
+
+        <li>Applying status condition icons no longer fails.</li>
+
+        <li>Custom pause animation no longer disappears on
+        unpause/re-pause.</li>
+
+        <li>Collapsing the side bar now works as expected.</li>
+
+        <li>Rolls are now displayed as originating from the selected token,
+        rather than the player. If no token is selected or associated with the
+        actor sheet, rolls are displayed from the actor that triggered the
+        roll.</li>
+
+        <li>Fixed alt-text localization for critical injuries section.</li>
+
+        <li>When changing the ammo types on an owned weapon, a race condition
+        was occurring which was intermittently over-writing what the proper
+        value of ammoVariety should be so setting compatible ammo would
+        sometimes just fail. Re-ordered the way things are done and this has
+        resolved this issue.</li>
+
+        <li>Vehicles now correctly display Structural Damage Points (SDP)
+        instead of the erroneous spd.</li>
+
+        <li>Fix for the inability to set compatible ammo for an unowned
+        weapon.</li>
+
+        <li>Fixed a bug where choosing to roll for humanity loss when installing
+        cyberware wouldn’t work.</li>
+
+        <li>Fix for humanity loss looping back and subtracting from the maximum
+        when dropping below 0 upon cyberware installation.</li>
+
+        <li>There was an issue where if you made any change to the character
+        sheet, it would reset the view of the sheet. For example, if you opened
+        the sheet and collapsed category 1, Closed the sheet, Opened the sheet,
+        Category 1 is still collapsed. All Good. Change anything (Pin something,
+        change a skill level) Category 1 would instantly expand.</li>
+
+        <li>Fixed a bug where wound state was not updating properly on some
+        actors.</li>
+
+        </ul>
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    system: {}
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: 13
+      createdTime: 1795058286684
+      lastModifiedBy: 00CPRBBuildBot00
+      modifiedTime: 1795058286684
+      systemVersion: 0.1.0
+flags:
+  core:
+    viewMode: JournalSheet.VIEW_MODES.MULTIPLE

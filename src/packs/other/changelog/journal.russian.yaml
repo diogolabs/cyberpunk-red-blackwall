@@ -1,0 +1,404 @@
+_id: Oev2SWX4Kpy9CrjF
+_key: '!journal!Oev2SWX4Kpy9CrjF'
+name: Changelog Russian
+pages:
+  - sort: 92400
+    name: v0.92.4
+    type: text
+    _id: ipJvsxcm8N1Xt1SL
+    _key: '!journal.pages!Oev2SWX4Kpy9CrjF.ipJvsxcm8N1Xt1SL'
+    title:
+      show: true
+    image: {}
+    text:
+      format: 1
+      content: >
+        <h3>Требует внимания</h3>
+
+        <h3>Исправления</h3>
+
+        <ul>
+
+        <li>Add the Medtech&#39;s <code>Medical Tech Skill</code> &amp;
+        <code>Surgery Skill</code> to the list of available Role Abilities when
+        configuring Active Effects</li>
+
+        <li>Restore <code>Medical Tech (Cryosystem Operation)</code> role
+        ability to Medtech role item in the Core compendium.</li>
+
+        </ul>
+
+        <h3>New Features</h3>
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    system: {}
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: 13
+      createdTime: 1795058286853
+      lastModifiedBy: 00CPRBBuildBot00
+      modifiedTime: 1795058286853
+      systemVersion: 0.1.0
+  - sort: 92300
+    name: v0.92.3
+    type: text
+    _id: CfZ7yjQTZEHq1ljL
+    _key: '!journal.pages!Oev2SWX4Kpy9CrjF.CfZ7yjQTZEHq1ljL'
+    title:
+      show: true
+    image: {}
+    text:
+      format: 1
+      content: >
+        <h3>Требует внимания</h3>
+
+        <ul>
+
+        <li>Actors with the <code>Medtech</code> role should review their rank
+        abilities and correct any errors<ul>
+
+        <li>Rank allocation follows the same process as described on page 149 of
+        the Core Rule Book</li>
+
+        <li>Allocate one point to Medical Tech Skills for each point allocated
+        to Medical Tech (Cryosystem) &amp; Medical Tech (Pharmaceuticals)</li>
+
+        <li>Allocate two points to Surgery Skill for each point allocated to
+        Surgery</li>
+
+        </ul>
+
+        </li>
+
+        </ul>
+
+        <h3>Исправления</h3>
+
+        <ul>
+
+        <li>Fix bonus damage from <code>Spot Weakness</code> not being included
+        in damage calculations for autofire attacks</li>
+
+        <li>Fix location of upgrade element for equipped armor</li>
+
+        <li>Fixed error where users were incorrectly notified to check their
+        role abilities after allocating ranks for the Medtech Role</li>
+
+        <li>Fix damage calculations to include upgrades for armors</li>
+
+        <li>Update popup weapon cyberware details and register them as
+        <code>concealable</code></li>
+
+        <li>Fix mook crit injuries from not appearing in chat when rolled</li>
+
+        <li>Prevent net combat from dealing critical damage</li>
+
+        <li>Crit injuries rolled on mook sheets now appear in chat properly</li>
+
+        <li>Added <code>Medical Tech Skill</code> &amp; <code>Surgery
+        Skill</code> to Medetech role abilities.<ul>
+
+        <li>Medtech role abilities should no longer notify users to <code>Check
+        your role rank abilities, they don’t look right, Choomba”</code> when
+        correctly allocating rank points.</li>
+
+        <li>Rank allocation follows the same process as described on page 149 of
+        the Core Rule Book. Allocate one point to <code>Medical Tech
+        Skills</code> For each point allocated to <code>Medical Tech
+        (Cryosystem)</code> &amp; <code>Medical Tech (Pharmaceuticals)</code>
+        and allocate two points to <code>Surgery Skill</code> for each point
+        allocated to <code>Surgery</code>.</li>
+
+        </ul>
+
+        </li>
+
+        </ul>
+
+        <h3>Нововведения</h3>
+
+        <ul>
+
+        <li>Actors created as &quot;Mooks&quot; will now use the mook sheet
+        layout by default. Mooks may still be configured to use the character
+        sheet layout as before.</li>
+
+        <li>Reformat chatcards to make the expanded damage roll calculations
+        easier to read</li>
+
+        </ul>
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    system: {}
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: 13
+      createdTime: 1795058286853
+      lastModifiedBy: 00CPRBBuildBot00
+      modifiedTime: 1795058286853
+      systemVersion: 0.1.0
+  - sort: 92200
+    name: v0.92.2
+    type: text
+    _id: I3X5vVLsOK4FJDJE
+    _key: '!journal.pages!Oev2SWX4Kpy9CrjF.I3X5vVLsOK4FJDJE'
+    title:
+      show: true
+    image: {}
+    text:
+      format: 1
+      content: >
+        <h3>Требует внимания</h3>
+
+        <h4>Weapon Quality/Attack Mod</h4>
+
+        <p>We have fixed a number of Quality/Attack Mod mismatches on weapons in
+        the Compendia for the below weapons. If any of your
+        Characters/Mooks/Containers use any of these weapons the quickest way to
+        fix them is to remove the old weapons from their sheet and replace them
+        from the Compendia.</p>
+
+        <ul>
+
+        <li>Arasaka Weeping Reaver Katana</li>
+
+        <li>SlamDance FangFist</li>
+
+        <li>SlamDance Tasmanskiy Klô</li>
+
+        <li>Malorian Arms 3516</li>
+
+        <li>Arasaka Minami 10</li>
+
+        <li>Arasaka WSSA Sniper System</li>
+
+        <li>Chadran Arms City Reaper</li>
+
+        <li>Chadran Arms Jungle Reaper</li>
+
+        <li>Dai Lung Magnum</li>
+
+        <li>Dai Lung Streetmaster</li>
+
+        <li>Eagletech Bearcat</li>
+
+        <li>Eagletech Scorpion</li>
+
+        <li>Federated Arms Super Chief</li>
+
+        <li>Federated Arms Tech-Assault III</li>
+
+        <li>GunMart Home Defender</li>
+
+        <li>GunMart Snipe-Star</li>
+
+        <li>Militech Avenger</li>
+
+        <li>Militech Boomer Buster</li>
+
+        <li>Militech Bulldog</li>
+
+        <li>Militech Dragon</li>
+
+        <li>Militech Hotshot</li>
+
+        <li>Militech Viper</li>
+
+        <li>Nova Cityhunter</li>
+
+        <li>Towa Manufacturing Type-G</li>
+
+        <li>Towa Manufacturing Type-R</li>
+
+        <li>Tsunami Arms Type-18</li>
+
+        <li>Chainknife</li>
+
+        <li>Sub-Flechette Gun</li>
+
+        <li>Archimedes</li>
+
+        <li>TearJerker</li>
+
+        </ul>
+
+        <h3>Нововведения</h3>
+
+        <ul>
+
+        <li>Add Ukrainian Language support</li>
+
+        </ul>
+
+        <h3>Исправления</h3>
+
+        <ul>
+
+        <li>Fix term &quot;Optional Slots&quot; to &quot;Option Slots&quot;</li>
+
+        <li>Fix small layout bug with Item Sheet: Source/Page display</li>
+
+        <li>Corrected armor penetration settings for Federated Arms X-9mm</li>
+
+        <li>Fix Weapon Quality/Attack Mod mismatches</li>
+
+        <li>Fix <code>Techtronica Russia BMG 500</code> price/hands</li>
+
+        <li>Fix incorrect option slot details for melee weapons, gear items, and
+        upgrade attachments in the core compendiums</li>
+
+        <li>Fix options slots for exotic weapons</li>
+
+        <li>Fix term &quot;Optional Slots&quot; to &quot;Option Slots&quot;</li>
+
+        </ul>
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    system: {}
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: 13
+      createdTime: 1795058286853
+      lastModifiedBy: 00CPRBBuildBot00
+      modifiedTime: 1795058286853
+      systemVersion: 0.1.0
+  - sort: 92100
+    name: v0.92.1
+    type: text
+    _id: OJdnClJToD9PwwjX
+    _key: '!journal.pages!Oev2SWX4Kpy9CrjF.OJdnClJToD9PwwjX'
+    title:
+      show: true
+    image: {}
+    text:
+      format: 1
+      content: >
+        <h3>Bug Fixes</h3>
+
+        <ul>
+
+        <li>Fix HP/Humanity interacting with the mouse scrollwheel</li>
+
+        <li>Fix bug preventing extended magazines from modifying weapon ammo
+        count</li>
+
+        <li>Set correct <code>ammoVariety</code> on Westwood Pistol, Hello Cutie
+        1TruLuv, and Timeless WW1 Rifle to Pistol Conversion</li>
+
+        <li>Fix creating weapon item on <code>CPRActorSheet</code> crashing that
+        Actor&#39;s sheet and migrate to fix currently broken weapons</li>
+
+        <li>Fix all container items that contain &quot;programs&quot; in
+        <code>system.installedItems.allowedTypes</code> to correctly be
+        &quot;program&quot;</li>
+
+        <li>Fix shop container config not saving</li>
+
+        <li>Remove items from weapons that do not exist in the game and in the
+        actor owner of the item</li>
+
+        <li>Fix Condition Lab and Triggler configutation styling in Dark
+        Mode</li>
+
+        </ul>
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    system: {}
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: 13
+      createdTime: 1795058286853
+      lastModifiedBy: 00CPRBBuildBot00
+      modifiedTime: 1795058286853
+      systemVersion: 0.1.0
+  - sort: 89200
+    name: v0.89.2
+    type: text
+    _id: iWJ2GNmbGBy468iZ
+    _key: '!journal.pages!Oev2SWX4Kpy9CrjF.iWJ2GNmbGBy468iZ'
+    title:
+      show: true
+    image: {}
+    text:
+      format: 1
+      content: >
+        <h3>Исправления</h3>
+
+        <ul>
+
+        <li>#1130 - Fixed loading ammo into weapon upgrades.</li>
+
+        <li>#1131 - Fixed issue where migration app would not scroll when many
+        compendia caused overflow.</li>
+
+        <li>Migration error reports now redact host information.</li>
+
+        </ul>
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    system: {}
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: 13
+      createdTime: 1795058286853
+      lastModifiedBy: 00CPRBBuildBot00
+      modifiedTime: 1795058286853
+      systemVersion: 0.1.0
+  - sort: 89100
+    name: v0.89.1
+    type: text
+    _id: B8mgyA4r6wx0HAY2
+    _key: '!journal.pages!Oev2SWX4Kpy9CrjF.B8mgyA4r6wx0HAY2'
+    title:
+      show: true
+    image: {}
+    text:
+      format: 1
+      content: >
+        <h3>Bug Fixes</h3>
+
+        <ul>
+
+        <li>#1128 - Fixed visual bug related to weapon firemodes not showing
+        state correctly.</li>
+
+        <li>Fix uprade weapons (e.g., underbarrel weapons) not rolling.</li>
+
+        </ul>
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    system: {}
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: 13
+      createdTime: 1795058286853
+      lastModifiedBy: 00CPRBBuildBot00
+      modifiedTime: 1795058286853
+      systemVersion: 0.1.0
+flags:
+  core:
+    viewMode: JournalSheet.VIEW_MODES.MULTIPLE

@@ -1,0 +1,36 @@
+<div class="cpr-importer-picker-body">
+  <p class="cpr-importer-picker-prompt">
+    {{localize "CPR.importer.picker.prompt" name=requestedName type=preferredType}}
+  </p>
+
+  <input
+    type="search"
+    class="cpr-importer-picker-search"
+    value="{{query}}"
+    placeholder="{{localize "CPR.importer.picker.searchPlaceholder"}}"
+    autocomplete="off"
+  />
+
+  <ul class="cpr-importer-picker-list">
+    {{#if results.length}}
+      {{#each results as |item|}}
+        <li class="cpr-importer-picker-row" data-action="pickItem" data-uuid="{{item.uuid}}">
+          <img src="{{item.img}}" alt="" />
+          <div class="cpr-importer-picker-info">
+            <span class="cpr-importer-picker-name">{{item.name}}</span>
+            <span class="cpr-importer-picker-meta">{{item.type}} · {{item.sourceLabel}}</span>
+          </div>
+        </li>
+      {{/each}}
+    {{else}}
+      <li class="cpr-importer-picker-empty">{{localize "CPR.importer.picker.noMatches"}}</li>
+    {{/if}}
+  </ul>
+
+  <footer class="cpr-importer-footer">
+    <button type="button" data-action="skipItem">
+      <i class="fas fa-forward"></i>
+      {{localize "CPR.importer.picker.skip"}}
+    </button>
+  </footer>
+</div>

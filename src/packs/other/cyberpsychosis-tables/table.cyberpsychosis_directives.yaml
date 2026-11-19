@@ -1,0 +1,139 @@
+_id: xJ6oC3nZ8jGbWdui
+_key: "!tables!xJ6oC3nZ8jGbWdui"
+description: "Cyberpsychosis Flare table: Break"
+displayRoll: true
+flags:
+  cyberpunk-red-blackwall:
+    tableId: "directives"
+folder: null
+formula: "1d10"
+img: icons/svg/d20-grey.svg
+name: "Cyberpsychosis: Break"
+ownership:
+  default: 0
+replacement: true
+results:
+  - _id: mtm65VcJAhOPfqTm
+    _key: "!tables.results!xJ6oC3nZ8jGbWdui.mtm65VcJAhOPfqTm"
+    description: "You gain a +2 bonus on checks against your primary target, but suffer a -4 penalty to Awareness against all other targets."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Hyper-Focus"
+    range:
+      - 1
+      - 1
+    type: text
+    weight: 1
+  - _id: XAcNQLN2rh29UkZe
+    _key: "!tables.results!xJ6oC3nZ8jGbWdui.XAcNQLN2rh29UkZe"
+    description: "You view all current incoming communications or physical approaches as active hostile signal interception. Must immediately break line of sight or cut comms."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Paranoid Overdrive"
+    range:
+      - 2
+      - 2
+    type: text
+    weight: 1
+  - _id: UG6Gs9WXKWugqPnv
+    _key: "!tables.results!xJ6oC3nZ8jGbWdui.UG6Gs9WXKWugqPnv"
+    description: "You must use every Move action to get away from all living people, until you're alone or cornered. Once cornered, you will attack anyone that tries to approach."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "I'm scared"
+    range:
+      - 3
+      - 3
+    type: text
+    weight: 1
+  - _id: de6Bofvxci9dfIgw
+    _key: "!tables.results!xJ6oC3nZ8jGbWdui.de6Bofvxci9dfIgw"
+    description: "Believing your current cyberware or inventory is compromised by a virus/daemon/RP, you must spend your next turn dropping, disabling, or attempting to reboot a random piece of gear."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "System Purge"
+    range:
+      - 4
+      - 4
+    type: text
+    weight: 1
+  - _id: 5FMMqfHsqi9eOnxr
+    _key: "!tables.results!xJ6oC3nZ8jGbWdui.5FMMqfHsqi9eOnxr"
+    description: "You believe you are totally invulnerable for [[/r 1d4 # I am God (rounds)]]{1d4} rounds. You cannot take the Take Cover action or use defensive luck/humanity options."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "I am God"
+    range:
+      - 5
+      - 5
+    type: text
+    weight: 1
+  - _id: YP8FFGMk4JZmoT2R
+    _key: "!tables.results!xJ6oC3nZ8jGbWdui.YP8FFGMk4JZmoT2R"
+    description: "Your neural systems force a restart. You collapse, unconscious for [[/r 1d6 # Hard Reboot (rounds)]]{1d6} rounds, or until someone spends an action waking you."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Hard Reboot"
+    range:
+      - 6
+      - 6
+    type: text
+    weight: 1
+  - _id: yCptEonD1GdZf5SU
+    _key: "!tables.results!xJ6oC3nZ8jGbWdui.yCptEonD1GdZf5SU"
+    description: "Flip a coin ([[/r 1d2 # Fight / Flight]]{1d2}). 1: You must take the Move action to place as much distance between yourself and the target as possible. 2: You must expend all actions attacking the target."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Fight or Flight"
+    range:
+      - 7
+      - 7
+    type: text
+    weight: 1
+  - _id: exILWCIZo7SzwswN
+    _key: "!tables.results!xJ6oC3nZ8jGbWdui.exILWCIZo7SzwswN"
+    description: "You stop fighting it. The GM decides your next action, and you go along with it."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Surrender to the Chrome"
+    range:
+      - 8
+      - 8
+    type: text
+    weight: 1
+  - _id: 8r8SQkn7N3Qu37gz
+    _key: "!tables.results!xJ6oC3nZ8jGbWdui.8r8SQkn7N3Qu37gz"
+    description: "The GM picks one ally. Until the end of the next round, your targeting systems read them as hostile, and you must attack them."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Red Target"
+    range:
+      - 9
+      - 9
+    type: text
+    weight: 1
+  - _id: BSWdBctVNjeC5eO9
+    _key: "!tables.results!xJ6oC3nZ8jGbWdui.BSWdBctVNjeC5eO9"
+    description: "Immediate mental cascade. Re-roll the Symptom, and Focus tables and combine both outcomes into a dual obsession."
+    drawn: false
+    flags:
+      cyberpunk-red-blackwall:
+        reroll:
+          - "actions"
+          - "mods"
+    img: icons/svg/d20-black.svg
+    name: "Glitch Loop (Wheel Roll)"
+    range:
+      - 10
+      - 10
+    type: text
+    weight: 1

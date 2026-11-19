@@ -1,0 +1,735 @@
+_id: k7QjKzwbG5piS7g7
+_key: "!tables!k7QjKzwbG5piS7g7"
+description: "Cyberpsychosis Flare table: Symptom"
+displayRoll: true
+flags:
+  cyberpunk-red-blackwall:
+    tableId: "actions"
+folder: null
+formula: "1d60"
+img: icons/svg/d20-grey.svg
+name: "Cyberpsychosis: Symptom"
+ownership:
+  default: 0
+replacement: true
+results:
+  - _id: OIWKOhn2vNS4mJDc
+    _key: "!tables.results!k7QjKzwbG5piS7g7.OIWKOhn2vNS4mJDc"
+    description: "Before answering any question, you must blink twice, deliberately, \"to confirm receipt.\""
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Minor Tic - Status Blink"
+    range:
+      - 1
+      - 1
+    type: text
+    weight: 1
+  - _id: etAbUPTzBapIMhky
+    _key: "!tables.results!k7QjKzwbG5piS7g7.etAbUPTzBapIMhky"
+    description: "Whenever a conversation falls silent, you must fill the gap with a low electronic hum until someone speaks."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Minor Tic - Loading Hum"
+    range:
+      - 2
+      - 2
+    type: text
+    weight: 1
+  - _id: QllkEETAYCVmTslW
+    _key: "!tables.results!k7QjKzwbG5piS7g7.QllkEETAYCVmTslW"
+    description: "Freeze completely for [[/r 1d10 # Input Lag (seconds)]]{1d10} seconds before answering anything. If anyone checks on you, flatly say 'Processing...'. Give it your best HAL."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Minor Tic - Input Lag"
+    range:
+      - 3
+      - 3
+    type: text
+    weight: 1
+  - _id: Aa7MC7UDCXRliN6H
+    _key: "!tables.results!k7QjKzwbG5piS7g7.Aa7MC7UDCXRliN6H"
+    description: "Whenever someone looks at you, you must run your fingers along the seam where flesh meets chrome."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Tactile Fixation - Seam Check"
+    range:
+      - 4
+      - 4
+    type: text
+    weight: 1
+  - _id: MCUkrkbraCmtHFYi
+    _key: "!tables.results!k7QjKzwbG5piS7g7.MCUkrkbraCmtHFYi"
+    description: "You must state every distance, time, and quantity with needless precision (e.g., \"Four point two metres,\" \"Nineteen seconds\")."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Minor Tic - Metric Speech"
+    range:
+      - 5
+      - 5
+    type: text
+    weight: 1
+  - _id: RParFO4GGkmxoHo8
+    _key: "!tables.results!k7QjKzwbG5piS7g7.RParFO4GGkmxoHo8"
+    description: "You must compulsively touch, clean, or adjust a piece of your visible cyberware before every major action (attack, skill check, door opening)."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Tactile Fixation - Not Clean"
+    range:
+      - 6
+      - 6
+    type: text
+    weight: 1
+  - _id: ZTCYEEr1enssyuRy
+    _key: "!tables.results!k7QjKzwbG5piS7g7.ZTCYEEr1enssyuRy"
+    description: "You laugh at jokes, but only a full minute later, after everyone else has moved on."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Emotional Drift - Delayed Laughter"
+    range:
+      - 7
+      - 7
+    type: text
+    weight: 1
+  - _id: qbrjPDV9TDMBGBOj
+    _key: "!tables.results!k7QjKzwbG5piS7g7.qbrjPDV9TDMBGBOj"
+    description: "You must introduce yourself using the model number of your most expensive piece of cyberware."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Data Obsession - Serial Recall"
+    range:
+      - 8
+      - 8
+    type: text
+    weight: 1
+  - _id: 6JRVGUXWxhb2o4FZ
+    _key: "!tables.results!k7QjKzwbG5piS7g7.6JRVGUXWxhb2o4FZ"
+    description: "Your emotional tone must not match your words (e.g., describing a joyful success with a clinical, bored voice)."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Emotional Drift - Mismatched Affect"
+    range:
+      - 9
+      - 9
+    type: text
+    weight: 1
+  - _id: x3PMPS0IWKBtSm11
+    _key: "!tables.results!k7QjKzwbG5piS7g7.x3PMPS0IWKBtSm11"
+    description: "You must mimic the facial expression of whoever last spoke, whether or not it fits what you're saying."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Emotional Drift - Borrowed Face"
+    range:
+      - 10
+      - 10
+    type: text
+    weight: 1
+  - _id: CT9gSSMpX6QBB8YD
+    _key: "!tables.results!k7QjKzwbG5piS7g7.CT9gSSMpX6QBB8YD"
+    description: "You must ask anyone you meet what cyberware they are running, then rate it out loud."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Chrome Snobbery - Spec Sheet"
+    range:
+      - 11
+      - 11
+    type: text
+    weight: 1
+  - _id: LONaXLxtpgnRdTXc
+    _key: "!tables.results!k7QjKzwbG5piS7g7.LONaXLxtpgnRdTXc"
+    description: "You are compelled to quote a random, unnecessary technical specification or piece of useless data (e.g., maximum temperature of concrete, model number of a vending machine, history of Watson 2001) in the current conversation."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Data Obsession - Totally Recalled"
+    range:
+      - 12
+      - 12
+    type: text
+    weight: 1
+  - _id: ukMKOGoYeLHt8CSK
+    _key: "!tables.results!k7QjKzwbG5piS7g7.ukMKOGoYeLHt8CSK"
+    description: "You must call one ally by the wrong name for the rest of the scene, and correct them when they object."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Dislocation - Wrong Name"
+    range:
+      - 13
+      - 13
+    type: text
+    weight: 1
+  - _id: xeyN6OADdz2E6064
+    _key: "!tables.results!k7QjKzwbG5piS7g7.xeyN6OADdz2E6064"
+    description: "You must narrate the visible weapons and armour of everyone in the room, as if reading them off a HUD."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Data Obsession - Threat Readout"
+    range:
+      - 14
+      - 14
+    type: text
+    weight: 1
+  - _id: 3WX4NGM9AOmZdqJ2
+    _key: "!tables.results!k7QjKzwbG5piS7g7.3WX4NGM9AOmZdqJ2"
+    description: "You must openly express disdain or contempt for anyone using purely analog or \"meatbag\" technology once per scene."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Chrome Snobbery - \"Soft\" Dismissal"
+    range:
+      - 15
+      - 15
+    type: text
+    weight: 1
+  - _id: Nh5sMIMpQb4FCq3Y
+    _key: "!tables.results!k7QjKzwbG5piS7g7.Nh5sMIMpQb4FCq3Y"
+    description: "You must refer to your allies by their role in the crew (\"the Netrunner,\" \"the Medtech\") instead of their names. Creative nicknames can work as well."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Objectification - Bames Nond"
+    range:
+      - 16
+      - 16
+    type: text
+    weight: 1
+  - _id: 1zW9AEgvBzeaTkM8
+    _key: "!tables.results!k7QjKzwbG5piS7g7.1zW9AEgvBzeaTkM8"
+    description: "You must loudly criticise any ally who takes an unnecessary step, word, or action."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Hyper-Efficiency - Useless"
+    range:
+      - 17
+      - 17
+    type: text
+    weight: 1
+  - _id: vCfCGtAGA1AHO9ng
+    _key: "!tables.results!k7QjKzwbG5piS7g7.vCfCGtAGA1AHO9ng"
+    description: "For a moment, you forget where you are or who you are talking to. You must ask a question that makes sense to no one else (e.g., \"Did you see that clown?\")."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Dislocation - Loss of Self"
+    range:
+      - 18
+      - 18
+    type: text
+    weight: 1
+  - _id: 0Xw8BRtd49y8l6ga
+    _key: "!tables.results!k7QjKzwbG5piS7g7.0Xw8BRtd49y8l6ga"
+    description: "You must stop at the next reflective surface and stare until you're sure the face is yours. It takes a full round."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Dislocation - Who is THAT. Who IS that."
+    range:
+      - 19
+      - 19
+    type: text
+    weight: 1
+  - _id: Qg2kjSYh0HKFCEaY
+    _key: "!tables.results!k7QjKzwbG5piS7g7.Qg2kjSYh0HKFCEaY"
+    description: "Before entering any room, you must check it for bugs and cameras, holding up everyone behind you."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Phantom Threat - Surveillance Sweep"
+    range:
+      - 20
+      - 20
+    type: text
+    weight: 1
+  - _id: IsHzCQwJpwpuGaPj
+    _key: "!tables.results!k7QjKzwbG5piS7g7.IsHzCQwJpwpuGaPj"
+    description: "Cut off whoever's planning to pitch the 'optimal' path. Ignore morals, collateral damage, and social norms... If blowing through a brick wall saves 30 seconds, that's the only option."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Hyper-Efficiency - Optimization"
+    range:
+      - 21
+      - 21
+    type: text
+    weight: 1
+  - _id: 3TNthOtH7gwaOW6X
+    _key: "!tables.results!k7QjKzwbG5piS7g7.3TNthOtH7gwaOW6X"
+    description: "You must refuse to use your Agent or any comms for the rest of the scene. \"They're listening.\""
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Paranoid Isolation - Shhh"
+    range:
+      - 22
+      - 22
+    type: text
+    weight: 1
+  - _id: ZAdmFKuYCXyJmg8Q
+    _key: "!tables.results!k7QjKzwbG5piS7g7.ZAdmFKuYCXyJmg8Q"
+    description: "You must estimate out loud what each person present would fetch on the black market, organs and chrome included."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Objectification - Price Tag"
+    range:
+      - 23
+      - 23
+    type: text
+    weight: 1
+  - _id: tkyXfSpSGYPB9zRG
+    _key: "!tables.results!k7QjKzwbG5piS7g7.tkyXfSpSGYPB9zRG"
+    description: "You hear a sudden, high-pitched feedback whine. You must stop talking, cover your audio receptors, and visibly wince in pain."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Phantom Threat - Auditory Spike"
+    range:
+      - 24
+      - 24
+    type: text
+    weight: 1
+  - _id: ksoKWopXDW1ih2xu
+    _key: "!tables.results!k7QjKzwbG5piS7g7.ksoKWopXDW1ih2xu"
+    description: "Everything sounds far away. You must ask people to repeat themselves, and shout your own replies."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Sensory Override - What?"
+    range:
+      - 25
+      - 25
+    type: text
+    weight: 1
+  - _id: awxXgPnAxqbNMRaW
+    _key: "!tables.results!k7QjKzwbG5piS7g7.awxXgPnAxqbNMRaW"
+    description: "You must reveal something an ally told you in confidence, as if it were small talk."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Reckless Insight - Leaked Secret"
+    range:
+      - 26
+      - 26
+    type: text
+    weight: 1
+  - _id: XaNsFbpqEFENToCa
+    _key: "!tables.results!k7QjKzwbG5piS7g7.XaNsFbpqEFENToCa"
+    description: "People aren't people anymore, they're utility modules. Refer to harmless NPCs strictly by function. (e.g., \"The Waiter,\" \"The Choom,\" \"The Legs\" )."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Objectification - Tool Speak"
+    range:
+      - 27
+      - 27
+    type: text
+    weight: 1
+  - _id: gfH9vaKTBmpqE7Hw
+    _key: "!tables.results!k7QjKzwbG5piS7g7.gfH9vaKTBmpqE7Hw"
+    description: "You must answer a call nobody else heard, and argue with whoever's on the other end."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Phantom Threat - Ghost Contact"
+    range:
+      - 28
+      - 28
+    type: text
+    weight: 1
+  - _id: 9ugBDeMXXwUpVXpT
+    _key: "!tables.results!k7QjKzwbG5piS7g7.9ugBDeMXXwUpVXpT"
+    description: "When a plan is discussed, you must point out which ally is the most expendable, and why."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Cold Logic - Acceptable Losses"
+    range:
+      - 29
+      - 29
+    type: text
+    weight: 1
+  - _id: kfTjuNRzrmJqHDGh
+    _key: "!tables.results!k7QjKzwbG5piS7g7.kfTjuNRzrmJqHDGh"
+    description: "You must state a brutal, socially dangerous, or painful truth about the person you are talking to, regardless of the consequences."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Reckless Insight - Truth Bomb"
+    range:
+      - 30
+      - 30
+    type: text
+    weight: 1
+  - _id: HTIgaqAYwQKVYir4
+    _key: "!tables.results!k7QjKzwbG5piS7g7.HTIgaqAYwQKVYir4"
+    description: "After defeating an enemy, you must take something from them: a patch, a chip, an earpiece. You won't give it up."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Ritual Violence - Trophy"
+    range:
+      - 31
+      - 31
+    type: text
+    weight: 1
+  - _id: 68ral3fMgIx4Nq7o
+    _key: "!tables.results!k7QjKzwbG5piS7g7.68ral3fMgIx4Nq7o"
+    description: "You must test your own pain response by pressing something hot, sharp, or live against your skin (1 HP damage)."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Harmful Testing - Pain Check"
+    range:
+      - 32
+      - 32
+    type: text
+    weight: 1
+  - _id: yuYutwxy9xXqt2D2
+    _key: "!tables.results!k7QjKzwbG5piS7g7.yuYutwxy9xXqt2D2"
+    description: "You must perform an unnecessary, stylized movement before or after attacking (e.g., spinning the gun, giving a mechanical salute, or clicking two pieces of chrome together)."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Ritual Violence - Signature Move"
+    range:
+      - 33
+      - 33
+    type: text
+    weight: 1
+  - _id: o8VRvszH9UkUfZsy
+    _key: "!tables.results!k7QjKzwbG5piS7g7.o8VRvszH9UkUfZsy"
+    description: "You must demand a password or proof of identity from any ally before letting them hand you anything."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Paranoid Isolation - Trust Me"
+    range:
+      - 34
+      - 34
+    type: text
+    weight: 1
+  - _id: hKRCoPBFQUS83pba
+    _key: "!tables.results!k7QjKzwbG5piS7g7.hKRCoPBFQUS83pba"
+    description: "You must refuse help, healing, or gear from anyone with less cyberware than you."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Chrome Snobbery - Meat Contempt"
+    range:
+      - 35
+      - 35
+    type: text
+    weight: 1
+  - _id: vsPgDuiBRPbKhweV
+    _key: "!tables.results!k7QjKzwbG5piS7g7.vsPgDuiBRPbKhweV"
+    description: "For the entire scene, you cannot let anyone stand behind you. You must reposition constantly or aggressively demand they move."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Paranoid Isolation - Backline"
+    range:
+      - 36
+      - 36
+    type: text
+    weight: 1
+  - _id: yCHrFq2eZSD5DAu1
+    _key: "!tables.results!k7QjKzwbG5piS7g7.yCHrFq2eZSD5DAu1"
+    description: "You must tell the person you're talking to exactly how you would kill them, in calm detail."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Reckless Insight - Open Threat"
+    range:
+      - 37
+      - 37
+    type: text
+    weight: 1
+  - _id: 9SO1autknacBeJ2p
+    _key: "!tables.results!k7QjKzwbG5piS7g7.9SO1autknacBeJ2p"
+    description: "Your targeting overlay won't switch off. You must draw your weapon whenever anyone moves quickly near you."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Sensory Override - Target Lock"
+    range:
+      - 38
+      - 38
+    type: text
+    weight: 1
+  - _id: RKmgfdCOKIrOaM91
+    _key: "!tables.results!k7QjKzwbG5piS7g7.RKmgfdCOKIrOaM91"
+    description: "You see a glitch over the world. You must close your eyes for 1 round and state, \"Rebooting visual cortex.\""
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Sensory Override - Split Visuals"
+    range:
+      - 39
+      - 39
+    type: text
+    weight: 1
+  - _id: XBw6EVmgZCfmKzLf
+    _key: "!tables.results!k7QjKzwbG5piS7g7.XBw6EVmgZCfmKzLf"
+    description: "For the rest of the scene you must speak only in the flat voice of a system log (e.g., \"Subject has entered the room.\")."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Possession - System Log"
+    range:
+      - 40
+      - 40
+    type: text
+    weight: 1
+  - _id: RlHDkmM7RljF54DA
+    _key: "!tables.results!k7QjKzwbG5piS7g7.RlHDkmM7RljF54DA"
+    description: "You must propose the most violent answer to the current problem as the obvious, rational choice, and push for it."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Cold Logic - Clean Solution"
+    range:
+      - 41
+      - 41
+    type: text
+    weight: 1
+  - _id: 04VzTpyZBuOCZRig
+    _key: "!tables.results!k7QjKzwbG5piS7g7.04VzTpyZBuOCZRig"
+    description: "If you harm someone, you must immediately and clinically explain why the action was statistically or strategically necessary, without showing any remorse."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Cold Logic - Dark Necessity"
+    range:
+      - 42
+      - 42
+    type: text
+    weight: 1
+  - _id: jn7WVwO5fErs6TRc
+    _key: "!tables.results!k7QjKzwbG5piS7g7.jn7WVwO5fErs6TRc"
+    description: "You must break the nearest piece of non-essential tech that \"is watching you\" (camera, drone, screen)."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Public Disruption - Watcher Removal"
+    range:
+      - 43
+      - 43
+    type: text
+    weight: 1
+  - _id: 2xHWPKftLztmB4k6
+    _key: "!tables.results!k7QjKzwbG5piS7g7.2xHWPKftLztmB4k6"
+    description: "You're convinced one of your limbs isn't yours. You must refuse to use it until the end of the scene."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Damage Focus - Limb Rejection"
+    range:
+      - 44
+      - 44
+    type: text
+    weight: 1
+  - _id: SVCBzNhrmjD6QRMD
+    _key: "!tables.results!k7QjKzwbG5piS7g7.SVCBzNhrmjD6QRMD"
+    description: "When hit, ignore the pain entirely. Spend your turn obsessively running diagnostics on your armor plates and cyberware to check for micro-fractures before acknowledging the wound."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Damage Focus - Body Scan"
+    range:
+      - 45
+      - 45
+    type: text
+    weight: 1
+  - _id: 7aNGmC7PH0soF0U7
+    _key: "!tables.results!k7QjKzwbG5piS7g7.7aNGmC7PH0soF0U7"
+    description: "You must deliberately put an ally in danger (drawing fire, a risky jump) to \"see how they perform.\""
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Harmful Testing - Stress Test, dummy"
+    range:
+      - 46
+      - 46
+    type: text
+    weight: 1
+  - _id: vwWbjGB6Whl9A1oG
+    _key: "!tables.results!k7QjKzwbG5piS7g7.vwWbjGB6Whl9A1oG"
+    description: "You must keep attacking a downed enemy for one extra action to \"confirm the kill.\""
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Ritual Violence - Double Tap"
+    range:
+      - 47
+      - 47
+    type: text
+    weight: 1
+  - _id: tlh8fbSL2G2hDGUt
+    _key: "!tables.results!k7QjKzwbG5piS7g7.tlh8fbSL2G2hDGUt"
+    description: "You are compelled to interact with a piece of public technology (vending machine, terminal, holoscreen) by hitting or smashing it until it gives you a minor, irrelevant result (a soda, an error message)."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Public Disruption - Machine Elves"
+    range:
+      - 48
+      - 48
+    type: text
+    weight: 1
+  - _id: ToIYVCjOmqpnQoca
+    _key: "!tables.results!k7QjKzwbG5piS7g7.ToIYVCjOmqpnQoca"
+    description: "You must spend your next action trying to \"reboot\" a piece of cyberware, leaving it offline until the end of the next round."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Self-Sabotage - Firmware Purge"
+    range:
+      - 49
+      - 49
+    type: text
+    weight: 1
+  - _id: MhFD4QqPZ1BFbgtK
+    _key: "!tables.results!k7QjKzwbG5piS7g7.MhFD4QqPZ1BFbgtK"
+    description: "You believe your cyberware is being remotely controlled. You must shout at your allies to stay away from you."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Possession - Hostile Takeover"
+    range:
+      - 50
+      - 50
+    type: text
+    weight: 1
+  - _id: Cu9VWkrmXOhoE1F5
+    _key: "!tables.results!k7QjKzwbG5piS7g7.Cu9VWkrmXOhoE1F5"
+    description: "Announce mundane physical movements out loud as automated command prompts before doing them (e.g., 'Initiating: Drink Coffee routine', 'Commencing: Skop Mastication')."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Possession - The Program"
+    range:
+      - 51
+      - 51
+    type: text
+    weight: 1
+  - _id: TAW2v0OXwPBTAP7I
+    _key: "!tables.results!k7QjKzwbG5piS7g7.TAW2v0OXwPBTAP7I"
+    description: "You're convinced one ally is a corporate plant. You must keep a weapon ready and never turn your back on them."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Paranoid Isolation - Enemy Within"
+    range:
+      - 52
+      - 52
+    type: text
+    weight: 1
+  - _id: GpZiHbjD7azjE9f6
+    _key: "!tables.results!k7QjKzwbG5piS7g7.GpZiHbjD7azjE9f6"
+    description: "You must fire a warning shot near an ally to \"test their reflexes.\" It must be close."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Harmful Testing - Don't Worry"
+    range:
+      - 53
+      - 53
+    type: text
+    weight: 1
+  - _id: nWI0skM4NJgjcR4y
+    _key: "!tables.results!k7QjKzwbG5piS7g7.nWI0skM4NJgjcR4y"
+    description: "Pick a quick, non-lethal fight with an ally right now. You're just checking their reaction times and threat-assessment metrics under surprise stress."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Harmful Testing - Friends like These"
+    range:
+      - 54
+      - 54
+    type: text
+    weight: 1
+  - _id: FfKtWUAiLr8H1qyW
+    _key: "!tables.results!k7QjKzwbG5piS7g7.FfKtWUAiLr8H1qyW"
+    description: "You must destroy or set fire to something valuable in the area before you leave it."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Public Disruption - Scorched Earth"
+    range:
+      - 55
+      - 55
+    type: text
+    weight: 1
+  - _id: q24rQExlYFWz2e5M
+    _key: "!tables.results!k7QjKzwbG5piS7g7.q24rQExlYFWz2e5M"
+    description: "You must insist that any bystander who saw the last violent act be dealt with. If no one stops you, you try."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Cold Logic - No Witnesses"
+    range:
+      - 56
+      - 56
+    type: text
+    weight: 1
+  - _id: 2n7gGEnQRGD2QIGO
+    _key: "!tables.results!k7QjKzwbG5piS7g7.2n7gGEnQRGD2QIGO"
+    description: "You feel one piece of your gear or cyberware is \"compromised.\" You must attempt to tear it off."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Self-Sabotage - Decommission"
+    range:
+      - 57
+      - 57
+    type: text
+    weight: 1
+  - _id: Dd2UNOqDEEJNr8vE
+    _key: "!tables.results!k7QjKzwbG5piS7g7.Dd2UNOqDEEJNr8vE"
+    description: "You attack the nearest person, friend or foe, for one round. Then you snap back, and remember all of it."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Total Break - Red Mist"
+    range:
+      - 58
+      - 58
+    type: text
+    weight: 1
+  - _id: n4cQIlGmw1y3ClNo
+    _key: "!tables.results!k7QjKzwbG5piS7g7.n4cQIlGmw1y3ClNo"
+    description: "You declare yourself more machine than human. You must attack the next person who calls you by your name."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Total Break - Tears in Rain"
+    range:
+      - 59
+      - 59
+    type: text
+    weight: 1
+  - _id: NzHOnN1DLqcv3dgY
+    _key: "!tables.results!k7QjKzwbG5piS7g7.NzHOnN1DLqcv3dgY"
+    description: "You have completely divorced from humanity. You must treat all living things as potential threats to be neutralized. The GM takes control, and the character is now a Cyberpsycho NPC for [[/r 1d6 # Total Break (minutes/rounds)]]{1d6} minutes/rounds."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Total Break - The Threat Unit"
+    range:
+      - 60
+      - 60
+    type: text
+    weight: 1

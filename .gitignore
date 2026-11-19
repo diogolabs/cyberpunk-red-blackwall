@@ -1,0 +1,26 @@
+# Local reference originals (never committed)
+Originals/
+
+# Build & local Foundry config
+dist/
+foundryconfig.json
+vars.env
+*.zip
+
+# Dependencies & caches
+node_modules/
+.npm/
+npm-debug.log*
+coverage/
+
+# Playwright & test artifacts
+.playwright/
+playwright-report/
+test-results/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/

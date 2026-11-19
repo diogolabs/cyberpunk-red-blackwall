@@ -1,0 +1,258 @@
+_id: huiEXF9uXi6GCTm0
+_key: "!tables!huiEXF9uXi6GCTm0"
+description: "Cyberpsychosis Flare table: Focus"
+displayRoll: true
+flags:
+  cyberpunk-red-blackwall:
+    tableId: "mods"
+folder: null
+formula: "1d20"
+img: icons/svg/d20-grey.svg
+name: "Cyberpsychosis: Focus"
+ownership:
+  default: 0
+replacement: true
+results:
+  - _id: b7At3Jn8c3TGjwQQ
+    _key: "!tables.results!huiEXF9uXi6GCTm0.b7At3Jn8c3TGjwQQ"
+    description: "The tic is subtle: a twitching optic, a sub-vocal mumble. Only someone looking straight at you notices. Fades after 1 round or sentence."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Minor Intensity"
+    range:
+      - 1
+      - 1
+    type: text
+    weight: 1
+  - _id: oDvrjZelr7HQfHwr
+    _key: "!tables.results!huiEXF9uXi6GCTm0.oDvrjZelr7HQfHwr"
+    description: "The action/symptom doesn't start until the next time the character is under fire or under real stress. Then it hits all at once."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Delayed Onset"
+    range:
+      - 2
+      - 2
+    type: text
+    weight: 1
+  - _id: fjIeJPgLotAFfIjx
+    _key: "!tables.results!huiEXF9uXi6GCTm0.fjIeJPgLotAFfIjx"
+    description: "The action/symptom must be directed at the closest person who is clearly non-hostile (a civilian, a store clerk, a small child, etc.)."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Target: Nearest Innocent"
+    range:
+      - 3
+      - 3
+    type: text
+    weight: 1
+  - _id: rFNNW7jh0m41CxYF
+    _key: "!tables.results!huiEXF9uXi6GCTm0.rFNNW7jh0m41CxYF"
+    description: "The action/symptom must be directed at the last person who spoke to the character."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Target: Last Speaker"
+    range:
+      - 4
+      - 4
+    type: text
+    weight: 1
+  - _id: pN1CKp3OZ5i65RfS
+    _key: "!tables.results!huiEXF9uXi6GCTm0.pN1CKp3OZ5i65RfS"
+    description: "The action/symptom must be directed at the nearest piece of tech (drone, terminal, vending machine, vehicle), treated as if it were a person."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Target: Clankers"
+    range:
+      - 5
+      - 5
+    type: text
+    weight: 1
+  - _id: HZNpKLtBcBDq0GSo
+    _key: "!tables.results!huiEXF9uXi6GCTm0.HZNpKLtBcBDq0GSo"
+    description: "The character tries to hide the action/symptom. If anyone notices and asks about it, they must deny it, angrily."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Hidden"
+    range:
+      - 6
+      - 6
+    type: text
+    weight: 1
+  - _id: 6OlT3LsNkBRWGZUo
+    _key: "!tables.results!huiEXF9uXi6GCTm0.6OlT3LsNkBRWGZUo"
+    description: "The action/symptom must be directed at whoever is loudest or drawing the most attention in the scene."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Target: The Loudest"
+    range:
+      - 7
+      - 7
+    type: text
+    weight: 1
+  - _id: qZIsp9bcc12pnrpH
+    _key: "!tables.results!huiEXF9uXi6GCTm0.qZIsp9bcc12pnrpH"
+    description: "The action/symptom must be directed at the party member with the lowest total Humanity Loss. If Humanity is equal, target the least visibly cybered ally."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Target: Mostly Human"
+    range:
+      - 8
+      - 8
+    type: text
+    weight: 1
+  - _id: 7Hf7W8ErZPgSvspS
+    _key: "!tables.results!huiEXF9uXi6GCTm0.7Hf7W8ErZPgSvspS"
+    description: "The action/symptom must be directed at a current enemy, at the worst possible tactical moment."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Target: Current Enemy"
+    range:
+      - 9
+      - 9
+    type: text
+    weight: 1
+  - _id: J2j5u9Pp4dPhkAgO
+    _key: "!tables.results!huiEXF9uXi6GCTm0.J2j5u9Pp4dPhkAgO"
+    description: "The action/symptom repeats every time the character makes a Skill check for the rest of the scene."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Repeating"
+    range:
+      - 10
+      - 10
+    type: text
+    weight: 1
+  - _id: kDubo8xw8aAdZmfL
+    _key: "!tables.results!huiEXF9uXi6GCTm0.kDubo8xw8aAdZmfL"
+    description: "Aggressive and unmistakable. If you speak, you yell it; if you move, you jerk violently. Lasts the entire scene."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Major Intensity"
+    range:
+      - 11
+      - 11
+    type: text
+    weight: 1
+  - _id: ob3omJQPNR21zBWN
+    _key: "!tables.results!huiEXF9uXi6GCTm0.ob3omJQPNR21zBWN"
+    description: "The character insists an ally joins in with the action/symptom. A refusal is taken as betrayal."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Contagious"
+    range:
+      - 12
+      - 12
+    type: text
+    weight: 1
+  - _id: IOnoIYsGhJmXfiov
+    _key: "!tables.results!huiEXF9uXi6GCTm0.IOnoIYsGhJmXfiov"
+    description: "The action/symptom must be as public as possible: the middle of the room, an open comm channel, in front of a crowd."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Public Performance"
+    range:
+      - 13
+      - 13
+    type: text
+    weight: 1
+  - _id: OqYv4w4nmDL2fh23
+    _key: "!tables.results!huiEXF9uXi6GCTm0.OqYv4w4nmDL2fh23"
+    description: "The action/symptom must be directed at the next person who tries to help or calm the character down."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Target: Whoever Helps"
+    range:
+      - 14
+      - 14
+    type: text
+    weight: 1
+  - _id: jJ57HcwpA9IEclZg
+    _key: "!tables.results!huiEXF9uXi6GCTm0.jJ57HcwpA9IEclZg"
+    description: "The action/symptom lasts until the character next sleeps, not just the scene."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Lingering"
+    range:
+      - 15
+      - 15
+    type: text
+    weight: 1
+  - _id: 7SfBGvDDCVdwtZmv
+    _key: "!tables.results!huiEXF9uXi6GCTm0.7SfBGvDDCVdwtZmv"
+    description: "The action/symptom must be directed at whoever is paying for the current job, or their nearest representative. If they're not there, get 'em on the holo."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Target: Fixer? Fix this"
+    range:
+      - 16
+      - 16
+    type: text
+    weight: 1
+  - _id: FAsccgHJEXisHNsR
+    _key: "!tables.results!huiEXF9uXi6GCTm0.FAsccgHJEXisHNsR"
+    description: "The action/symptom is directed inward, resulting in minor self-sabotage (e.g., dropping a needed weapon, forgetting a crucial password, tearing their own clothes)."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Target: Self"
+    range:
+      - 17
+      - 17
+    type: text
+    weight: 1
+  - _id: hI6JOqDZ0NLblWlY
+    _key: "!tables.results!huiEXF9uXi6GCTm0.hI6JOqDZ0NLblWlY"
+    description: "The action/symptom must be directed at the most high-ranking or visible authority figure present (NCPD, Corporate Guard, local Fixer, etc.)."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Target: Authority Figure"
+    range:
+      - 18
+      - 18
+    type: text
+    weight: 1
+  - _id: iX5BNzAggFGyb0gX
+    _key: "!tables.results!huiEXF9uXi6GCTm0.iX5BNzAggFGyb0gX"
+    description: "The action/symptom must be directed at the party member with the highest total Humanity Loss."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Target: Most Chromed Ally"
+    range:
+      - 19
+      - 19
+    type: text
+    weight: 1
+  - _id: f7YilzKqOqjWN6uH
+    _key: "!tables.results!huiEXF9uXi6GCTm0.f7YilzKqOqjWN6uH"
+    description: "The character must immediately roll on the Primary table again. Both resulting symptoms are active simultaneously for the next scene, but the second one is directed at the first person the character speaks to."
+    drawn: false
+    flags:
+      cyberpunk-red-blackwall:
+        reroll:
+          - "actions"
+    img: icons/svg/d20-black.svg
+    name: "Immediate Escalation"
+    range:
+      - 20
+      - 20
+    type: text
+    weight: 1

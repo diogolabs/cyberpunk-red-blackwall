@@ -1,0 +1,15 @@
+_id: cprBwPsychInst01
+_key: "!macros!cprBwPsychInst01"
+author: 00CPRBBuildBot00
+command: |-
+  // GM only: install editable copies of the Cyberpsychosis RollTables into the world.
+  game.cpr.api.cyberpsychosis.installTables();
+flags: {}
+folder: null
+img: icons/svg/book.svg
+name: Install Cyberpsychosis Tables
+ownership:
+  default: 0
+scope: global
+sort: 0
+type: script

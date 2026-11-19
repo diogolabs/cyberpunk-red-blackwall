@@ -1,0 +1,87 @@
+_id: URZQ1WC7cgEy26FA
+_key: "!tables!URZQ1WC7cgEy26FA"
+description: "Cyberpsychosis Flare table: Cyberpsycho"
+displayRoll: true
+flags:
+  cyberpunk-red-blackwall:
+    tableId: "psycho"
+folder: null
+formula: "1d6"
+img: icons/svg/d20-grey.svg
+name: "Cyberpsychosis: Cyberpsycho"
+ownership:
+  default: 0
+replacement: true
+results:
+  - _id: kaDKv8MdIsCD6auh
+    _key: "!tables.results!URZQ1WC7cgEy26FA.kaDKv8MdIsCD6auh"
+    description: "You attack the nearest living thing, friend or stranger, every turn. You never take cover and never retreat. Only unconsciousness, restraints, or the sweet release of death will stop you."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "I am the Law"
+    range:
+      - 1
+      - 1
+    type: text
+    weight: 1
+  - _id: HUnCFqXjwAMOWYRA
+    _key: "!tables.results!URZQ1WC7cgEy26FA.HUnCFqXjwAMOWYRA"
+    description: "You believe flesh is the disease and chrome is the cure. You go after whoever has the least cyberware in sight (NPCs) included, set on \"upgrading\" them by force."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Weakness of YOUR Flesh"
+    range:
+      - 2
+      - 2
+    type: text
+    weight: 1
+  - _id: H2xFBbSEhmE0yluU
+    _key: "!tables.results!URZQ1WC7cgEy26FA.H2xFBbSEhmE0yluU"
+    description: "You open your port to the world. Not just the local nets. The underground, the illegal, the BlackWalled. You are the catalyst, the conductor. You are chosen. Everyone in a [[/r 2d20 # Radius]]{2d20} immediately takes [[/r 4d6 # Brainmelt]]{4d6} every turn as the Blackest ICE pours through your port out into the world. You are immobile, but so very vocal."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "What Opsec?"
+    range:
+      - 3
+      - 3
+    type: text
+    weight: 1
+  - _id: juq3nsN2NwqYqReM
+    _key: "!tables.results!URZQ1WC7cgEy26FA.juq3nsN2NwqYqReM"
+    description: "Reality dissolves around you. The only thing you can hear is the roar of distant creatures, hungry for your flesh. You dig in where you stand, turning it into a kill zone. No survivors. You fight to the death."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "They're coming outta the Walls!"
+    range:
+      - 4
+      - 4
+    type: text
+    weight: 1
+  - _id: Knmx6RT2vViWG5lX
+    _key: "!tables.results!URZQ1WC7cgEy26FA.Knmx6RT2vViWG5lX"
+    description: "You're a mess... Worthless baggage... What ever positive relationships you have in your Agent, you actively dismantle. Only force can stop you."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Catch you on the never"
+    range:
+      - 5
+      - 5
+    type: text
+    weight: 1
+  - _id: n8MwJRWq9tAHKNuI
+    _key: "!tables.results!URZQ1WC7cgEy26FA.n8MwJRWq9tAHKNuI"
+    description: "You notice a crumpled yellow jacket on the floor. Something inside you breaks. You head for the busiest, most public place nearby and tear it apart. The Psycho Squad arrives in [[/r 1d6 # Psycho Squad (minutes)]]{1d6} minutes, and they won't take you alive."
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: "Hero"
+    range:
+      - 6
+      - 6
+    type: text
+    weight: 1

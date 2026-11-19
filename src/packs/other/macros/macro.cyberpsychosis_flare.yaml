@@ -1,0 +1,15 @@
+_id: cprBwPsychFlare1
+_key: "!macros!cprBwPsychFlare1"
+author: 00CPRBBuildBot00
+command: |-
+  // Trigger a Cyberpsychosis Flare check for the selected token or assigned character.
+  game.cpr.api.cyberpsychosis.open();
+flags: {}
+folder: null
+img: icons/svg/skull.svg
+name: Cyberpsychosis Flare
+ownership:
+  default: 2
+scope: global
+sort: 0
+type: script

@@ -1,0 +1,37 @@
+<div class="cpr-importer-body">
+  <p class="cpr-importer-intro">
+    {{localize "CPR.importer.intro" name=actorName}}
+  </p>
+
+  <div class="cpr-importer-field">
+    <label for="cpr-importer-code-input">{{localize "CPR.importer.codeLabel"}}</label>
+    <input
+      id="cpr-importer-code-input"
+      class="cpr-importer-code"
+      type="text"
+      maxlength="6"
+      autocomplete="off"
+      placeholder="ABC123"
+    />
+  </div>
+
+  <label class="cpr-importer-option">
+    <input type="checkbox" name="interactive" checked />
+    <span>{{localize "CPR.importer.interactivePicker"}}</span>
+  </label>
+
+  <div class="cpr-importer-status" role="status" aria-live="polite"></div>
+
+  <p class="cpr-importer-hint">{{localize "CPR.importer.cyberwareHint"}}</p>
+
+  <footer class="cpr-importer-footer">
+    <button type="button" data-action="runImport" disabled>
+      <i class="fas fa-cloud-arrow-down"></i>
+      {{localize "CPR.importer.actions.import"}}
+    </button>
+    <button type="button" data-action="cancel">
+      <i class="fas fa-times"></i>
+      {{localize "CPR.importer.actions.cancel"}}
+    </button>
+  </footer>
+</div>

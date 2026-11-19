@@ -1,0 +1,116 @@
+/*
+ * Companion Character Importer & native Item Picker (ApplicationV2).
+ * Adapted from cyberpunkred-importer (Aaron Olkin, MIT License).
+ */
+.cpr-importer-body,
+.cpr-importer-picker-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 0.75rem;
+  font-family: var(--cpr-font-primary);
+}
+
+.cpr-importer-intro,
+.cpr-importer-picker-prompt {
+  margin: 0;
+}
+
+.cpr-importer-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.cpr-importer-code {
+  font-family: monospace;
+  font-size: 1.25rem;
+  letter-spacing: 0.25rem;
+  text-transform: uppercase;
+  text-align: center;
+  padding: 0.35rem 0.5rem;
+}
+
+.cpr-importer-option {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+}
+
+.cpr-importer-status {
+  min-height: 1.4rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+.cpr-importer-status.is-error {
+  color: var(--cpr-color-red);
+}
+
+.cpr-importer-hint {
+  margin: 0;
+  font-size: 0.85rem;
+  opacity: 0.8;
+}
+
+.cpr-importer-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.5rem;
+}
+
+.cpr-importer-picker-search {
+  width: 100%;
+  padding: 0.35rem 0.5rem;
+}
+
+.cpr-importer-picker-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  max-height: 18.75rem;
+  overflow-y: auto;
+  border: 0.0625rem solid var(--cpr-color-medium-grey);
+}
+
+.cpr-importer-picker-row {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.35rem 0.5rem;
+  cursor: pointer;
+  border-bottom: 0.0625rem solid var(--cpr-background-row-odd);
+}
+
+.cpr-importer-picker-row:hover {
+  background: var(--cpr-background-row-even);
+}
+
+.cpr-importer-picker-row img {
+  width: 1.75rem;
+  height: 1.75rem;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.cpr-importer-picker-info {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.cpr-importer-picker-name {
+  font-weight: 600;
+}
+
+.cpr-importer-picker-meta {
+  font-size: 0.8rem;
+  opacity: 0.75;
+}
+
+.cpr-importer-picker-empty {
+  padding: 1rem;
+  text-align: center;
+  opacity: 0.75;
+}
