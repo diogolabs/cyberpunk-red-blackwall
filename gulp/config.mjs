@@ -314,7 +314,7 @@ class Config {
   #getVersion() {
     // 1st priority: CI tag
     if (Config.CI && Config.CI_COMMIT_TAG) {
-      return process.env.CI_COMMIT_TAG;
+      return Config.CI_COMMIT_TAG;
     }
 
     // 2nd priority: Date version, if we're in CI but no tag this is probably a
