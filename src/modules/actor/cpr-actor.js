@@ -52,18 +52,25 @@ export default class CPRActor extends Actor {
     // In 2070s (CEMK) campaigns, new characters receive a free CharGen Neuroport
     // (0eb, 0 Humanity Loss, 0 Max Humanity reduction; CEMK p. 25).
     if (data.type === "character" && CEMKRules.isNeuroportEnabled()) {
-      const neuroport = await SystemUtils.GetCompendiumDoc(
-        `${game.system.id}.cemk_cyberware`,
-        "Neuroport (Character Generation)",
-      );
-      if (neuroport) {
-        tmpItems.push(neuroport);
+      try {
+        const neuroport = await SystemUtils.GetCompendiumDoc(
+          `${game.system.id}.cemk_cyberware`,
+          "Neuroport (Character Generation)",
+        );
+        if (neuroport) {
+          tmpItems.push(neuroport);
+        }
+      } catch (err) {
+        LOGGER.warn(
+          "Unable to auto-install CharGen Neuroport from cemk_cyberware:",
+          err,
+        );
       }
     }
     const containerTypes = SystemUtils.getDocTypesFromMixin("container");
     tmpItems.forEach((item) => {
       const updatedSystem = foundry.utils.duplicate(item.system);
-      if (containerTypes.includes(item.type)) {
+      if (containerTypes.includes(item.type) && updatedSystem.core) {
         updatedSystem.installedItems.slots = 7;
         updatedSystem.installedItems.allowedTypes = [
           "itemUpgrade",
@@ -83,7 +90,8 @@ export default class CPRActor extends Actor {
     const installedItems = [];
     // If this is a brand new actor (i.e. not a duplicate), install core cyberware.
     actor.itemTypes.cyberware.forEach((cw) => installedItems.push(cw.id));
-    return actor.update({ "system.installedItems.list": installedItems });
+    await actor.update({ "system.installedItems.list": installedItems });
+    return actor;
   }
 
   /**
@@ -188,11 +196,11 @@ export default class CPRActor extends Actor {
    * @override
    * @returns nothing, just applies effects to the actor
    */
-  applyActiveEffects() {
+  applyActiveEffects(...args) {
     for (const e of this.allApplicableEffects()) {
       e.determineSuppression();
     }
-    return super.applyActiveEffects();
+    return super.applyActiveEffects(...args);
   }
 
   /**

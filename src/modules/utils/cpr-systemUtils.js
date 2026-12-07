@@ -26,9 +26,13 @@ export default class CPRSystemUtils {
    */
   static async GetCompendiumDoc(cname, dname) {
     const comp = game.packs.get(cname);
-    return comp.getDocument(
-      comp.index.contents.filter((i) => i.name === dname)[0]._id,
-    );
+    if (!comp) return null;
+    if (!comp.indexed) {
+      await comp.getIndex();
+    }
+    const entry = comp.index.contents.find((i) => i.name === dname);
+    if (!entry) return null;
+    return comp.getDocument(entry._id);
   }
 
   /**

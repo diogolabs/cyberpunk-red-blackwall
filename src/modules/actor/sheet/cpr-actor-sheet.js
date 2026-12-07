@@ -1481,7 +1481,9 @@ export default class CPRActorSheet extends CPRScrollableSheetMixin(
         dragover: this._onDragOver.bind(this),
         drop: this._onDrop.bind(this),
       };
-      return new DragDrop(d);
+      const DragDropImpl =
+        foundry.applications?.ux?.DragDrop?.implementation ?? DragDrop;
+      return new DragDropImpl(d);
     });
   }
 

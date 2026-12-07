@@ -135,13 +135,15 @@
                   </ol>
                   {{#if (cprCemkSetting "cemkRoleTweaks") }}
                     {{#with (cprRole2070sTweaks role.name role.system.rank) as |tweak| }}
-                      {{#if tweak }}
+                      {{#if (cprCompare tweak.sourcing "||" tweak.notes.length) }}
                         <div class="text-smallest text-padding-left-smallest text-italic">
                           <strong>2070s:</strong>
-                          {{#if tweak.sourcingCategory}}
-                            {{localize "CPR.cemk.roles.sourcingMax"}}: {{localize (cprFindConfigValue "itemPriceCategory" tweak.sourcingCategory)}}.
+                          {{#if (cprCompare tweak.sourcing "&&" (cprCompare tweak.sourcing "!==" "vehicles")) }}
+                            {{localize "CPR.cemk.roles.sourcingMax"}}: {{localize (cprFindConfigValue "itemPriceCategory" tweak.sourcing)}}.
                           {{/if}}
-                          {{localize tweak.noteKey}}
+                          {{#each tweak.notes as |noteKey| }}
+                            {{localize noteKey}}{{#unless @last}} {{/unless}}
+                          {{/each}}
                         </div>
                       {{/if}}
                     {{/with}}

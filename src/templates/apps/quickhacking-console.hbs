@@ -82,7 +82,7 @@
             <div class="qh-title">
               <strong>{{qh.name}}</strong>
               <span class="qh-badge">DV {{qh.dv}}</span>
-              <span class="qh-badge">{{localize (cprFindConfigValue "quickhackTiers" qh.tier)}}</span>
+              <span class="qh-badge">{{localize (cprGetProp (cprFindConfigValue "quickhackTiers" qh.tier) "label")}}</span>
               {{#if qh.dealsMeatDamage}}
                 <span class="qh-badge qh-dmg"><i class="fas fa-bolt"></i> {{qh.damageFormula}} HP</span>
               {{/if}}
