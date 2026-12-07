@@ -1,0 +1,81 @@
+<div class="cpr-generator-body">
+  <div class="form-group">
+    <label for="cpr-gen-actor-type">{{localize "CPR.generator.actorType"}}</label>
+    <div class="form-fields">
+      <select id="cpr-gen-actor-type" name="actorType">
+        <option value="character">{{localize "CPR.generator.types.character"}}</option>
+        <option value="mook">{{localize "CPR.generator.types.mook"}}</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="form-group">
+    <label for="cpr-gen-role">{{localize "CPR.generator.role"}}</label>
+    <div class="form-fields">
+      <select id="cpr-gen-role" name="role">
+        <option value="random">{{localize "CPR.generator.randomRole"}}</option>
+        {{#each roles}}
+          <option value="{{this.id}}">{{this.label}}</option>
+        {{/each}}
+      </select>
+    </div>
+  </div>
+
+  <div class="form-group">
+    <label for="cpr-gen-rank">{{localize "CPR.generator.roleRank"}}</label>
+    <div class="form-fields">
+      <input
+        id="cpr-gen-rank"
+        type="number"
+        name="roleRank"
+        value="4"
+        min="1"
+        max="10"
+      />
+    </div>
+  </div>
+
+  <div class="form-group">
+    <label for="cpr-gen-name">{{localize "CPR.generator.name"}}</label>
+    <div class="form-fields">
+      <input
+        id="cpr-gen-name"
+        type="text"
+        name="name"
+        placeholder="{{localize 'CPR.generator.namePlaceholder'}}"
+      />
+    </div>
+  </div>
+
+  <div class="form-group">
+    <label for="cpr-gen-lifepath">{{localize "CPR.generator.includeLifepath"}}</label>
+    <div class="form-fields">
+      <input id="cpr-gen-lifepath" type="checkbox" name="includeLifepath" checked />
+    </div>
+  </div>
+
+  <div class="form-group">
+    <label for="cpr-gen-gear">{{localize "CPR.generator.includeGear"}}</label>
+    <div class="form-fields">
+      <input id="cpr-gen-gear" type="checkbox" name="includeGear" checked />
+    </div>
+  </div>
+
+  <div class="form-group">
+    <label for="cpr-gen-open">{{localize "CPR.generator.openSheet"}}</label>
+    <div class="form-fields">
+      <input id="cpr-gen-open" type="checkbox" name="openSheet" checked />
+    </div>
+  </div>
+
+  <footer class="form-footer">
+    <button type="submit">
+      <i class="fa-solid fa-dice-d20"></i>
+      {{localize "CPR.generator.actions.generate"}}
+    </button>
+    <button type="button" data-action="cancel">
+      <i class="fa-solid fa-times"></i>
+      {{localize "CPR.generator.actions.cancel"}}
+    </button>
+  </footer>
+</div>

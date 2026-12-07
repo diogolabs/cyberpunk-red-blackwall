@@ -1,6 +1,7 @@
 import empableItems from "./actor/empable-items.js";
 import CPRCyberpsychosis from "../cyberpsychosis/cpr-cyberpsychosis.js";
 import CPRCompanionImporter from "../importer/cpr-companion-importer.js";
+import CPRCharacterGenerator from "../generator/cpr-character-generator.js";
 
 /**
  * Loads actor functions from predefined modules and returns them as an object.
@@ -37,6 +38,7 @@ function initializeAPI() {
   return {
     actor: actorFunctions,
     cyberpsychosis: CPRCyberpsychosis,
+    generator: CPRCharacterGenerator,
     importer: CPRCompanionImporter,
   };
 }
