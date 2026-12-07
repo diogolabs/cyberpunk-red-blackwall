@@ -238,6 +238,7 @@ CPR.ammoTypes = {
   emp: "CPR.global.ammo.type.emp",
   expansive: "CPR.global.ammo.type.expansive",
   flashbang: "CPR.global.ammo.type.flashBang",
+  improvedSmart: "CPR.global.ammo.type.improvedSmart",
   incendiary: "CPR.global.ammo.type.incendiary",
   poison: "CPR.global.ammo.type.poison",
   rubber: "CPR.global.ammo.type.rubber",
@@ -246,6 +247,59 @@ CPR.ammoTypes = {
   smoke: "CPR.global.ammo.type.smoke",
   teargas: "CPR.global.ammo.type.tearGas",
   special: "CPR.global.ammo.type.special",
+};
+
+// Campaign eras supported by Blackwall (Core 2045 and CEMK 2070s)
+CPR.campaignEras = {
+  2045: "CPR.settings.era.2045",
+  "2070s": "CPR.settings.era.2070s",
+};
+
+// CEMK 2070s firearm architecture types (also used by Rebuilds)
+CPR.firearmTypes = {
+  "": "CPR.global.generic.none",
+  power: "CPR.global.firearmType.power",
+  smart: "CPR.global.firearmType.smart",
+  tech: "CPR.global.firearmType.tech",
+};
+
+// CEMK 2070s cyberware archetypes with dedicated mechanical behaviors
+CPR.cyberwareArchetypes = {
+  "": "CPR.global.generic.none",
+  neuroport: "CPR.global.cemkArchetype.neuroport",
+  neuroportDeckPort: "CPR.global.cemkArchetype.neuroportDeckPort",
+  selfIce: "CPR.global.cemkArchetype.selfIce",
+  exDisk: "CPR.global.cemkArchetype.exDisk",
+  berserk: "CPR.global.cemkArchetype.berserk",
+  experimentalSandevistan: "CPR.global.cemkArchetype.experimentalSandevistan",
+  gorillaArm: "CPR.global.cemkArchetype.gorillaArm",
+  mantisBlade: "CPR.global.cemkArchetype.mantisBlade",
+  monowire: "CPR.global.cemkArchetype.monowire",
+  projectileLaunchSystem: "CPR.global.cemkArchetype.projectileLaunchSystem",
+};
+
+// CEMK 2070s Quickhack difficulty tiers and minimum Interface rank unlocks
+CPR.quickhackTiers = {
+  simple: {
+    label: "CPR.quickhacking.tier.simple",
+    dv: 6,
+    minRank: 1,
+  },
+  standard: {
+    label: "CPR.quickhacking.tier.standard",
+    dv: 8,
+    minRank: 2,
+  },
+  difficult: {
+    label: "CPR.quickhacking.tier.difficult",
+    dv: 10,
+    minRank: 3,
+  },
+  advanced: {
+    label: "CPR.quickhacking.tier.advanced",
+    dv: 12,
+    minRank: 4,
+  },
 };
 
 CPR.ammoDamageOverrideModes = {
@@ -311,10 +365,14 @@ CPR.clothingVarieties = {
   bagLadyChic: "CPR.global.clothing.style.bagLadyChic",
   bohemian: "CPR.global.clothing.style.bohemian",
   businesswear: "CPR.global.clothing.style.businessWear",
+  entropism: "CPR.global.clothing.style.entropism",
   gangColors: "CPR.global.clothing.style.gangColors",
   genericChic: "CPR.global.clothing.style.genericChic",
   highFashion: "CPR.global.clothing.style.highFashion",
+  kitsch: "CPR.global.clothing.style.kitsch",
   leisurewear: "CPR.global.clothing.style.leisureWear",
+  neoKitsch: "CPR.global.clothing.style.neoKitsch",
+  neoMilitarism: "CPR.global.clothing.style.neoMilitarism",
   nomadLeathers: "CPR.global.clothing.style.nomadLeathers",
   urbanFlash: "CPR.global.clothing.style.urbanFlash",
 };
@@ -450,6 +508,7 @@ CPR.damageLocation = {
   head: "CPR.global.location.head",
   heldItem: "CPR.global.location.heldItem",
   leg: "CPR.global.location.leg",
+  quickhack: "CPR.global.location.quickhack",
 };
 
 CPR.containerType = {
@@ -486,6 +545,7 @@ CPR.programClassList = {
   booster: "CPR.global.programClass.booster",
   defender: "CPR.global.programClass.defender",
   blackice: "CPR.global.programClass.blackice",
+  quickhack: "CPR.global.programClass.quickhack",
 };
 
 CPR.interfaceAbilities = {
@@ -564,6 +624,11 @@ CPR.upgradableDataPoints = {
       type: "override",
       value: 0,
       localization: "CPR.itemSheet.weapon.magazine",
+    },
+    damageCritBonus: {
+      type: "modifier",
+      value: 0,
+      localization: "CPR.itemSheet.weapon.critBonus",
     },
     secondaryWeapon: {
       type: "item",
@@ -802,6 +867,8 @@ CPR.activeEffectKeys = {
     "bonuses.allActionsHands": "CPR.effectSheet.misc.allActionsHands",
     "bonuses.allActionsSpeech": "CPR.effectSheet.misc.allActionsSpeech",
     "bonuses.hasPainSuppression": "CPR.effectSheet.misc.hasPainSuppression",
+    "bonuses.ignoreMortallyWoundedPenalty":
+      "CPR.effectSheet.misc.ignoreMortallyWoundedPenalty",
   },
 };
 
@@ -946,6 +1013,13 @@ CPR.browserFilters = {
       field: "system.weaponType",
       choices: "weaponTypes",
       label: "CPR.browser.filter.type",
+    },
+    {
+      id: "firearmType",
+      type: "set",
+      field: "system.firearmType",
+      choices: "firearmTypes",
+      label: "CPR.browser.filter.firearmType",
     },
     ...CPR.browserWeaponStatFilters,
     {

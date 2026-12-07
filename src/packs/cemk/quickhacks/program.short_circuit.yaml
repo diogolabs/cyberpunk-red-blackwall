@@ -1,0 +1,47 @@
+_id: cJUpx7dxSQBioion
+_key: "!items!cJUpx7dxSQBioion"
+effects: []
+flags:
+  cyberpunk-red-blackwall:
+    _migration:
+      current: 51
+      previous: "50"
+folder: null
+img: systems/cyberpunk-red-blackwall/icons/compendium/programs/deckkrash.svg
+name: Short Circuit
+ownership:
+  default: 0
+sort: 0
+system:
+  atk: 0
+  blackIceType: antipersonnel
+  class: quickhack
+  damage:
+    blackIce: ""
+    standard: ""
+  def: 0
+  description:
+    value: <p><strong>Standard Quickhack (DV 8, Interface 2+):</strong> The GM chooses 3 pieces of cyberware (excluding base Cyberarm, Cyberleg, Cybereye, Cyberaudio Suite, Neuroport, or Neuroport Cyberdeck Port; installed options may be chosen) to cease functioning for 60 seconds (20 Rounds).</p>
+  favorite: false
+  installLocation: mall
+  interface: 2
+  isRezzed: false
+  per: 0
+  price:
+    market: 0
+  prototypeActor: ""
+  quickhackDv: 8
+  quickhackId: shortCircuit
+  quickhackTier: standard
+  revealed: true
+  rez:
+    max: 0
+    transactions: []
+    value: 0
+  size: 0
+  sources:
+    - book: Edgerunners Mission Kit
+      page: 16
+  spd: 0
+  usage: toggled
+type: program

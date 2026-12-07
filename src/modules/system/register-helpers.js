@@ -7,6 +7,8 @@ import FoundryCompat from "../utils/foundry-compat.js";
 import CPRMod from "../rolls/cpr-modifiers.js";
 import renderInstalledTree from "../utils/cpr-installed-tree.js";
 import { applyUpgradeValue } from "../item/mixins/cpr-upgradable.js";
+import { resolveFirearmType } from "../item/cemk-firearms.js";
+import { getRole2070sTweaks } from "../utils/cemk-rules.js";
 
 export default function registerHandlebarsHelpers() {
   LOGGER.log("Calling Register Handlebars Helpers");
@@ -1244,4 +1246,30 @@ export default function registerHandlebarsHelpers() {
       return new Handlebars.SafeString(element.outerHTML);
     },
   );
+
+  /**
+   * Resolve a weapon's effective CEMK 2070s firearm type ("power" | "smart" | "tech" | ""),
+   * considering both its native firearmType and any installed Rebuild upgrade.
+   */
+  Handlebars.registerHelper("cprResolveFirearmType", (weapon) =>
+    resolveFirearmType(weapon),
+  );
+
+  /**
+   * Return 2070s CEMK Role Tweaks metadata for a role item (sourcing tier + notes).
+   */
+  Handlebars.registerHelper("cprRole2070sTweaks", (roleName, rank) =>
+    getRole2070sTweaks(SystemUtils.slugify(roleName), rank),
+  );
+
+  /**
+   * Read a boolean/string CEMK world setting safely from Handlebars templates.
+   */
+  Handlebars.registerHelper("cprCemkSetting", (settingKey) => {
+    try {
+      return game.settings.get(game.system.id, settingKey);
+    } catch {
+      return false;
+    }
+  });
 }

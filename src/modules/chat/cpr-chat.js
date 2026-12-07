@@ -1,5 +1,5 @@
 import LOGGER from "../utils/cpr-logger.js";
-import { CPRInitiative } from "../rolls/cpr-rolls.js";
+import { CPRInitiative, CPRStatRoll } from "../rolls/cpr-rolls.js";
 import SystemUtils from "../utils/cpr-systemUtils.js";
 import { cprFormPrompt } from "../dialog/cpr-dialog.js";
 
@@ -361,6 +361,114 @@ export default class CPRChat {
           break;
         }
 
+        case "improvedSmartReroll": {
+          const actorId = SystemUtils.GetEventDatum(event, "data-actor-id");
+          const tokenId = SystemUtils.GetEventDatum(event, "data-token-id");
+          const weaponName =
+            SystemUtils.GetEventDatum(event, "data-weapon-name") ||
+            SystemUtils.Localize("CPR.global.ammo.type.improvedSmart");
+          const rawPenalties = SystemUtils.GetEventDatum(
+            event,
+            "data-penalties",
+          );
+          const actor = Object.keys(game.actors.tokens).includes(tokenId)
+            ? game.actors.tokens[tokenId]
+            : game.actors.find((a) => a.id === actorId);
+
+          const reroll = CPRStatRoll.create(
+            SystemUtils.Localize("CPR.cemk.firearms.improvedSmartBase"),
+            14,
+          );
+          reroll.rollTitle = `${weaponName} — ${SystemUtils.Localize(
+            "CPR.cemk.firearms.improvedSmartReroll",
+          )}`;
+          try {
+            const parsed = rawPenalties ? JSON.parse(rawPenalties) : [];
+            if (Array.isArray(parsed) && parsed.length > 0) {
+              reroll.addMod(parsed);
+            }
+          } catch (err) {
+            LOGGER.warn("Failed to parse Improved Smart Ammo penalties:", err);
+          }
+
+          if (actor) {
+            const keepRolling = await reroll.handleRollDialog(
+              event,
+              actor,
+              null,
+            );
+            if (!keepRolling) return;
+          }
+          await reroll.roll();
+          reroll.entityData = { actor: actorId, token: tokenId };
+          CPRChat.RenderRollCard(reroll);
+          break;
+        }
+
+        case "quickhackMeatDamage": {
+          const netrunnerId = SystemUtils.GetEventDatum(
+            event,
+            "data-netrunner-id",
+          );
+          const quickhackId = SystemUtils.GetEventDatum(
+            event,
+            "data-quickhack-id",
+          );
+          const targetTokenId = SystemUtils.GetEventDatum(
+            event,
+            "data-token-id",
+          );
+          const netrunner = game.actors.find((a) => a.id === netrunnerId);
+          const token = targetTokenId
+            ? canvas.tokens?.placeables?.find((t) => t.id === targetTokenId)
+            : null;
+          await game.cpr?.api?.quickhacking?.rollQuickhackMeatDamage(
+            netrunner,
+            quickhackId,
+            token ? [token] : [],
+          );
+          break;
+        }
+
+        case "quickhackApplyEffect": {
+          const quickhackId = SystemUtils.GetEventDatum(
+            event,
+            "data-quickhack-id",
+          );
+          const targetId = SystemUtils.GetEventDatum(event, "data-target-id");
+          const targetTokenId = SystemUtils.GetEventDatum(
+            event,
+            "data-token-id",
+          );
+          const targetActor = Object.keys(game.actors.tokens).includes(
+            targetTokenId,
+          )
+            ? game.actors.tokens[targetTokenId]
+            : game.actors.find((a) => a.id === targetId);
+          await game.cpr?.api?.quickhacking?.applyQuickhackEffect(
+            quickhackId,
+            targetActor,
+          );
+          break;
+        }
+
+        case "quickhackEject": {
+          const netrunnerId = SystemUtils.GetEventDatum(
+            event,
+            "data-netrunner-id",
+          );
+          const targetId = SystemUtils.GetEventDatum(event, "data-target-id");
+          const netrunner = game.actors.find((a) => a.id === netrunnerId);
+          const targetActor = game.actors.find((a) => a.id === targetId);
+          if (netrunner && targetActor) {
+            await game.cpr?.api?.quickhacking?.ejectNetrunner(
+              targetActor,
+              netrunner,
+            );
+          }
+          break;
+        }
+
         case "applyDamage": {
           this.damageApplication(event);
           break;
@@ -455,7 +563,11 @@ export default class CPRChat {
     );
     const ammoVariety = SystemUtils.GetEventDatum(event, "data-ammo-variety");
     let location = SystemUtils.GetEventDatum(event, "data-damage-location");
-    if (location !== "head" && location !== "brain") {
+    if (
+      location !== "head" &&
+      location !== "brain" &&
+      location !== "quickhack"
+    ) {
       location = "body";
     }
 

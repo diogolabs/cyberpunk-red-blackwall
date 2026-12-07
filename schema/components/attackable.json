@@ -191,6 +191,47 @@
     "ignoreBelowSP": {
       "type": "integer",
       "minimum": 0
+    },
+    "firearmType": {
+      "type": "string",
+      "enum": [
+        "",
+        "power",
+        "smart",
+        "tech"
+      ]
+    },
+    "isCharged": {
+      "type": "boolean"
+    },
+    "ammoPerShot": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "lowAmmoDamage": {
+      "type": "string"
+    },
+    "requireFullBurst": {
+      "type": "boolean"
+    },
+    "chargeWithoutMove": {
+      "type": "boolean"
+    },
+    "chargePersistsTurn": {
+      "type": "boolean"
+    },
+    "chargeThroughThickCover": {
+      "type": "boolean"
+    },
+    "aimedShotDamage": {
+      "type": "string"
+    },
+    "recoilBodyReq": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "recoilCritInjury": {
+      "type": "string"
     }
   },
   "required": [

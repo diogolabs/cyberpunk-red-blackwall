@@ -1,3 +1,4 @@
+import CPR from "../../system/config.js";
 import SystemUtils from "../../utils/cpr-systemUtils.js";
 import CPRSystemDataModel from "../system-data-model.js";
 import UpgradeModifierSchema from "./components/upgrade-modifier-schema.js";
@@ -49,6 +50,10 @@ export default class ItemUpgradeDataModel extends CPRSystemDataModel.mixin(
         magazine: new fields.SchemaField(UpgradeModifierSchema.defineSchema(), {
           required: false,
         }),
+        damageCritBonus: new fields.SchemaField(
+          UpgradeModifierSchema.defineSchema(),
+          { required: false },
+        ),
         sdp: new fields.SchemaField(UpgradeModifierSchema.defineSchema(), {
           required: false,
         }),
@@ -96,6 +101,12 @@ export default class ItemUpgradeDataModel extends CPRSystemDataModel.mixin(
       type: new fields.StringField({
         initial: "weapon",
         choices: SystemUtils.getDocTypesFromMixin("upgradable"),
+      }),
+      rebuildType: new fields.StringField({
+        required: false,
+        blank: true,
+        initial: "",
+        choices: Object.keys(CPR.firearmTypes),
       }),
     });
   }

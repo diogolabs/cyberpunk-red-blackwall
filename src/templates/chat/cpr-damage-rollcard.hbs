@@ -15,7 +15,7 @@
              data-scope="global"
              data-total-damage="{{resultTotal}}"
              data-bonus-damage="{{#if criticalCard }}{{bonusDamage }}{{else }}0{{/if }}"
-             data-damage-location="{{#if isAimed }}{{location }}{{else }}body{{/if }}"
+             data-damage-location="{{#if rollCardExtraArgs.isQuickhackDamage }}quickhack{{else if isAimed }}{{location }}{{else }}body{{/if }}"
              data-damage-lethal="{{#if (cprCompare rollCardExtraArgs.ammoType "===" "rubber") }}false{{else }}true{{/if }}"
              data-ablation="{{rollCardExtraArgs.ablationValue}}"
              data-ammo-variety="{{rollCardExtraArgs.ammoVariety}}"
@@ -72,6 +72,15 @@
               {{bonusDamage}}
             </div>
           {{/if}}
+          {{#if rollCardExtraArgs.isCharged }}
+            <div class="text-small text-semi">
+              {{#if rollCardExtraArgs.throughThickCover }}
+                {{localize "CPR.cemk.firearms.chargedThickCoverNote"}}
+              {{else}}
+                {{localize "CPR.cemk.firearms.chargedThinCoverNote"}}
+              {{/if}}
+            </div>
+          {{/if}}
           <div class="d6-data-details hide">
             {{#if (cprCompare mods.length "||" additionalMods.length) }}
               {{> "systems/cyberpunk-red-blackwall/templates/chat/cpr-rollcard-modifiers.hbs" this}}
@@ -104,7 +113,7 @@
              data-token-id="{{token.id}}"
              data-total-damage="{{../resultTotal}}"
              data-bonus-damage="{{#if ../criticalCard }}{{../bonusDamage }}{{else }}0{{/if }}"
-             data-damage-location="{{#if ../isAimed }}{{../location }}{{else }}body{{/if }}"
+             data-damage-location="{{#if ../rollCardExtraArgs.isQuickhackDamage }}quickhack{{else if ../isAimed }}{{../location }}{{else }}body{{/if }}"
              data-damage-lethal="{{#if (cprCompare ../rollCardExtraArgs.ammoType "===" "rubber") }}false{{else }}true{{/if }}"
              data-ablation="{{../rollCardExtraArgs.ablationValue}}"
              data-ammo-variety="{{../rollCardExtraArgs.ammoVariety}}"

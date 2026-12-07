@@ -72,6 +72,12 @@
          data-tooltip="{{localize "CPR.cyberpsychosis.sheetTooltip"}}">
         <i class="fas fa-brain"></i>
       </a>
+      {{#if (cprCemkSetting "cemkHumanityRules") }}
+        <a class="open-humanity-tracker text-padding-left-smallest"
+           data-tooltip="{{localize "CPR.humanityTracker.sheetTooltip"}}">
+          <i class="fas fa-heart-pulse"></i>
+        </a>
+      {{/if}}
     </div>
     <div class="actor-details-humanity-current text-right text-padding-left-smallest">
       <input class="width-full"

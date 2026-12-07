@@ -49,6 +49,7 @@ const config = new Config({
       "other_cyberpsychosis-tables",
       "other_scenes",
       "other_macros",
+      "cemk_tables",
     ],
     generatedPacks: ["other_changelog"],
     babeleMappings: { dvTable: "system.dvTable" },

@@ -24,6 +24,14 @@
             {{localize (cprFindConfigValue "ammoTypes" rollCardExtraArgs.ammoType)}}
           </div>
         {{/if}}
+        {{#if rollCardExtraArgs.firearmType }}
+          <div class="rollcard-subtitle-2-center text-small">
+            {{localize (cprFindConfigValue "firearmTypes" rollCardExtraArgs.firearmType)}}
+            {{#if rollCardExtraArgs.isCharged }}
+              — {{localize "CPR.cemk.firearms.charged"}}
+            {{/if}}
+          </div>
+        {{/if}}
       </div>
     </div>
   </div>
@@ -39,6 +47,19 @@
       data-visible-element="d10-data-details">{{resultTotal}}</span></a>
         </div>
         <div class="d10-data-div">
+          {{#if rollCardExtraArgs.improvedSmartReroll }}
+            <div class="text-small text-padding-bottom-smallest">
+              <a class="clickable"
+                 data-action="improvedSmartReroll"
+                 data-actor-id="{{entityData.actor}}"
+                 data-token-id="{{entityData.token}}"
+                 data-weapon-name="{{rollTitle}}"
+                 data-penalties="{{rollCardExtraArgs.carryOverPenalties}}">
+                <i class="fas fa-crosshairs"></i>
+                {{localize "CPR.cemk.firearms.improvedSmartRerollButton"}}
+              </a>
+            </div>
+          {{/if}}
           <div class="d10-data-details hide">
             <div class="text-normal text-semi">
               {{localize statName}} + {{statValue}}

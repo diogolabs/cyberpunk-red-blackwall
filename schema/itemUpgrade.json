@@ -183,6 +183,34 @@
                 "value"
               ]
             },
+            "damageCritBonus": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "type": {
+                  "type": "string",
+                  "enum": [
+                    "modifier",
+                    "override"
+                  ]
+                },
+                "value": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ]
+                },
+                "isSituational": {
+                  "type": "boolean"
+                },
+                "onByDefault": {
+                  "type": "boolean"
+                }
+              },
+              "required": [
+                "value"
+              ]
+            },
             "sdp": {
               "type": "object",
               "additionalProperties": false,
@@ -450,6 +478,15 @@
             "gear",
             "vehicle",
             "weapon"
+          ]
+        },
+        "rebuildType": {
+          "type": "string",
+          "enum": [
+            "",
+            "power",
+            "smart",
+            "tech"
           ]
         }
       },

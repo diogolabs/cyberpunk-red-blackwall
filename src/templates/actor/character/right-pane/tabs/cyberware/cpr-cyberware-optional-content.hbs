@@ -22,6 +22,14 @@
     {{localize (cprFindConfigValue "cyberwareTypes" cyberware.system.type)}}
   </div>
   <div class="item-detail cyberware-actions text-nowrap">
+    {{#if (cprCompare (cprCompare cyberware.system.cemkArchetype "===" "berserk") "||" (cprCompare cyberware.system.cemkArchetype "===" "experimentalSandevistan"))}}
+      <a class="activate-cemk-cyberware text-padding-right-smallest"
+         data-item-id="{{cyberware._id}}"
+         data-archetype="{{cyberware.system.cemkArchetype}}"
+         data-tooltip="{{localize "CPR.cemk.cyberware.activateTooltip"}}">
+        <i class="fas fa-bolt red-fg"></i>
+      </a>
+    {{/if}}
     {{!-- INSTALL ACTION --}}
     {{> "systems/cyberpunk-red-blackwall/templates/actor/mixin/actions/cpr-uninstall-glyph.hbs" cyberware}}
     {{!-- ITEM MANAGEMENT --}}

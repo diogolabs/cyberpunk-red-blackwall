@@ -1,0 +1,96 @@
+_id: EcxwwiRxJEeMRMT3
+_key: "!tables!EcxwwiRxJEeMRMT3"
+description: 2070s Personal Style wardrobe table (CEMK Rule Book, p. 20).
+displayRoll: true
+flags:
+  cyberpunk-red-blackwall:
+    _migration:
+      current: 51
+      previous: "50"
+folder: null
+formula: 1d6
+img: icons/svg/d20-grey.svg
+name: "CEMK: 2070s Wardrobe Style"
+ownership:
+  default: 0
+replacement: true
+results:
+  - _id: Ffz4078jw5QJg5Gw
+    _key: "!tables.results!EcxwwiRxJEeMRMT3.Ffz4078jw5QJg5Gw"
+    _stats: {}
+    description: Functional but haphazard, putting necessity over style.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Entropism
+    range:
+      - 1
+      - 1
+    type: text
+    weight: 1
+  - _id: F314Iog1ffM2ZhBX
+    _key: "!tables.results!EcxwwiRxJEeMRMT3.F314Iog1ffM2ZhBX"
+    _stats: {}
+    description: A throwback, putting style over substance with bright colors and flashy fashion.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Kitsch
+    range:
+      - 2
+      - 2
+    type: text
+    weight: 1
+  - _id: EOPGeQ5H4rDOp1Jb
+    _key: "!tables.results!EcxwwiRxJEeMRMT3.EOPGeQ5H4rDOp1Jb"
+    _stats: {}
+    description: Utilitarian and harsh, putting substance over style.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Neo-Militarism
+    range:
+      - 3
+      - 3
+    type: text
+    weight: 1
+  - _id: MBBbeM9o4J1XYHos
+    _key: "!tables.results!EcxwwiRxJEeMRMT3.MBBbeM9o4J1XYHos"
+    _stats: {}
+    description: A return to classic fashions, mixing the old with the new to include substance and style.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Neo-Kitsch
+    range:
+      - 4
+      - 4
+    type: text
+    weight: 1
+  - _id: vwVsAi3k3NNjIQuQ
+    _key: "!tables.results!EcxwwiRxJEeMRMT3.vwVsAi3k3NNjIQuQ"
+    _stats: {}
+    description: Rarely actual leather but rough and rugged, inspired by the wandering life.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Nomad Leathers
+    range:
+      - 5
+      - 5
+    type: text
+    weight: 1
+  - _id: 8AtAAm2QP4Tg1x7f
+    _key: "!tables.results!EcxwwiRxJEeMRMT3.8AtAAm2QP4Tg1x7f"
+    _stats: {}
+    description: Keeping up with the current trends and expensive labels, no matter what they are.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: High Fashion
+    range:
+      - 6
+      - 6
+    type: text
+    weight: 1
+sort: 0

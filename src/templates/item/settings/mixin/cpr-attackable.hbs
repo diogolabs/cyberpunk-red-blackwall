@@ -293,6 +293,35 @@
 {{!- Ranged Weapon - Magazine Size Settings --}}
 <li class="item flexrow">
   <div class="item flexrow setting-name text-nowrap">
+    {{localize "CPR.itemSheet.weapon.firearmType"}}
+  </div>
+  <div class="item flexrow setting-value text-nowrap item-end">
+    {{#if this.editable }}
+      <select name="system.firearmType" data-dtype="{{item.system.firearmType}}">
+        {{selectOptions (cprFindConfigObj "firearmTypes") selected=item.system.firearmType localize=true}}
+      </select>
+    {{else}}
+      <span class="text-flex-end">{{localize (cprFindConfigValue "firearmTypes" item.system.firearmType)}}</span>
+    {{/if}}
+  </div>
+</li>
+<li class="item flexrow">
+  <div class="item flexrow setting-name text-nowrap">
+    {{localize "CPR.itemSheet.weapon.ammoPerShot"}}
+  </div>
+  <div class="item flexrow setting-value text-nowrap item-end">
+    {{#if this.editable }}
+      <input name="system.ammoPerShot"
+             type="number"
+             min="1"
+             value="{{item.system.ammoPerShot}}"/>
+    {{else}}
+      <span class="text-flex-end">{{item.system.ammoPerShot}}</span>
+    {{/if}}
+  </div>
+</li>
+<li class="item flexrow">
+  <div class="item flexrow setting-name text-nowrap">
     {{localize "CPR.itemSheet.weapon.magazine"}} {{localize "CPR.itemSheet.weapon.size"}} {{cprShowUpgrade item "magazine"}}
   </div>
   <div class="item flexrow setting-value text-nowrap item-end">

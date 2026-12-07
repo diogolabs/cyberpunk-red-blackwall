@@ -1,0 +1,142 @@
+_id: PIPigg3kgwuhHPUC
+_key: "!items!PIPigg3kgwuhHPUC"
+effects: []
+flags:
+  cyberpunk-red-blackwall:
+    _migration:
+      current: 51
+      previous: "50"
+folder: null
+img: systems/cyberpunk-red-blackwall/icons/compendium/upgrades/smartgun_link.svg
+name: Smart Rebuild
+ownership:
+  default: 0
+sort: 0
+system:
+  ammoVariety: []
+  attackmod: 0
+  brand: ""
+  canIgnoreArmor: false
+  concealable:
+    concealable: false
+    isConcealed: false
+  critFailEffect: jammed
+  damage: 1d6
+  damageCrit:
+    bonus: 5
+    count: 2
+    threshold: 0
+  description:
+    value: "<p><strong>Eligible:</strong> All Non-Exotic Ranged Weapons. Requires 2 attachment slots. Cannot be attached to a weapon with a Smartgun Link. Only one Rebuild per weapon.</p><p>Transforms the weapon into a <strong>Smart Weapon</strong>: requires Personal Link (Neuroport / Interface Plugs) or Subdermal Grip, adds +1 to Ranged Attacks, and allows loading <strong>Improved Smart Ammunition</strong>.</p>"
+  dvTable: ""
+  favorite: false
+  fireModes:
+    autoFire: 0
+    suppressiveFire: false
+  handsReq: 0
+  ignoreArmorPercent: 0
+  ignoreBelowSP: 0
+  installLocation: mall
+  installedItems:
+    allowed: false
+    allowedTypes:
+      - itemUpgrade
+    list: []
+    slots: 0
+    usedSlots: 0
+  isElectronic: true
+  isRanged: false
+  magazine:
+    ammoData: null
+    max: 0
+    value: 0
+  modifiers:
+    Wardrobe & Style:
+      isSituational: false
+      onByDefault: false
+      type: modifier
+      value: null
+    attackmod:
+      isSituational: false
+      onByDefault: false
+      type: modifier
+      value: 1
+    bodySp:
+      isSituational: false
+      onByDefault: false
+      type: modifier
+      value: null
+    cool:
+      isSituational: false
+      onByDefault: false
+      type: modifier
+      value: null
+    damage:
+      isSituational: false
+      onByDefault: false
+      type: modifier
+      value: null
+    damageCritBonus:
+      isSituational: false
+      onByDefault: false
+      type: modifier
+      value: null
+    headSp:
+      isSituational: false
+      onByDefault: false
+      type: modifier
+      value: null
+    magazine:
+      isSituational: false
+      onByDefault: false
+      type: modifier
+      value: null
+    rof:
+      isSituational: false
+      onByDefault: false
+      type: modifier
+      value: null
+    sdp:
+      isSituational: false
+      onByDefault: false
+      type: modifier
+      value: null
+    seats:
+      isSituational: false
+      onByDefault: false
+      type: modifier
+      value: null
+    secondaryWeapon:
+      configured: false
+    shieldHp:
+      isSituational: false
+      onByDefault: false
+      type: modifier
+      value: null
+    slots:
+      isSituational: false
+      onByDefault: false
+      type: modifier
+      value: null
+    speedCombat:
+      isSituational: false
+      onByDefault: false
+      type: modifier
+      value: null
+  price:
+    market: 1000
+  providesHardening: false
+  rebuildType: smart
+  revealed: true
+  rof: 1
+  size: 2
+  sources:
+    - book: Edgerunners Mission Kit
+      page: 31
+  type: weapon
+  unarmedAutomaticCalculation: true
+  usage: toggled
+  usesType: magazine
+  weaponSkill: ""
+  weaponType: ""
+type: itemUpgrade

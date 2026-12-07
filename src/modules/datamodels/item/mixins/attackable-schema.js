@@ -90,6 +90,47 @@ export default class AttackableSchema extends CPRSystemDataModel {
         initial: 0,
         min: 0,
       }),
+      // CEMK (2070s) firearm properties (Power, Smart, Tech & exotic burst/charge rules)
+      firearmType: new fields.StringField({
+        required: false,
+        blank: true,
+        initial: "",
+        choices: Object.keys(CPR.firearmTypes),
+      }),
+      isCharged: new fields.BooleanField({ initial: false }),
+      ammoPerShot: new fields.NumberField({
+        required: false,
+        nullable: false,
+        integer: true,
+        initial: 1,
+        min: 1,
+      }),
+      lowAmmoDamage: new fields.StringField({
+        required: false,
+        blank: true,
+        initial: "",
+      }),
+      requireFullBurst: new fields.BooleanField({ initial: false }),
+      chargeWithoutMove: new fields.BooleanField({ initial: false }),
+      chargePersistsTurn: new fields.BooleanField({ initial: false }),
+      chargeThroughThickCover: new fields.BooleanField({ initial: false }),
+      aimedShotDamage: new fields.StringField({
+        required: false,
+        blank: true,
+        initial: "",
+      }),
+      recoilBodyReq: new fields.NumberField({
+        required: false,
+        nullable: false,
+        integer: true,
+        initial: 0,
+        min: 0,
+      }),
+      recoilCritInjury: new fields.StringField({
+        required: false,
+        blank: true,
+        initial: "",
+      }),
     };
   }
 }

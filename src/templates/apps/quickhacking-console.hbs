@@ -1,0 +1,114 @@
+<section class="cpr-quickhacking-console">
+  <header class="qh-header flexrow">
+    <div class="qh-netrunner-meta">
+      <strong>{{actor.name}}</strong>
+      <span class="qh-badge">Interface {{interfaceRank}}</span>
+      <span class="qh-badge">{{localize "CPR.quickhacking.range"}}: {{maxRange}}m</span>
+      {{#if exDisks.count}}
+        <span class="qh-badge">EX-Disk ×{{exDisks.count}} (+{{exDisks.extraPrograms}} / +{{exDisks.extraRangeMeters}}m)</span>
+      {{/if}}
+    </div>
+    <div class="qh-header-actions">
+      <button type="button" data-action="toggleDirect" class="qh-btn {{#if directConnection}}active{{/if}}">
+        <i class="fas fa-plug"></i> {{localize "CPR.quickhacking.directConnection"}}
+      </button>
+      <button type="button" data-action="refreshTarget" class="qh-btn">
+        <i class="fas fa-crosshairs"></i> {{localize "CPR.quickhacking.refreshTarget"}}
+      </button>
+    </div>
+  </header>
+
+  <section class="qh-target-panel">
+    {{#if targetActor}}
+      <div class="qh-target-row flexrow">
+        <div>
+          <strong>{{localize "CPR.quickhacking.target"}}:</strong> {{targetActor.name}}
+          {{#if arch.hasNeuroport}}
+            <span class="qh-badge qh-ok">{{localize "CPR.quickhacking.neuroportDetected"}}</span>
+          {{else}}
+            <span class="qh-badge qh-warn">{{localize "CPR.quickhacking.noNeuroport"}}</span>
+          {{/if}}
+          {{#if isConnected}}
+            <span class="qh-badge qh-ok">{{localize "CPR.quickhacking.connected"}}</span>
+            {{#if targetAware}}
+              <span class="qh-badge qh-warn">{{localize "CPR.quickhacking.targetAware"}}</span>
+            {{else}}
+              <span class="qh-badge qh-ok">{{localize "CPR.quickhacking.targetUnaware"}}</span>
+            {{/if}}
+          {{/if}}
+        </div>
+        <div class="qh-target-controls">
+          {{#unless isConnected}}
+            <button type="button" data-action="jackIn" class="qh-btn qh-primary">
+              <i class="fas fa-network-wired"></i> {{localize "CPR.quickhacking.jackIn"}}
+            </button>
+          {{else}}
+            {{#if passwallsRemaining}}
+              <button type="button" data-action="breachPasswall" class="qh-btn qh-primary">
+                <i class="fas fa-unlock"></i> {{localize "CPR.quickhacking.breach"}} (DV {{arch.passwallDv}} · {{passwallsRemaining}})
+              </button>
+            {{/if}}
+            <button type="button" data-action="jackOut" class="qh-btn">
+              <i class="fas fa-sign-out-alt"></i> {{localize "CPR.quickhacking.jackOut"}}
+            </button>
+          {{/unless}}
+        </div>
+      </div>
+
+      {{#if arch.hasNeuroport}}
+        <div class="qh-arch-floors">
+          <div class="text-small">
+            <strong>{{localize "CPR.quickhacking.neuroportArch"}}:</strong>
+            {{#if needsFirewall}}
+              <span class="qh-floor-pill">{{localize "CPR.quickhacking.firewallCheck"}} DV {{arch.baseFirewallDv}}</span>
+            {{/if}}
+            {{#each arch.floors as |floor|}}
+              <span class="qh-floor-pill">F{{floor.floor}}: {{floor.label}}{{#if floor.dv}} (DV {{floor.dv}}){{/if}}</span>
+            {{/each}}
+          </div>
+        </div>
+      {{/if}}
+    {{else}}
+      <p class="qh-empty">{{localize "CPR.quickhacking.selectTargetHint"}}</p>
+    {{/if}}
+  </section>
+
+  <section class="qh-catalog">
+    <h3>{{localize "CPR.quickhacking.catalogTitle"}}</h3>
+    <div class="qh-list">
+      {{#each quickhacks as |qh|}}
+        <div class="qh-row flexrow {{#unless qh.unlocked}}qh-locked{{/unless}}">
+          <div class="qh-info">
+            <div class="qh-title">
+              <strong>{{qh.name}}</strong>
+              <span class="qh-badge">DV {{qh.dv}}</span>
+              <span class="qh-badge">{{localize (cprFindConfigValue "quickhackTiers" qh.tier)}}</span>
+              {{#if qh.dealsMeatDamage}}
+                <span class="qh-badge qh-dmg"><i class="fas fa-bolt"></i> {{qh.damageFormula}} HP</span>
+              {{/if}}
+            </div>
+            <div class="qh-summary text-small">{{localize qh.summaryKey}}</div>
+          </div>
+          <div class="qh-actions">
+            <button type="button"
+                    data-action="performQuickhack"
+                    data-quickhack-id="{{qh.id}}"
+                    class="qh-btn"
+                    {{#unless qh.unlocked}}disabled{{/unless}}>
+              <i class="fas fa-dice-d20"></i> {{localize "CPR.quickhacking.execute"}}
+            </button>
+            {{#if qh.dealsMeatDamage}}
+              <button type="button"
+                      data-action="rollMeatDamage"
+                      data-quickhack-id="{{qh.id}}"
+                      class="qh-btn qh-dmg-btn"
+                      {{#unless qh.unlocked}}disabled{{/unless}}>
+                <i class="fas fa-bolt"></i> {{qh.damageFormula}}
+              </button>
+            {{/if}}
+          </div>
+        </div>
+      {{/each}}
+    </div>
+  </section>
+</section>

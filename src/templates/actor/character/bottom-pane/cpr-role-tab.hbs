@@ -133,6 +133,19 @@
                       </li>
                     {{/each}}
                   </ol>
+                  {{#if (cprCemkSetting "cemkRoleTweaks") }}
+                    {{#with (cprRole2070sTweaks role.name role.system.rank) as |tweak| }}
+                      {{#if tweak }}
+                        <div class="text-smallest text-padding-left-smallest text-italic">
+                          <strong>2070s:</strong>
+                          {{#if tweak.sourcingCategory}}
+                            {{localize "CPR.cemk.roles.sourcingMax"}}: {{localize (cprFindConfigValue "itemPriceCategory" tweak.sourcingCategory)}}.
+                          {{/if}}
+                          {{localize tweak.noteKey}}
+                        </div>
+                      {{/if}}
+                    {{/with}}
+                  {{/if}}
                 </div>
               </ol>
             </div>

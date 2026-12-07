@@ -157,6 +157,25 @@
         "core": {
           "type": "boolean"
         },
+        "exemptMaxHumanity": {
+          "type": "boolean"
+        },
+        "cemkArchetype": {
+          "type": "string",
+          "enum": [
+            "",
+            "neuroport",
+            "neuroportDeckPort",
+            "selfIce",
+            "exDisk",
+            "berserk",
+            "experimentalSandevistan",
+            "gorillaArm",
+            "mantisBlade",
+            "monowire",
+            "projectileLaunchSystem"
+          ]
+        },
         "humanityLoss": {
           "type": "object",
           "additionalProperties": false,

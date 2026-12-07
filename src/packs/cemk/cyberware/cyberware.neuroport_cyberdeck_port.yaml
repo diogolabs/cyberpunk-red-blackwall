@@ -1,0 +1,75 @@
+_id: EccygC8yEJxj5qAI
+_key: "!items!EccygC8yEJxj5qAI"
+effects: []
+flags:
+  cyberpunk-red-blackwall:
+    _migration:
+      current: 51
+      previous: "50"
+folder: null
+img: systems/cyberpunk-red-blackwall/icons/compendium/cyberware/interface_plugs.svg
+name: Neuroport Cyberdeck Port
+ownership:
+  default: 0
+sort: 0
+system:
+  ammoVariety: []
+  attackmod: 0
+  brand: ""
+  canIgnoreArmor: true
+  cemkArchetype: neuroportDeckPort
+  concealable:
+    concealable: false
+    isConcealed: false
+  core: false
+  critFailEffect: jammed
+  damage: 1d6
+  damageCrit:
+    bonus: 5
+    count: 2
+    threshold: 0
+  description:
+    value: <p>Neuralware. Requires Neuroport. Neck-mounted port for inserting a Neuroport-compatible Cyberdeck as an Action. Increases Cyberdeck connection range to <strong>20 m/yds</strong> for NET Architectures and <strong>50 m/yds</strong> for Quickhacking Neuroports. Limit 1 per character.</p>
+  dvTable: ""
+  exemptMaxHumanity: false
+  favorite: false
+  fireModes:
+    autoFire: 0
+    suppressiveFire: false
+  humanityLoss:
+    roll: 1d6
+    static: 3
+  ignoreArmorPercent: 50
+  ignoreBelowSP: 0
+  installLocation: hospital
+  installedItems:
+    allowed: true
+    allowedTypes:
+      - cyberdeck
+    list: []
+    slots: 1
+    usedSlots: 0
+  isElectronic: true
+  isFoundational: false
+  isRanged: false
+  isWeapon: false
+  magazine:
+    ammoData: null
+    max: 0
+    value: 0
+  price:
+    market: 100
+  providesHardening: false
+  revealed: true
+  rof: 1
+  size: 1
+  sources:
+    - book: Edgerunners Mission Kit
+      page: 36
+  type: neuralWare
+  unarmedAutomaticCalculation: false
+  usage: installed
+  usesType: magazine
+  weaponSkill: Melee Weapon
+  weaponType: heavyMelee
+type: cyberware

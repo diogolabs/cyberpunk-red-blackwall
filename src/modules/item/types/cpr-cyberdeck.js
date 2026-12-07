@@ -124,13 +124,33 @@ export default class CPRCyberdeckItem extends CPRItem {
         break;
       }
       case "damage": {
-        cprRoll = CPRRolls.CPRDamageRoll.create(
-          pgmName,
-          damageFormula,
-          "program",
-        );
-        cprRoll.rollCardExtraArgs.program = program;
-        cprRoll.setNetCombat(pgmName);
+        if (program.system.class === "quickhack") {
+          // CEMK pp. 12, 16-17: Damaging Quickhacks (Synapse Burnout / Overheat)
+          // deal direct HP Meat damage, bypass armor, ablate 0, and never crit.
+          cprRoll = CPRRolls.CPRDamageRoll.create(
+            pgmName,
+            damageFormula,
+            "program",
+            { threshold: 0, count: 0, bonus: 0 },
+          );
+          cprRoll.location = "quickhack";
+          cprRoll.rollCardExtraArgs.program = program;
+          cprRoll.rollCardExtraArgs.ablationValue = 0;
+          cprRoll.rollCardExtraArgs.ignoreArmorPercent = 100;
+          cprRoll.rollCardExtraArgs.ignoreBelowSP = 0;
+          cprRoll.rollCardExtraArgs.isQuickhackDamage = true;
+          cprRoll.rollCardExtraArgs.rollDescription = SystemUtils.Localize(
+            "CPR.quickhacking.directHpNoArmorNote",
+          );
+        } else {
+          cprRoll = CPRRolls.CPRDamageRoll.create(
+            pgmName,
+            damageFormula,
+            "program",
+          );
+          cprRoll.rollCardExtraArgs.program = program;
+          cprRoll.setNetCombat(pgmName);
+        }
         break;
       }
       default:

@@ -52,6 +52,12 @@
           }}
         {{/if}}
       {{/if}}
+      {{#if (cprCompare (cprCemkSetting "cemkRoleTweaks") "&&" (cprCompare (cprCompare actor.system.containerType "===" "shop") "&&" (cprCompare item.system.price.market ">" "500"))) }}
+        <span class="text-smallest text-italic"
+              data-tooltip="{{localize "CPR.cemk.roles.expandedAvailabilityTooltip"}}">
+          (2070s ×2: {{cprNumberFormat (cprMath "product" item.system.price.market "2")}}eb)
+        </span>
+      {{/if}}
     </div>
     <div class="item-end text-nowrap">
       {{> "systems/cyberpunk-red-blackwall/templates/actor/container/cpr-container-actions.hbs" (cprMergeForPartialArg "item,actor,isGM" item actor isGM)}}

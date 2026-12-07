@@ -1,0 +1,78 @@
+_id: mb9h6eoRZSMu3FFu
+_key: "!items!mb9h6eoRZSMu3FFu"
+effects: []
+flags:
+  cyberpunk-red-blackwall:
+    _migration:
+      current: 51
+      previous: "50"
+folder: null
+img: systems/cyberpunk-red-blackwall/icons/compendium/weapons/heavyPistol.svg
+name: Militech M-76e Omaha
+ownership:
+  default: 0
+sort: 0
+system:
+  aimedShotDamage: ""
+  ammoPerShot: 1
+  ammoVariety:
+    - heavyPistol
+  attackmod: 0
+  brand: Militech
+  canIgnoreArmor: false
+  chargePersistsTurn: true
+  chargeThroughThickCover: false
+  chargeWithoutMove: false
+  concealable:
+    concealable: true
+    isConcealed: false
+  critFailEffect: jammed
+  damage: 3d6
+  damageCrit:
+    bonus: 5
+    count: 2
+    threshold: 0
+  description:
+    value: <p>An Exotic Heavy Pistol with a Tech Rebuild and a 9-shot capacity. When Charged, it remains charged until the end of the Turn in which it is fired, remains ROF 2, and expends up to 3 rounds per Attack Check (emptying the clip if fewer than 3 remain).</p>
+  dvTable: DV Pistol
+  equipped: owned
+  favorite: false
+  fireModes:
+    autoFire: 0
+    suppressiveFire: false
+  firearmType: tech
+  handsReq: 1
+  ignoreArmorPercent: 0
+  ignoreBelowSP: 0
+  installedItems:
+    allowed: true
+    allowedTypes:
+      - itemUpgrade
+      - ammo
+    list: []
+    slots: 0
+    usedSlots: 0
+  isCharged: false
+  isRanged: true
+  lowAmmoDamage: ""
+  magazine:
+    ammoData: null
+    max: 9
+    value: 0
+  price:
+    market: 500
+  quality: standard
+  recoilBodyReq: 0
+  recoilCritInjury: ""
+  requireFullBurst: false
+  revealed: true
+  rof: 2
+  sources:
+    - book: Edgerunners Mission Kit
+      page: 33
+  unarmedAutomaticCalculation: true
+  usage: equipped
+  usesType: magazine
+  weaponSkill: Handgun
+  weaponType: heavyPistol
+type: weapon

@@ -2,12 +2,14 @@ import {
   HANDLE_PREFIXES,
   HANDLE_SUFFIXES,
   LIFEPATH_TABLES,
+  LIFEPATH_TABLES_2070S,
   ROLE_DISPLAY_NAMES,
   ROLE_GEAR_TEMPLATES,
   ROLE_IDS,
   ROLE_SKILL_TEMPLATES,
   ROLE_STAT_TABLES,
 } from "./data/roles-data.js";
+import CEMKRules from "../utils/cemk-rules.js";
 import SystemUtils from "../utils/cpr-systemUtils.js";
 
 const EXTRA_NETRUNNER_PROGRAMS = {
@@ -20,10 +22,13 @@ const EXTRA_NETRUNNER_PROGRAMS = {
 const COMPENDIUM_PACK_ORDER = [
   "cyberpunk-red-blackwall.core_roles",
   "cyberpunk-red-blackwall.core_weapons",
+  "cyberpunk-red-blackwall.cemk_weapons",
   "cyberpunk-red-blackwall.core_armor",
   "cyberpunk-red-blackwall.core_cyberware",
+  "cyberpunk-red-blackwall.cemk_cyberware",
   "cyberpunk-red-blackwall.core_gear",
   "cyberpunk-red-blackwall.core_programs",
+  "cyberpunk-red-blackwall.cemk_quickhacks",
 ];
 
 /**
@@ -112,9 +117,10 @@ export function calculateDerivedStats(stats, humanityLoss = 0) {
  * @param {() => number} [rng=Math.random]
  * @returns {Record<string, string>}
  */
-export function generateLifepath(rng = Math.random) {
+export function generateLifepath(rng = Math.random, era = "2045") {
+  const tables = era === "2070s" ? LIFEPATH_TABLES_2070S : LIFEPATH_TABLES;
   const lifepath = {};
-  for (const [field, options] of Object.entries(LIFEPATH_TABLES)) {
+  for (const [field, options] of Object.entries(tables)) {
     lifepath[field] = pickRandom(options, rng);
   }
   return lifepath;
@@ -137,6 +143,7 @@ export function generateLifepath(rng = Math.random) {
 export function buildCharacterSpec({
   role = "random",
   actorType = "character",
+  era = "2045",
   name,
   roleRank = 4,
   includeLifepath = true,
@@ -144,6 +151,7 @@ export function buildCharacterSpec({
   extraPrograms = [],
   rng = Math.random,
 } = {}) {
+  const resolvedEra = era === "2070s" ? "2070s" : "2045";
   const roleId = resolveRoleId(role, rng);
   const resolvedType = actorType === "mook" ? "mook" : "character";
   const resolvedRank = Math.max(1, Math.min(10, Number(roleRank) || 4));
@@ -162,11 +170,21 @@ export function buildCharacterSpec({
     programs: [],
   };
 
+  const eraCyberware =
+    resolvedEra === "2070s"
+      ? [
+          "Neuroport (Character Generation)",
+          ...baseGear.cyberware.filter(
+            (cw) => cw !== "Neural Link" && cw !== "Interface Plugs",
+          ),
+        ]
+      : [...baseGear.cyberware];
+
   const gear = includeGear
     ? {
         weapons: [...baseGear.weapons],
         armor: [...baseGear.armor],
-        cyberware: [...baseGear.cyberware],
+        cyberware: eraCyberware,
         gear: [...baseGear.gear],
         programs: [...new Set([...baseGear.programs, ...extraPrograms])],
       }
@@ -178,13 +196,14 @@ export function buildCharacterSpec({
         ? name.trim()
         : generateHandle(roleId, rng),
     actorType: resolvedType,
+    era: resolvedEra,
     role: roleId,
     roleName: ROLE_DISPLAY_NAMES[roleId],
     roleRank: resolvedRank,
     stats,
     derivedStats,
     skills,
-    lifepath: includeLifepath ? generateLifepath(rng) : null,
+    lifepath: includeLifepath ? generateLifepath(rng, resolvedEra) : null,
     gear,
   };
 }
@@ -294,17 +313,26 @@ export async function generateCharacter(options = {}) {
   const gearList = [
     ...spec.gear.weapons.map((n) => [
       n,
-      ["cyberpunk-red-blackwall.core_weapons"],
+      [
+        "cyberpunk-red-blackwall.cemk_weapons",
+        "cyberpunk-red-blackwall.core_weapons",
+      ],
     ]),
     ...spec.gear.armor.map((n) => [n, ["cyberpunk-red-blackwall.core_armor"]]),
     ...spec.gear.cyberware.map((n) => [
       n,
-      ["cyberpunk-red-blackwall.core_cyberware"],
+      [
+        "cyberpunk-red-blackwall.cemk_cyberware",
+        "cyberpunk-red-blackwall.core_cyberware",
+      ],
     ]),
     ...spec.gear.gear.map((n) => [n, ["cyberpunk-red-blackwall.core_gear"]]),
     ...spec.gear.programs.map((n) => [
       n,
-      ["cyberpunk-red-blackwall.core_programs"],
+      [
+        "cyberpunk-red-blackwall.cemk_quickhacks",
+        "cyberpunk-red-blackwall.core_programs",
+      ],
     ]),
   ];
 
@@ -399,8 +427,10 @@ export class CPRCharacterGeneratorApp extends HandlebarsApplicationMixin(
     },
   };
 
+  // eslint-disable-next-line class-methods-use-this
   async _prepareContext() {
     return {
+      era: CEMKRules.getEra(),
       roles: ROLE_IDS.map((id) => ({
         id,
         label: ROLE_DISPLAY_NAMES[id],
@@ -412,6 +442,7 @@ export class CPRCharacterGeneratorApp extends HandlebarsApplicationMixin(
     const data = foundry.utils.expandObject(formData.object);
     const { actor } = await generateCharacter({
       actorType: data.actorType || "character",
+      era: data.era || CEMKRules.getEra(),
       role: data.role || "random",
       roleRank: Number(data.roleRank) || 4,
       name: data.name || "",

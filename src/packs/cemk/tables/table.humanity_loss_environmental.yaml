@@ -1,0 +1,135 @@
+_id: 6HIQuBdnqbXdvfpj
+_key: "!tables!6HIQuBdnqbXdvfpj"
+description: Long-Term Environmental Humanity Loss effects (CEMK Rule Book, p. 29).
+displayRoll: true
+flags:
+  cyberpunk-red-blackwall:
+    _migration:
+      current: 51
+      previous: "50"
+folder: null
+formula: 1d9
+img: icons/svg/d20-grey.svg
+name: "CEMK: Humanity Loss (Monthly Environmental)"
+ownership:
+  default: 0
+replacement: true
+results:
+  - _id: G6gEk26AEjxi5LVe
+    _key: "!tables.results!6HIQuBdnqbXdvfpj.G6gEk26AEjxi5LVe"
+    _stats: {}
+    description: 1d6 Humanity Loss
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: 1d6 Loss — Kibble Lifestyle
+    range:
+      - 1
+      - 1
+    type: text
+    weight: 1
+  - _id: RPewhP62pGItBIN4
+    _key: "!tables.results!6HIQuBdnqbXdvfpj.RPewhP62pGItBIN4"
+    _stats: {}
+    description: 1d6 Humanity Loss
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: 1d6 Loss — Non-Fresh Food + Major City Info Overload
+    range:
+      - 2
+      - 2
+    type: text
+    weight: 1
+  - _id: nhzNF5iJJklL87Fx
+    _key: "!tables.results!6HIQuBdnqbXdvfpj.nhzNF5iJJklL87Fx"
+    _stats: {}
+    description: 1d6 Humanity Loss
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: 1d6 Loss — Slept in Cube Hotel
+    range:
+      - 3
+      - 3
+    type: text
+    weight: 1
+  - _id: D4PIpJsBtD7A9DVK
+    _key: "!tables.results!6HIQuBdnqbXdvfpj.D4PIpJsBtD7A9DVK"
+    _stats: {}
+    description: 1d6 Humanity Loss
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: 1d6 Loss — Worked for a Corp
+    range:
+      - 4
+      - 4
+    type: text
+    weight: 1
+  - _id: yD6UFCZ06gQ6o4fE
+    _key: "!tables.results!6HIQuBdnqbXdvfpj.yD6UFCZ06gQ6o4fE"
+    _stats: {}
+    description: 1d6 Humanity Loss
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: 1d6 Loss — Loved One Died (No Ceremony)
+    range:
+      - 5
+      - 5
+    type: text
+    weight: 1
+  - _id: 1j9olr317qiXCZ8H
+    _key: "!tables.results!6HIQuBdnqbXdvfpj.1j9olr317qiXCZ8H"
+    _stats: {}
+    description: 1d6 Humanity Loss
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: 1d6 Loss — Mortally Wounded 1x or Seriously Wounded 3x+
+    range:
+      - 6
+      - 6
+    type: text
+    weight: 1
+  - _id: 4vLXD5JjReOz2xQX
+    _key: "!tables.results!6HIQuBdnqbXdvfpj.4vLXD5JjReOz2xQX"
+    _stats: {}
+    description: 2d6 Humanity Loss
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: 2d6 Loss — Imprisoned > 1 Week
+    range:
+      - 7
+      - 7
+    type: text
+    weight: 1
+  - _id: S9PYGIFZgCyvnXix
+    _key: "!tables.results!6HIQuBdnqbXdvfpj.S9PYGIFZgCyvnXix"
+    _stats: {}
+    description: 2d6 Humanity Loss
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: 2d6 Loss — Experienced Starvation
+    range:
+      - 8
+      - 8
+    type: text
+    weight: 1
+  - _id: 1h2bKiQCXbrOChB7
+    _key: "!tables.results!6HIQuBdnqbXdvfpj.1h2bKiQCXbrOChB7"
+    _stats: {}
+    description: 3d6 Humanity Loss
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: 3d6 Loss — Trapped in War Zone > 1 Week
+    range:
+      - 9
+      - 9
+    type: text
+    weight: 1
+sort: 0

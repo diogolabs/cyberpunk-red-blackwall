@@ -180,5 +180,10 @@ export default function preloadHandlebarsTemplates() {
     // Dialog: Companion Importer
     `systems/${game.system.id}/templates/dialog/cpr-companion-importer.hbs`,
     `systems/${game.system.id}/templates/dialog/cpr-importer-item-picker.hbs`,
+
+    // Apps: CEMK (2070s) Settings & Trackers
+    `systems/${game.system.id}/templates/apps/settings/era-settings.hbs`,
+    `systems/${game.system.id}/templates/apps/quickhacking-console.hbs`,
+    `systems/${game.system.id}/templates/apps/humanity-tracker.hbs`,
   ]);
 }

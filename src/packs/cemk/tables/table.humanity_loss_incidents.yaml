@@ -1,0 +1,187 @@
+_id: aEnAyo22ykGje37N
+_key: "!tables!aEnAyo22ykGje37N"
+description: Mental Trauma Humanity Loss incident examples from CEMK Rule Book (p. 28).
+displayRoll: true
+flags:
+  cyberpunk-red-blackwall:
+    _migration:
+      current: 51
+      previous: "50"
+folder: null
+formula: 1d13
+img: icons/svg/d20-grey.svg
+name: "CEMK: Humanity Loss Incidents"
+ownership:
+  default: 0
+replacement: true
+results:
+  - _id: MG84Dip4blaEV2Bj
+    _key: "!tables.results!aEnAyo22ykGje37N.MG84Dip4blaEV2Bj"
+    _stats: {}
+    description: 1d6 Humanity Loss
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: 1d6 Loss — Witnessing Torture
+    range:
+      - 1
+      - 1
+    type: text
+    weight: 1
+  - _id: SqvCMTiP5sYJGZAW
+    _key: "!tables.results!aEnAyo22ykGje37N.SqvCMTiP5sYJGZAW"
+    _stats: {}
+    description: 1d6 Humanity Loss
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: 1d6 Loss — Murderous Ideation
+    range:
+      - 2
+      - 2
+    type: text
+    weight: 1
+  - _id: FFtKD59s23aWdRiK
+    _key: "!tables.results!aEnAyo22ykGje37N.FFtKD59s23aWdRiK"
+    _stats: {}
+    description: 1d6 Humanity Loss
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: 1d6 Loss — Credible Death Threat (First Time)
+    range:
+      - 3
+      - 3
+    type: text
+    weight: 1
+  - _id: mWEZUmDfjhurQVgZ
+    _key: "!tables.results!aEnAyo22ykGje37N.mWEZUmDfjhurQVgZ"
+    _stats: {}
+    description: 1d6 Humanity Loss
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: 1d6 Loss — Treated Unjustly by Justice System
+    range:
+      - 4
+      - 4
+    type: text
+    weight: 1
+  - _id: Hz65Y1AIkGlO7PW3
+    _key: "!tables.results!aEnAyo22ykGje37N.Hz65Y1AIkGlO7PW3"
+    _stats: {}
+    description: 1d6 Humanity Loss
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: 1d6 Loss — Successfully Robbed
+    range:
+      - 5
+      - 5
+    type: text
+    weight: 1
+  - _id: vSodcXT2ZldNgXoI
+    _key: "!tables.results!aEnAyo22ykGje37N.vSodcXT2ZldNgXoI"
+    _stats: {}
+    description: 1d6 Humanity Loss
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: 1d6 Loss — Witnessing Gruesome Killing
+    range:
+      - 6
+      - 6
+    type: text
+    weight: 1
+  - _id: 7nAVyIxd9uR1Sa88
+    _key: "!tables.results!aEnAyo22ykGje37N.7nAVyIxd9uR1Sa88"
+    _stats: {}
+    description: 1d6 Humanity Loss
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: 1d6 Loss — Killing for the First Time
+    range:
+      - 7
+      - 7
+    type: text
+    weight: 1
+  - _id: BNjhhp731rrK3AE5
+    _key: "!tables.results!aEnAyo22ykGje37N.BNjhhp731rrK3AE5"
+    _stats: {}
+    description: 2d6 Humanity Loss
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: 2d6 Loss — Participating in Torture
+    range:
+      - 8
+      - 8
+    type: text
+    weight: 1
+  - _id: lfP3bID6t6w1NHOr
+    _key: "!tables.results!aEnAyo22ykGje37N.lfP3bID6t6w1NHOr"
+    _stats: {}
+    description: 2d6 Humanity Loss
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: 2d6 Loss — Extreme Physical or Mental Trauma
+    range:
+      - 9
+      - 9
+    type: text
+    weight: 1
+  - _id: GrzpZbXoQ3EcgZ3j
+    _key: "!tables.results!aEnAyo22ykGje37N.GrzpZbXoQ3EcgZ3j"
+    _stats: {}
+    description: 2d6 Humanity Loss
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: 2d6 Loss — Loved One Dies Away from You
+    range:
+      - 10
+      - 10
+    type: text
+    weight: 1
+  - _id: Gc04rfEgFxaIN66c
+    _key: "!tables.results!aEnAyo22ykGje37N.Gc04rfEgFxaIN66c"
+    _stats: {}
+    description: 3d6 Humanity Loss
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: 3d6 Loss — Being Tortured
+    range:
+      - 11
+      - 11
+    type: text
+    weight: 1
+  - _id: 88L6kF18wPsBcRYh
+    _key: "!tables.results!aEnAyo22ykGje37N.88L6kF18wPsBcRYh"
+    _stats: {}
+    description: 3d6 Humanity Loss
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: 3d6 Loss — Murder of an Innocent
+    range:
+      - 12
+      - 12
+    type: text
+    weight: 1
+  - _id: VAtsENejcC1f88Z5
+    _key: "!tables.results!aEnAyo22ykGje37N.VAtsENejcC1f88Z5"
+    _stats: {}
+    description: 3d6 Humanity Loss
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: 3d6 Loss — Witnessing Violent Death of Loved One
+    range:
+      - 13
+      - 13
+    type: text
+    weight: 1
+sort: 0

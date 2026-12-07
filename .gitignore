@@ -1,6 +1,7 @@
 # Local reference originals (never committed)
 Originals/
 documentos/
+documentos-referência/
 
 # Build & local Foundry config
 dist/

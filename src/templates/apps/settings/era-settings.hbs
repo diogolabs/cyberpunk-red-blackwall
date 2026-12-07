@@ -1,0 +1,55 @@
+<section class="standard-form scrollable">
+  <p class="hint">{{localize "CPR.settings.eraMenu.desc"}}</p>
+
+  <div class="form-group">
+    <label>{{localize "CPR.settings.campaignEra.name"}}</label>
+    <div class="form-fields">
+      <select name="campaignEra">
+        {{selectOptions eraChoices selected=campaignEra localize=true}}
+      </select>
+    </div>
+    <p class="hint">{{localize "CPR.settings.campaignEra.hint"}}</p>
+  </div>
+
+  <hr />
+
+  <div class="form-group">
+    <label>{{localize "CPR.settings.cemkNeuroport.name"}}</label>
+    <div class="form-fields">
+      <input type="checkbox" name="cemkNeuroport" {{checked cemkNeuroport}} />
+    </div>
+    <p class="hint">{{localize "CPR.settings.cemkNeuroport.hint"}}</p>
+  </div>
+
+  <div class="form-group">
+    <label>{{localize "CPR.settings.cemkFirearms.name"}}</label>
+    <div class="form-fields">
+      <input type="checkbox" name="cemkFirearms" {{checked cemkFirearms}} />
+    </div>
+    <p class="hint">{{localize "CPR.settings.cemkFirearms.hint"}}</p>
+  </div>
+
+  <div class="form-group">
+    <label>{{localize "CPR.settings.cemkQuickhacking.name"}}</label>
+    <div class="form-fields">
+      <input type="checkbox" name="cemkQuickhacking" {{checked cemkQuickhacking}} />
+    </div>
+    <p class="hint">{{localize "CPR.settings.cemkQuickhacking.hint"}}</p>
+  </div>
+
+  <div class="form-group">
+    <label>{{localize "CPR.settings.cemkHumanityRules.name"}}</label>
+    <div class="form-fields">
+      <input type="checkbox" name="cemkHumanityRules" {{checked cemkHumanityRules}} />
+    </div>
+    <p class="hint">{{localize "CPR.settings.cemkHumanityRules.hint"}}</p>
+  </div>
+
+  <div class="form-group">
+    <label>{{localize "CPR.settings.cemkRoleTweaks.name"}}</label>
+    <div class="form-fields">
+      <input type="checkbox" name="cemkRoleTweaks" {{checked cemkRoleTweaks}} />
+    </div>
+    <p class="hint">{{localize "CPR.settings.cemkRoleTweaks.hint"}}</p>
+  </div>
+</section>

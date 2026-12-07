@@ -1,0 +1,47 @@
+_id: i52EAS75k0THdGgs
+_key: "!items!i52EAS75k0THdGgs"
+effects: []
+flags:
+  cyberpunk-red-blackwall:
+    _migration:
+      current: 51
+      previous: "50"
+folder: null
+img: systems/cyberpunk-red-blackwall/icons/compendium/programs/eraser.svg
+name: Shard Ejection
+ownership:
+  default: 0
+sort: 0
+system:
+  atk: 0
+  blackIceType: antipersonnel
+  class: quickhack
+  damage:
+    blackIce: ""
+    standard: ""
+  def: 0
+  description:
+    value: <p><strong>Advanced Quickhack (DV 12, Interface 4+):</strong> Forcibly uninstalls and ejects one piece of the target's chipware into an adjacent square (blocked by a shard slot cover or tape).</p>
+  favorite: false
+  installLocation: mall
+  interface: 4
+  isRezzed: false
+  per: 0
+  price:
+    market: 0
+  prototypeActor: ""
+  quickhackDv: 12
+  quickhackId: shardEjection
+  quickhackTier: advanced
+  revealed: true
+  rez:
+    max: 0
+    transactions: []
+    value: 0
+  size: 0
+  sources:
+    - book: Edgerunners Mission Kit
+      page: 17
+  spd: 0
+  usage: toggled
+type: program

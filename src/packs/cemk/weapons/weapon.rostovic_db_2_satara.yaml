@@ -1,0 +1,79 @@
+_id: 2WPmkrMRo8BzCIIX
+_key: "!items!2WPmkrMRo8BzCIIX"
+effects: []
+flags:
+  cyberpunk-red-blackwall:
+    _migration:
+      current: 51
+      previous: "50"
+folder: null
+img: systems/cyberpunk-red-blackwall/icons/compendium/weapons/Shotgun.svg
+name: Rostović DB-2 Satara Shotgun
+ownership:
+  default: 0
+sort: 0
+system:
+  aimedShotDamage: ""
+  ammoPerShot: 1
+  ammoVariety:
+    - shotgunSlug
+    - shotgunShell
+  attackmod: 0
+  brand: Rostović
+  canIgnoreArmor: false
+  chargePersistsTurn: false
+  chargeThroughThickCover: false
+  chargeWithoutMove: false
+  concealable:
+    concealable: false
+    isConcealed: false
+  critFailEffect: jammed
+  damage: 5d6
+  damageCrit:
+    bonus: 5
+    count: 2
+    threshold: 0
+  description:
+    value: <p>An Exotic Shotgun with a Tech Rebuild and a 2-shot capacity (one per barrel; each barrel can load a separate type of ammunition). Despite being Exotic, it can load Non-Basic Ammunition.</p>
+  dvTable: DV Shotgun (Slug)
+  equipped: owned
+  favorite: false
+  fireModes:
+    autoFire: 0
+    suppressiveFire: false
+  firearmType: tech
+  handsReq: 2
+  ignoreArmorPercent: 0
+  ignoreBelowSP: 0
+  installedItems:
+    allowed: true
+    allowedTypes:
+      - itemUpgrade
+      - ammo
+    list: []
+    slots: 0
+    usedSlots: 0
+  isCharged: false
+  isRanged: true
+  lowAmmoDamage: ""
+  magazine:
+    ammoData: null
+    max: 2
+    value: 0
+  price:
+    market: 500
+  quality: standard
+  recoilBodyReq: 0
+  recoilCritInjury: ""
+  requireFullBurst: false
+  revealed: true
+  rof: 1
+  sources:
+    - book: Edgerunners Mission Kit
+      page: 33
+  unarmedAutomaticCalculation: true
+  usage: equipped
+  usesType: magazine
+  weaponSkill: Shoulder Arms
+  weaponType: shotgun
+type: weapon

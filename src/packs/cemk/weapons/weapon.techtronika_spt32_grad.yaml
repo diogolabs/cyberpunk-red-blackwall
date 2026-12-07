@@ -1,0 +1,78 @@
+_id: 8LJ6mq06i1bwpW3A
+_key: "!items!8LJ6mq06i1bwpW3A"
+effects: []
+flags:
+  cyberpunk-red-blackwall:
+    _migration:
+      current: 51
+      previous: "50"
+folder: null
+img: systems/cyberpunk-red-blackwall/icons/compendium/weapons/SniperRifle_excellent.svg
+name: Techtronika SPT32 Grad
+ownership:
+  default: 0
+sort: 0
+system:
+  aimedShotDamage: ""
+  ammoPerShot: 1
+  ammoVariety:
+    - rifle
+  attackmod: 1
+  brand: Techtronika
+  canIgnoreArmor: false
+  chargePersistsTurn: false
+  chargeThroughThickCover: false
+  chargeWithoutMove: false
+  concealable:
+    concealable: false
+    isConcealed: false
+  critFailEffect: jammed
+  damage: 5d6
+  damageCrit:
+    bonus: 5
+    count: 2
+    threshold: 0
+  description:
+    value: <p>An Excellent Quality (+1 Attack) Exotic Sniper Rifle with a Power Rebuild. Despite being Exotic, it can load Non-Basic Ammunition. After firing, it requires an Action to cycle its bolt action before it can fire again.</p>
+  dvTable: DV Sniper Rifle
+  equipped: owned
+  favorite: false
+  fireModes:
+    autoFire: 0
+    suppressiveFire: false
+  firearmType: power
+  handsReq: 2
+  ignoreArmorPercent: 0
+  ignoreBelowSP: 0
+  installedItems:
+    allowed: true
+    allowedTypes:
+      - itemUpgrade
+      - ammo
+    list: []
+    slots: 0
+    usedSlots: 0
+  isCharged: false
+  isRanged: true
+  lowAmmoDamage: ""
+  magazine:
+    ammoData: null
+    max: 4
+    value: 0
+  price:
+    market: 500
+  quality: excellent
+  recoilBodyReq: 0
+  recoilCritInjury: ""
+  requireFullBurst: false
+  revealed: true
+  rof: 1
+  sources:
+    - book: Edgerunners Mission Kit
+      page: 33
+  unarmedAutomaticCalculation: true
+  usage: equipped
+  usesType: magazine
+  weaponSkill: Shoulder Arms
+  weaponType: sniperRifle
+type: weapon

@@ -2,6 +2,7 @@ import { cprFormPrompt } from "../../dialog/cpr-dialog.js";
 import * as CPRRolls from "../../rolls/cpr-rolls.js";
 import CPR from "../../system/config.js";
 import SystemUtils from "../../utils/cpr-systemUtils.js";
+import { resolveSingleShotAmmo } from "../cemk-firearms.js";
 
 /**
  * The Loadable mixin is meant for items that can be loaded with something. Usually
@@ -215,14 +216,14 @@ const Loadable = function Loadable() {
    * @returns {Number} how many bullets to consume given the roll
    */
   this.bulletConsumption = function bulletConsumption(cprRoll) {
-    let bulletCount = 1;
     if (
       cprRoll instanceof CPRRolls.CPRAutofireRoll ||
       cprRoll instanceof CPRRolls.CPRSuppressiveFireRoll
     ) {
-      bulletCount = 10;
+      return 10;
     }
-    return bulletCount;
+    const burst = resolveSingleShotAmmo(this);
+    return burst.consumed;
   };
 
   /**
@@ -230,7 +231,14 @@ const Loadable = function Loadable() {
    * @returns - true or false
    */
   this.hasAmmo = function hasAmmo(cprRoll) {
-    return this.system.magazine.value - this.bulletConsumption(cprRoll) >= 0;
+    if (
+      cprRoll instanceof CPRRolls.CPRAutofireRoll ||
+      cprRoll instanceof CPRRolls.CPRSuppressiveFireRoll
+    ) {
+      return this.system.magazine.value - 10 >= 0;
+    }
+    const burst = resolveSingleShotAmmo(this);
+    return burst.canFire;
   };
 
   /**

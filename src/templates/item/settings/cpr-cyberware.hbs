@@ -14,6 +14,36 @@
     {{/if}}
   </div>
 </li>
+{{!-- CEMK Archetype Setting --}}
+<li class="item flexrow">
+  <div class="item flexrow setting-name text-nowrap">
+    {{localize "CPR.itemSheet.cyberware.cemkArchetype"}}
+  </div>
+  <div class="item flexrow setting-value text-nowrap item-end">
+    {{#if this.editable }}
+      <select name="system.cemkArchetype" data-dtype="{{item.system.cemkArchetype}}">
+        {{selectOptions (cprFindConfigObj "cyberwareArchetypes") selected=item.system.cemkArchetype localize=true}}
+      </select>
+    {{else}}
+      <span class="text-flex-end">{{localize (cprFindConfigValue "cyberwareArchetypes" item.system.cemkArchetype)}}</span>
+    {{/if}}
+  </div>
+</li>
+{{!-- Exempt Max Humanity Reduction Setting (e.g. CharGen Neuroport) --}}
+<li class="item flexrow">
+  <div class="item flexrow setting-name text-nowrap">
+    {{localize "CPR.itemSheet.cyberware.exemptMaxHumanity"}}
+  </div>
+  <div class="item flexrow setting-value text-nowrap item-end">
+    {{#if this.editable }}
+      <a class="item-checkbox" data-target="system.exemptMaxHumanity">
+        <i class="far {{#if item.system.exemptMaxHumanity}}fa-circle-check{{else}}fa-circle{{/if}}"></i>
+      </a>
+    {{else}}
+      <i class="far {{#if item.system.exemptMaxHumanity}}fa-circle-check{{else}}fa-circle{{/if}}"></i>
+    {{/if}}
+  </div>
+</li>
 {{!-- Install Location Settings --}}
 <li class="item flexrow">
   <div class="item flexrow setting-name text-nowrap">

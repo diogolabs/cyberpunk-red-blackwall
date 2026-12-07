@@ -1,0 +1,109 @@
+_id: QS7ZOxNqpDH48RR2
+_key: "!tables!QS7ZOxNqpDH48RR2"
+description: Long-Term Environmental Humanity Gain effects (CEMK Rule Book, p. 29).
+displayRoll: true
+flags:
+  cyberpunk-red-blackwall:
+    _migration:
+      current: 51
+      previous: "50"
+folder: null
+formula: 1d7
+img: icons/svg/d20-grey.svg
+name: "CEMK: Humanity Gain (Monthly Environmental)"
+ownership:
+  default: 0
+replacement: true
+results:
+  - _id: aHoMwiMSN6rl0aE4
+    _key: "!tables.results!QS7ZOxNqpDH48RR2.aHoMwiMSN6rl0aE4"
+    _stats: {}
+    description: 1d6 Humanity Gain
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: 1d6 Gain — Meaningful Interaction with True Friend
+    range:
+      - 1
+      - 1
+    type: text
+    weight: 1
+  - _id: UltBfeoyzEwsYucz
+    _key: "!tables.results!QS7ZOxNqpDH48RR2.UltBfeoyzEwsYucz"
+    _stats: {}
+    description: 1d6 Humanity Gain
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: 1d6 Gain — Interacted with Family
+    range:
+      - 2
+      - 2
+    type: text
+    weight: 1
+  - _id: vEPLyEhFslDj9A7X
+    _key: "!tables.results!QS7ZOxNqpDH48RR2.vEPLyEhFslDj9A7X"
+    _stats: {}
+    description: 1d6 Humanity Gain
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: 1d6 Gain — Took 1 Week Off to Relax
+    range:
+      - 3
+      - 3
+    type: text
+    weight: 1
+  - _id: hDugaB4gIUAXgTHm
+    _key: "!tables.results!QS7ZOxNqpDH48RR2.hDugaB4gIUAXgTHm"
+    _stats: {}
+    description: 1d6 Humanity Gain
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: 1d6 Gain — Spent Most of Month Outside Major Cities
+    range:
+      - 4
+      - 4
+    type: text
+    weight: 1
+  - _id: 0mtbHruSfz56Uqbg
+    _key: "!tables.results!QS7ZOxNqpDH48RR2.0mtbHruSfz56Uqbg"
+    _stats: {}
+    description: 2d6 Humanity Gain
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: 2d6 Gain — Fresh Food Lifestyle
+    range:
+      - 5
+      - 5
+    type: text
+    weight: 1
+  - _id: Pbo9ljga4BOYIWgH
+    _key: "!tables.results!QS7ZOxNqpDH48RR2.Pbo9ljga4BOYIWgH"
+    _stats: {}
+    description: 2d6 Humanity Gain
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: 2d6 Gain — Slept in Corporate Conapt or Better
+    range:
+      - 6
+      - 6
+    type: text
+    weight: 1
+  - _id: ekFj2wgPAkUQderD
+    _key: "!tables.results!QS7ZOxNqpDH48RR2.ekFj2wgPAkUQderD"
+    _stats: {}
+    description: 3d6 Humanity Gain
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: 3d6 Gain — Living the Good Life (4+ Gains & <3 Losses)
+    range:
+      - 7
+      - 7
+    type: text
+    weight: 1
+sort: 0

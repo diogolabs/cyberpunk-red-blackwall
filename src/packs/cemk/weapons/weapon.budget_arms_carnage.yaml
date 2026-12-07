@@ -1,0 +1,79 @@
+_id: RaqemmQxr8DHJ7S9
+_key: "!items!RaqemmQxr8DHJ7S9"
+effects: []
+flags:
+  cyberpunk-red-blackwall:
+    _migration:
+      current: 51
+      previous: "50"
+folder: null
+img: systems/cyberpunk-red-blackwall/icons/compendium/weapons/Shotgun_poor.svg
+name: Budget Arms Carnage
+ownership:
+  default: 0
+sort: 0
+system:
+  aimedShotDamage: ""
+  ammoPerShot: 1
+  ammoVariety:
+    - shotgunSlug
+    - shotgunShell
+  attackmod: 0
+  brand: Budget Arms
+  canIgnoreArmor: false
+  chargePersistsTurn: false
+  chargeThroughThickCover: false
+  chargeWithoutMove: false
+  concealable:
+    concealable: false
+    isConcealed: false
+  critFailEffect: jammed
+  damage: 5d6
+  damageCrit:
+    bonus: 5
+    count: 2
+    threshold: 0
+  description:
+    value: <p>A Poor Quality Shotgun with a Power Rebuild holding 5 rounds. When fired by a user without BODY 10 or higher, they suffer the Torn Muscle Critical Injury if they did not have it already.</p>
+  dvTable: DV Shotgun (Slug)
+  equipped: owned
+  favorite: false
+  fireModes:
+    autoFire: 0
+    suppressiveFire: false
+  firearmType: power
+  handsReq: 2
+  ignoreArmorPercent: 0
+  ignoreBelowSP: 0
+  installedItems:
+    allowed: true
+    allowedTypes:
+      - itemUpgrade
+      - ammo
+    list: []
+    slots: 0
+    usedSlots: 0
+  isCharged: false
+  isRanged: true
+  lowAmmoDamage: ""
+  magazine:
+    ammoData: null
+    max: 5
+    value: 0
+  price:
+    market: 100
+  quality: poor
+  recoilBodyReq: 10
+  recoilCritInjury: Torn Muscle
+  requireFullBurst: false
+  revealed: true
+  rof: 1
+  sources:
+    - book: Edgerunners Mission Kit
+      page: 32
+  unarmedAutomaticCalculation: true
+  usage: equipped
+  usesType: magazine
+  weaponSkill: Shoulder Arms
+  weaponType: shotgun
+type: weapon

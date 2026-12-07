@@ -12,7 +12,25 @@ const CAMELCASE_FIXES = [
   "Venture Ware",
   "Slam Dance",
 ];
-const MULTI_WORD_BRANDS = ["constitution arms", "tsunami arms"];
+const MULTI_WORD_BRANDS = [
+  "constitution arms",
+  "tsunami arms",
+  "kang tao",
+  "midnight arms",
+  "malorian arms",
+  "budget arms",
+];
+const CEMK_NAME_ALIASES = {
+  "neuroport deck port": "Neuroport Cyberdeck Port",
+  "neuroport cyberdeck": "Neuroport Cyberdeck Port",
+  "ex disk": "EX-Disk",
+  "davids sandevistan": "Experimental Sandevistan",
+  "david's sandevistan": "Experimental Sandevistan",
+  immunoblocker: "Immunoblockers",
+  "power weapon rebuild": "Power Rebuild",
+  "smart weapon rebuild": "Smart Rebuild",
+  "tech weapon rebuild": "Tech Rebuild",
+};
 
 const MULTI_WORD_REMOVE_BRAND_REGEX = new RegExp(
   `^(${MULTI_WORD_BRANDS.join("|")}) `,
@@ -67,6 +85,10 @@ export function extractItemName(item) {
  */
 export function normalizeItemName(itemName, itemType) {
   let normalized = String(itemName ?? "").trim();
+  const alias = CEMK_NAME_ALIASES[normalized.toLowerCase()];
+  if (alias) {
+    return alias;
+  }
   if (itemType === "clothing") {
     normalized = normalized.replace(SINGULAR_CLOTHING_FIX_REGEX, "$1");
   }

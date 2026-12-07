@@ -39,6 +39,13 @@ export default class CyberwareDataModel extends CPRSystemDataModel.mixin(
         isWeapon: new fields.BooleanField({ initial: false }),
         isFoundational: new fields.BooleanField({ initial: true }),
         core: new fields.BooleanField({ initial: false }),
+        exemptMaxHumanity: new fields.BooleanField({ initial: false }),
+        cemkArchetype: new fields.StringField({
+          required: false,
+          blank: true,
+          initial: "",
+          choices: Object.keys(CPR.cyberwareArchetypes),
+        }),
         humanityLoss: new fields.SchemaField({
           static: new fields.NumberField({
             required: true,

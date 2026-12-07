@@ -1,6 +1,8 @@
 import CPRActorSheet from "./cpr-actor-sheet.js";
 import CPRCyberpsychosis from "../../cyberpsychosis/cpr-cyberpsychosis.js";
+import CPRHumanityTracker from "../../cyberpsychosis/cpr-humanity-tracker.js";
 import CPRCompanionImporter from "../../importer/cpr-companion-importer.js";
+import CPRQuickhacking from "../../quickhacking/cpr-quickhacking.js";
 import CPR from "../../system/config.js";
 import Rules from "../../utils/cpr-rules.js";
 import SystemUtils from "../../utils/cpr-systemUtils.js";
@@ -120,11 +122,27 @@ export default class CPRCharacterActorSheet extends CPRActorSheet {
     this._on(".roll-cyberpsychosis", "click", () =>
       CPRCyberpsychosis.open(this.actor),
     );
+    this._on(".open-humanity-tracker", "click", () =>
+      CPRHumanityTracker.open(this.actor),
+    );
+    this._on(".open-quickhacking", "click", () =>
+      CPRQuickhacking.open(this.actor),
+    );
     this._on(".equip", "click", (event) => this._cycleEquipState(event));
     this._on(".repair", "click", (event) => this._repairArmor(event));
     this._on(".install-remove-cyberware", "click", (event) =>
       this._installUninstallCyberwareAction(event),
     );
+    this._on(".activate-cemk-cyberware", "click", (event) => {
+      const itemId = event.currentTarget.dataset.itemId;
+      const archetype = event.currentTarget.dataset.archetype;
+      const item = this.actor.getOwnedItem(itemId);
+      if (archetype === "berserk") {
+        this.actor.activateBerserkImplant(item);
+      } else if (archetype === "experimentalSandevistan") {
+        this.actor.activateExperimentalSandevistan(item);
+      }
+    });
     this._on(".set-lifepath", "click", () => this._setLifepath());
     this._on(".toggle-section-visibility", "click", (event) =>
       this._toggleSectionVisibility(event),

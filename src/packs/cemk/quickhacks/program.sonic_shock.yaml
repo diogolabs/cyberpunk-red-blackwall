@@ -1,0 +1,47 @@
+_id: 0CriKif0nff8NhqS
+_key: "!items!0CriKif0nff8NhqS"
+effects: []
+flags:
+  cyberpunk-red-blackwall:
+    _migration:
+      current: 51
+      previous: "50"
+folder: null
+img: systems/cyberpunk-red-blackwall/icons/compendium/programs/nervescrub.svg
+name: Sonic Shock
+ownership:
+  default: 0
+sort: 0
+system:
+  atk: 0
+  blackIceType: antipersonnel
+  class: quickhack
+  damage:
+    blackIce: ""
+    standard: ""
+  def: 0
+  description:
+    value: <p><strong>Simple Quickhack (DV 6, Interface 1+):</strong> Target suffers the <em>Damaged Ear</em> Critical Injury (without the 5 Bonus Damage) for 60 seconds (20 Rounds).</p>
+  favorite: false
+  installLocation: mall
+  interface: 1
+  isRezzed: false
+  per: 0
+  price:
+    market: 0
+  prototypeActor: ""
+  quickhackDv: 6
+  quickhackId: sonicShock
+  quickhackTier: simple
+  revealed: true
+  rez:
+    max: 0
+    transactions: []
+    value: 0
+  size: 0
+  sources:
+    - book: Edgerunners Mission Kit
+      page: 16
+  spd: 0
+  usage: toggled
+type: program

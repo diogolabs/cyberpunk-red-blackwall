@@ -1,0 +1,122 @@
+_id: 0Z9c7L4O5ohW9Q7v
+_key: "!tables!0Z9c7L4O5ohW9Q7v"
+description: Humanity Gain incident examples from CEMK Rule Book (p. 28).
+displayRoll: true
+flags:
+  cyberpunk-red-blackwall:
+    _migration:
+      current: 51
+      previous: "50"
+folder: null
+formula: 1d8
+img: icons/svg/d20-grey.svg
+name: "CEMK: Humanity Gain Incidents"
+ownership:
+  default: 0
+replacement: true
+results:
+  - _id: IYAoW4dV0hCtrA85
+    _key: "!tables.results!0Z9c7L4O5ohW9Q7v.IYAoW4dV0hCtrA85"
+    _stats: {}
+    description: 1d6 Humanity Gain
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: 1d6 Gain — Defeat a Hated Enemy
+    range:
+      - 1
+      - 1
+    type: text
+    weight: 1
+  - _id: 6x1aDaj6tonLm22x
+    _key: "!tables.results!0Z9c7L4O5ohW9Q7v.6x1aDaj6tonLm22x"
+    _stats: {}
+    description: 1d6 Humanity Gain
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: 1d6 Gain — Symbolic Victory / Catharsis
+    range:
+      - 2
+      - 2
+    type: text
+    weight: 1
+  - _id: x0YB2PTNT6G5dZkw
+    _key: "!tables.results!0Z9c7L4O5ohW9Q7v.x0YB2PTNT6G5dZkw"
+    _stats: {}
+    description: 1d6 Humanity Gain
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: 1d6 Gain — Reconcile with Estranged Family
+    range:
+      - 3
+      - 3
+    type: text
+    weight: 1
+  - _id: m2BLm37pEbHmcZjP
+    _key: "!tables.results!0Z9c7L4O5ohW9Q7v.m2BLm37pEbHmcZjP"
+    _stats: {}
+    description: 1d6 Humanity Gain
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: 1d6 Gain — Make a True Friend
+    range:
+      - 4
+      - 4
+    type: text
+    weight: 1
+  - _id: cE3H7hkfCB6hZnWK
+    _key: "!tables.results!0Z9c7L4O5ohW9Q7v.cE3H7hkfCB6hZnWK"
+    _stats: {}
+    description: 1d6 Humanity Gain
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: 1d6 Gain — Actions Save a Life
+    range:
+      - 5
+      - 5
+    type: text
+    weight: 1
+  - _id: OOC76DsXHrecsx4A
+    _key: "!tables.results!0Z9c7L4O5ohW9Q7v.OOC76DsXHrecsx4A"
+    _stats: {}
+    description: 2d6 Humanity Gain
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: 2d6 Gain — Weekly Party with Friends (1,000eb)
+    range:
+      - 6
+      - 6
+    type: text
+    weight: 1
+  - _id: yZx7fxuFlhoazHqA
+    _key: "!tables.results!0Z9c7L4O5ohW9Q7v.yZx7fxuFlhoazHqA"
+    _stats: {}
+    description: 3d6 Humanity Gain
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: 3d6 Gain — Major Life-Affirming Event
+    range:
+      - 7
+      - 7
+    type: text
+    weight: 1
+  - _id: HoWTNGoCoVnbVSL4
+    _key: "!tables.results!0Z9c7L4O5ohW9Q7v.HoWTNGoCoVnbVSL4"
+    _stats: {}
+    description: 3d6 Humanity Gain
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: 3d6 Gain — Monthly Hard Party (10,000eb)
+    range:
+      - 8
+      - 8
+    type: text
+    weight: 1
+sort: 0

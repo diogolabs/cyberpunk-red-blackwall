@@ -49,8 +49,8 @@
               {{localize "CPR.chat.damageApplication.rezReducedBy"}} <span class="text-semi">{{hpReduction}}</span>
             </div>
           {{else}}
-            <!--If damage is affects the brain: -->
-            {{#if brainDamage }}
+            <!--If damage affects the brain or comes from a direct-HP Quickhack: -->
+            {{#if (cprCompare brainDamage "||" quickhackDamage) }}
               <div class="text-right text-normal">
                 {{localize "CPR.chat.damageApplication.damageRolled"}} <span class="text-semi">{{damage}}</span>
               </div>

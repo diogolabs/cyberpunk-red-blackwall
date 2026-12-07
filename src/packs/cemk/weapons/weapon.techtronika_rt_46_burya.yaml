@@ -1,0 +1,78 @@
+_id: C0tj48MNGhvcVY55
+_key: "!items!C0tj48MNGhvcVY55"
+effects: []
+flags:
+  cyberpunk-red-blackwall:
+    _migration:
+      current: 51
+      previous: "50"
+folder: null
+img: systems/cyberpunk-red-blackwall/icons/compendium/weapons/veryHeavyPistol.svg
+name: Techtronika RT-46 Burya
+ownership:
+  default: 0
+sort: 0
+system:
+  aimedShotDamage: ""
+  ammoPerShot: 1
+  ammoVariety:
+    - vHeavyPistol
+  attackmod: 0
+  brand: Techtronika
+  canIgnoreArmor: false
+  chargePersistsTurn: false
+  chargeThroughThickCover: false
+  chargeWithoutMove: true
+  concealable:
+    concealable: false
+    isConcealed: false
+  critFailEffect: jammed
+  damage: 4d6
+  damageCrit:
+    bonus: 5
+    count: 2
+    threshold: 0
+  description:
+    value: <p>An Exotic Very Heavy Pistol with a Tech Rebuild and a 4-shot capacity. Can be Charged without spending a Move Action. A user without Muscle &amp; Bone Lace or a Cyberarm suffers the Broken Arm Critical Injury if they did not have it already.</p>
+  dvTable: DV Pistol
+  equipped: owned
+  favorite: false
+  fireModes:
+    autoFire: 0
+    suppressiveFire: false
+  firearmType: tech
+  handsReq: 1
+  ignoreArmorPercent: 0
+  ignoreBelowSP: 0
+  installedItems:
+    allowed: true
+    allowedTypes:
+      - itemUpgrade
+      - ammo
+    list: []
+    slots: 0
+    usedSlots: 0
+  isCharged: false
+  isRanged: true
+  lowAmmoDamage: ""
+  magazine:
+    ammoData: null
+    max: 4
+    value: 0
+  price:
+    market: 1000
+  quality: standard
+  recoilBodyReq: 0
+  recoilCritInjury: Broken Arm
+  requireFullBurst: false
+  revealed: true
+  rof: 1
+  sources:
+    - book: Edgerunners Mission Kit
+      page: 33
+  unarmedAutomaticCalculation: true
+  usage: equipped
+  usesType: magazine
+  weaponSkill: Handgun
+  weaponType: vHeavyPistol
+type: weapon

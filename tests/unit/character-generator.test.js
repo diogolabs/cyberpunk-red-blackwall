@@ -114,4 +114,25 @@ describe("CPRCharacterGenerator", () => {
     const lifepath = generateLifepath(rng);
     expect(lifepath.lifeGoals).toBeTruthy();
   });
+
+  it("supports 2070s (CEMK) era with free Neuroport and 2070s Lifepath", () => {
+    const spec = buildCharacterSpec({
+      role: "netrunner",
+      era: "2070s",
+      rng: createSeededRng(42),
+    });
+
+    expect(spec.era).toBe("2070s");
+    expect(spec.gear.cyberware).toContain("Neuroport (Character Generation)");
+    expect(spec.gear.cyberware).not.toContain("Neural Link");
+    expect(spec.gear.cyberware).not.toContain("Interface Plugs");
+    expect([
+      "Entropism",
+      "Kitsch",
+      "Neo-Militarism",
+      "Neo-Kitsch",
+      "Nomad Leathers",
+      "High Fashion",
+    ]).toContain(spec.lifepath.clothingStyle);
+  });
 });

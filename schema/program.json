@@ -43,7 +43,8 @@
             "antiprogramattacker",
             "booster",
             "defender",
-            "blackice"
+            "blackice",
+            "quickhack"
           ]
         },
         "blackIceType": {
@@ -119,6 +120,23 @@
             "transactions",
             "value"
           ]
+        },
+        "quickhackId": {
+          "type": "string"
+        },
+        "quickhackTier": {
+          "type": "string",
+          "enum": [
+            "",
+            "simple",
+            "standard",
+            "difficult",
+            "advanced"
+          ]
+        },
+        "quickhackDv": {
+          "type": "integer",
+          "minimum": 0
         }
       },
       "required": [

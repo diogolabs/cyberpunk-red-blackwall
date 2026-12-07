@@ -1,0 +1,78 @@
+_id: 94wuZDinzVNFUajN
+_key: "!items!94wuZDinzVNFUajN"
+effects: []
+flags:
+  cyberpunk-red-blackwall:
+    _migration:
+      current: 51
+      previous: "50"
+folder: null
+img: systems/cyberpunk-red-blackwall/icons/compendium/weapons/heavySMG.svg
+name: Arasaka TKI-20 Shingen
+ownership:
+  default: 0
+sort: 0
+system:
+  aimedShotDamage: ""
+  ammoPerShot: 3
+  ammoVariety:
+    - heavyPistol
+  attackmod: 0
+  brand: Arasaka
+  canIgnoreArmor: false
+  chargePersistsTurn: false
+  chargeThroughThickCover: false
+  chargeWithoutMove: false
+  concealable:
+    concealable: false
+    isConcealed: false
+  critFailEffect: jammed
+  damage: 3d6
+  damageCrit:
+    bonus: 5
+    count: 2
+    threshold: 0
+  description:
+    value: <p>A Two-Handed Exotic Heavy SMG with a Smart Rebuild capable of Autofire (x4). Its proprietary magazine holds 30 rounds. Single Shot deals 3d6 damage, expending 3 rounds per Attack Check (or empties the magazine for 2d6 if fewer than 3 remain).</p>
+  dvTable: DV SMG
+  equipped: owned
+  favorite: false
+  fireModes:
+    autoFire: 4
+    suppressiveFire: true
+  firearmType: smart
+  handsReq: 2
+  ignoreArmorPercent: 0
+  ignoreBelowSP: 0
+  installedItems:
+    allowed: true
+    allowedTypes:
+      - itemUpgrade
+      - ammo
+    list: []
+    slots: 0
+    usedSlots: 0
+  isCharged: false
+  isRanged: true
+  lowAmmoDamage: 2d6
+  magazine:
+    ammoData: null
+    max: 30
+    value: 0
+  price:
+    market: 1000
+  quality: standard
+  recoilBodyReq: 0
+  recoilCritInjury: ""
+  requireFullBurst: false
+  revealed: true
+  rof: 1
+  sources:
+    - book: Edgerunners Mission Kit
+      page: 32
+  unarmedAutomaticCalculation: true
+  usage: equipped
+  usesType: magazine
+  weaponSkill: Handgun
+  weaponType: heavySmg
+type: weapon

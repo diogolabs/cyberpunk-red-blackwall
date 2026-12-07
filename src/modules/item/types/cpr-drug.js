@@ -1,7 +1,10 @@
 import CPRItem from "../cpr-item.js";
+import CPRChat from "../../chat/cpr-chat.js";
+import * as CPRRolls from "../../rolls/cpr-rolls.js";
 import Rules from "../../utils/cpr-rules.js";
 import SystemUtils from "../../utils/cpr-systemUtils.js";
 import { cprConfirm } from "../../dialog/cpr-dialog.js";
+import { computeImmunoblockersRestore } from "../cemk-cyberware.js";
 
 /**
  * Extend the base CPRItem object with things specific to drugs and consumables.
@@ -47,6 +50,41 @@ export default class CPRDrugItem extends CPRItem {
         await this.updateEmbeddedDocuments("ActiveEffect", effectUpdates); // update AEs
       }
       await this.update({ "system.amount": newAmount }); // update the amount
+
+      // CEMK Immunoblockers (p. 30): restore 2d6 Humanity capped at Max Humanity.
+      if (this.name.toLowerCase().includes("immunoblocker")) {
+        const restoreRoll = CPRRolls.CPRRoll.create(this.name, "2d6");
+        await restoreRoll.roll();
+        const { humanity } = this.actor.system.derivedStats;
+        const { newHumanity, actualGain } = computeImmunoblockersRestore(
+          humanity.value,
+          humanity.max,
+          restoreRoll.resultTotal,
+        );
+        const transactions = [
+          ...(humanity.transactions ?? []),
+          [
+            `+${actualGain} (${newHumanity})`,
+            SystemUtils.Localize("CPR.cemk.drugs.immunoblockersReason"),
+          ],
+        ];
+        await this.actor.update({
+          "system.derivedStats.humanity.value": newHumanity,
+          "system.derivedStats.humanity.transactions": transactions,
+          "system.stats.emp.value": Math.max(0, Math.floor(newHumanity / 10)),
+        });
+        const content = `<div class="cpr-block"><p><strong>${this.actor.name}</strong> — ${SystemUtils.Format(
+          "CPR.cemk.drugs.immunoblockersRestored",
+          {
+            rolled: restoreRoll.resultTotal,
+            gained: actualGain,
+            current: newHumanity,
+          },
+        )}</p><p class="text-small">${SystemUtils.Localize(
+          "CPR.cemk.drugs.immunoblockersSecondaryNote",
+        )}</p></div>`;
+        await ChatMessage.create(CPRChat.ChatDataSetup(content));
+      }
     }
     SystemUtils.DisplayMessage(
       "notify",

@@ -97,6 +97,20 @@
       {{/with}}
     {{/if}}
 
+    {{!-- Firearm Type (CEMK 2070s: Power / Smart / Tech) --}}
+    {{#with (cprResolveFirearmType weapon) as |fType|}}
+      {{#if fType}}
+        <span class="text-pill">
+          {{localize (cprFindConfigValue "firearmTypes" fType)}}
+          {{#if (cprCompare fType "===" "tech")}}
+            {{#if ../weapon.system.isCharged}}
+              ({{localize "CPR.cemk.firearms.charged"}})
+            {{/if}}
+          {{/if}}
+        </span>
+      {{/if}}
+    {{/with}}
+
     {{!-- Hand Required --}}
     {{#if (cprApplyUpgrade weapon weapon.system.handsReq "handsReq")}}
       <span class="text-pill">
@@ -175,6 +189,16 @@
         <li class="text-padding-sides-smaller">
           {{> "systems/cyberpunk-red-blackwall/templates/actor/mixin/actions/cpr-reload-glyph.hbs" weapon}}
         </li>
+        {{#if (cprCompare (cprResolveFirearmType weapon) "===" "tech")}}
+          <li class="text-padding-sides-smaller">
+            <a class="item-action"
+               data-item-id="{{weapon.id}}"
+               data-action="toggle-charge"
+               data-tooltip="{{#if weapon.system.isCharged}}{{localize "CPR.cemk.firearms.dischargeTooltip"}}{{else}}{{localize "CPR.cemk.firearms.chargeTooltip"}}{{/if}}">
+              <i class="fas fa-bolt {{#if weapon.system.isCharged}}red-fg{{/if}}"></i>
+            </a>
+          </li>
+        {{/if}}
       </ul>
     {{/if}}
   </div>

@@ -65,6 +65,25 @@ export default class ProgramDataModel extends CPRSystemDataModel.mixin(
         min: 0,
       }),
       rez: new fields.SchemaField(HpSchema.defineSchema({ initial: 10 })),
+      // CEMK (2070s) Quickhack metadata when `class === "quickhack"`
+      quickhackId: new fields.StringField({
+        required: false,
+        blank: true,
+        initial: "",
+      }),
+      quickhackTier: new fields.StringField({
+        required: false,
+        blank: true,
+        initial: "",
+        choices: ["", ...Object.keys(CPR.quickhackTiers)],
+      }),
+      quickhackDv: new fields.NumberField({
+        required: false,
+        nullable: false,
+        integer: true,
+        initial: 0,
+        min: 0,
+      }),
     });
   }
 

@@ -37,6 +37,19 @@ globalThis.game = {
 };
 
 globalThis.foundry = {
+  applications: {
+    api: {
+      ApplicationV2: class ApplicationV2 {},
+      DialogV2: class DialogV2 {},
+      HandlebarsApplicationMixin: (Base) => class extends Base {},
+    },
+    handlebars: {
+      renderTemplate: async () => "",
+    },
+  },
+  dice: {
+    Roll: class Roll {},
+  },
   utils: {
     mergeObject: (a, b) => ({ ...a, ...b }),
     duplicate: (o) => JSON.parse(JSON.stringify(o)),

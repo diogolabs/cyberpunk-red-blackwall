@@ -1,0 +1,47 @@
+_id: vCBy0n7stBOgsZE7
+_key: "!items!vCBy0n7stBOgsZE7"
+effects: []
+flags:
+  cyberpunk-red-blackwall:
+    _migration:
+      current: 51
+      previous: "50"
+folder: null
+img: systems/cyberpunk-red-blackwall/icons/compendium/programs/vrizzbolt.svg
+name: Synapse Burnout
+ownership:
+  default: 0
+sort: 0
+system:
+  atk: 0
+  blackIceType: antipersonnel
+  class: quickhack
+  damage:
+    blackIce: ""
+    standard: 3d6
+  def: 0
+  description:
+    value: <p><strong>Difficult Quickhack (DV 10, Interface 3+):</strong> Deals <strong>3d6 direct HP damage</strong> to the Meat target. Bypasses armor, does not ablate armor, and cannot cause Critical Injuries.</p>
+  favorite: false
+  installLocation: mall
+  interface: 3
+  isRezzed: false
+  per: 0
+  price:
+    market: 0
+  prototypeActor: ""
+  quickhackDv: 10
+  quickhackId: synapseBurnout
+  quickhackTier: difficult
+  revealed: true
+  rez:
+    max: 0
+    transactions: []
+    value: 0
+  size: 0
+  sources:
+    - book: Edgerunners Mission Kit
+      page: 17
+  spd: 0
+  usage: toggled
+type: program

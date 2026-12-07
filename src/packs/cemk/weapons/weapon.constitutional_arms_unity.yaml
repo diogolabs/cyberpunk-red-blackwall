@@ -1,0 +1,78 @@
+_id: E4D7GkWI0z32lcpk
+_key: "!items!E4D7GkWI0z32lcpk"
+effects: []
+flags:
+  cyberpunk-red-blackwall:
+    _migration:
+      current: 51
+      previous: "50"
+folder: null
+img: systems/cyberpunk-red-blackwall/icons/compendium/weapons/heavyPistol.svg
+name: Constitutional Arms Unity
+ownership:
+  default: 0
+sort: 0
+system:
+  aimedShotDamage: 4d6
+  ammoPerShot: 1
+  ammoVariety:
+    - heavyPistol
+  attackmod: 0
+  brand: Constitutional Arms
+  canIgnoreArmor: false
+  chargePersistsTurn: false
+  chargeThroughThickCover: false
+  chargeWithoutMove: false
+  concealable:
+    concealable: true
+    isConcealed: false
+  critFailEffect: jammed
+  damage: 3d6
+  damageCrit:
+    bonus: 5
+    count: 2
+    threshold: 0
+  description:
+    value: <p>An Exotic Heavy Pistol with a Power Rebuild and a 12-shot capacity. When making an Aimed Shot with this weapon, its damage increases to 4d6.</p>
+  dvTable: DV Pistol
+  equipped: owned
+  favorite: false
+  fireModes:
+    autoFire: 0
+    suppressiveFire: false
+  firearmType: power
+  handsReq: 1
+  ignoreArmorPercent: 0
+  ignoreBelowSP: 0
+  installedItems:
+    allowed: true
+    allowedTypes:
+      - itemUpgrade
+      - ammo
+    list: []
+    slots: 0
+    usedSlots: 0
+  isCharged: false
+  isRanged: true
+  lowAmmoDamage: ""
+  magazine:
+    ammoData: null
+    max: 12
+    value: 0
+  price:
+    market: 500
+  quality: standard
+  recoilBodyReq: 0
+  recoilCritInjury: ""
+  requireFullBurst: false
+  revealed: true
+  rof: 2
+  sources:
+    - book: Edgerunners Mission Kit
+      page: 32
+  unarmedAutomaticCalculation: true
+  usage: equipped
+  usesType: magazine
+  weaponSkill: Handgun
+  weaponType: heavyPistol
+type: weapon

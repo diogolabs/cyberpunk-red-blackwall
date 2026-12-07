@@ -12,6 +12,13 @@ import CPRMod from "../rolls/cpr-modifiers.js";
 import { cprConfirm, cprFormPrompt } from "../dialog/cpr-dialog.js";
 import Container, { ContainerUtils } from "../item/mixins/cpr-container.js";
 import { planInstalledItemDeletion } from "../item/installed-item-deletion.js";
+import CEMKRules from "../utils/cemk-rules.js";
+import CombatUtils from "../utils/cpr-combatUtils.js";
+import {
+  buildBerserkEffectData,
+  computeExperimentalSandevistanEffects,
+  validateCyberware2070sInstall,
+} from "../item/cemk-cyberware.js";
 
 /**
  * CPRActor contains common code between mooks and characters (NPCs and players).
@@ -42,6 +49,17 @@ export default class CPRActor extends Actor {
       await SystemUtils.GetCoreSkills(),
       await SystemUtils.GetCoreCyberware(),
     );
+    // In 2070s (CEMK) campaigns, new characters receive a free CharGen Neuroport
+    // (0eb, 0 Humanity Loss, 0 Max Humanity reduction; CEMK p. 25).
+    if (data.type === "character" && CEMKRules.isNeuroportEnabled()) {
+      const neuroport = await SystemUtils.GetCompendiumDoc(
+        `${game.system.id}.cemk_cyberware`,
+        "Neuroport (Character Generation)",
+      );
+      if (neuroport) {
+        tmpItems.push(neuroport);
+      }
+    }
     const containerTypes = SystemUtils.getDocTypesFromMixin("container");
     tmpItems.forEach((item) => {
       const updatedSystem = foundry.utils.duplicate(item.system);
@@ -144,6 +162,7 @@ export default class CPRActor extends Actor {
     this.bonuses.universalDamage = 0;
     this.bonuses.universalDamageReduction = 0;
     this.bonuses.hasPainSuppression = 0;
+    this.bonuses.ignoreMortallyWoundedPenalty = 0;
     // netrunning things
     this.bonuses.speed = 0;
     this.bonuses.perception_net = 0; // beware of hacks because "perception" is also a skill
@@ -490,7 +509,10 @@ export default class CPRActor extends Actor {
     ) {
       woundStateMod = -2;
     }
-    if (this.getWoundState() === "mortallyWounded") {
+    if (
+      this.getWoundState() === "mortallyWounded" &&
+      this.bonuses.ignoreMortallyWoundedPenalty <= 0
+    ) {
       woundStateMod = -4;
     }
     return woundStateMod;
@@ -509,6 +531,17 @@ export default class CPRActor extends Actor {
    */
   async installCyberware(itemId) {
     const item = this.getOwnedItem(itemId);
+
+    const cemkCheck = validateCyberware2070sInstall(this, item, {
+      enforceNeuroport: CEMKRules.isNeuroportEnabled(),
+    });
+    if (!cemkCheck.ok) {
+      Rules.lawyer(false, cemkCheck.reasonKey);
+      return false;
+    }
+    if (cemkCheck.warnOnly && cemkCheck.reasonKey) {
+      Rules.lawyer(false, cemkCheck.reasonKey);
+    }
 
     const baseCompatibleFoundationalCyberware = this.itemTypes.cyberware.filter(
       (cw) =>
@@ -1457,7 +1490,10 @@ export default class CPRActor extends Actor {
     let takenDamage;
     let ignoreArmorEntirely = false;
     let armorSPRef;
-    const armors = location === "brain" ? [] : this.getEquippedArmors(location);
+    const armors =
+      location === "brain" || location === "quickhack"
+        ? []
+        : this.getEquippedArmors(location);
     const armorData = {
       value: 0,
       equipped: armors.length > 0,
@@ -1513,6 +1549,32 @@ export default class CPRActor extends Actor {
         totalDamageReduction,
         armorData,
         brainDamage: true,
+      });
+      return;
+    }
+
+    if (location === "quickhack") {
+      // CEMK pp. 12, 16-17: Quickhack Meat damage (Synapse Burnout, Overheat)
+      // goes directly to HP, bypasses all armor and shields, causes 0 ablation,
+      // and never inflicts Critical Injuries or critical bonus damage.
+      const currentHp = this.system.derivedStats.hp.value;
+      totalDamageDealt = damage;
+      takenDamage = Math.max(totalDamageDealt, 0);
+      await this.update({
+        "system.derivedStats.hp.value": currentHp - takenDamage,
+      });
+      CPRChat.RenderDamageApplicationCard({
+        actor: this,
+        name: targetName,
+        damage,
+        bonusDamage: 0,
+        hpReduction: takenDamage,
+        totalDamageDealt,
+        location,
+        totalDamageReduction: 0,
+        armorData,
+        ablation: 0,
+        quickhackDamage: true,
       });
       return;
     }
@@ -1700,8 +1762,12 @@ export default class CPRActor extends Actor {
     } else {
       await this.update({ "system.derivedStats.hp.value": maxHp });
     }
-    await this._ablateArmor(location, -ablation);
-    await this._ablateArmor("shield", -shieldAblation);
+    if (location === "head" || location === "body") {
+      await this._ablateArmor(location, -ablation);
+    }
+    if (shieldAblation) {
+      await this._ablateArmor("shield", -shieldAblation);
+    }
   }
 
   /**
@@ -1868,6 +1934,9 @@ export default class CPRActor extends Actor {
       (cw) => cw.system.isInstalledInActor,
     );
     installedCyberware.forEach((cyberware) => {
+      if (cyberware.system.exemptMaxHumanity) {
+        return;
+      }
       if (cyberware.system.type === "borgware") {
         cyberwarePenalty += 4;
       } else if (parseInt(cyberware.system.humanityLoss.static, 10) > 0) {
@@ -1959,6 +2028,95 @@ export default class CPRActor extends Actor {
    */
   setLifepath(lifepathData) {
     return this.update({ "system.lifepath": lifepathData });
+  }
+
+  /**
+   * Activate a CEMK Berserk Implant (CEMK p. 34): applies a 20-round Active Effect
+   * suppressing Seriously Wounded and Mortally Wounded check penalties (Death Saves
+   * still apply).
+   *
+   * @param {CPRItem} [item]
+   * @returns {Promise<object>}
+   */
+  async activateBerserkImplant(item) {
+    const effectData = buildBerserkEffectData(item?.uuid ?? this.uuid);
+    await this.createEmbeddedDocuments("ActiveEffect", [effectData]);
+    const content = `<div class="cpr-block"><p><strong>${this.name}</strong> — ${SystemUtils.Localize(
+      "CPR.cemk.cyberware.berserkActivated",
+    )}</p></div>`;
+    await ChatMessage.create(CPRChat.ChatDataSetup(content));
+    return effectData;
+  }
+
+  /**
+   * Activate David's Experimental Sandevistan (CEMK p. 34):
+   *  - Rolls 2d6 Humanity Loss and applies it to the actor.
+   *  - If already at negative Humanity, inflicts direct HP damage equal to HL rolled.
+   *  - Moves the actor to the top of active combat Initiative Queue.
+   *
+   * @param {CPRItem} [item]
+   * @returns {Promise<object>}
+   */
+  async activateExperimentalSandevistan(item) {
+    const hlRoll = CPRRolls.CPRHumanityLossRoll.create(
+      item?.name || "David's Experimental Sandevistan",
+      "2d6",
+    );
+    await hlRoll.roll();
+    hlRoll.entityData = { actor: this.id, static: false };
+    await CPRChat.RenderRollCard(hlRoll);
+
+    const currentHumanity = this.system.derivedStats.humanity.value;
+    const outcome = computeExperimentalSandevistanEffects(
+      currentHumanity,
+      hlRoll.resultTotal,
+    );
+
+    const updates = {
+      "system.derivedStats.humanity.value": outcome.newHumanity,
+      "system.stats.emp.value": Math.max(
+        0,
+        Math.floor(outcome.newHumanity / 10),
+      ),
+    };
+    if (outcome.directHpDamage > 0) {
+      updates["system.derivedStats.hp.value"] = Math.max(
+        0,
+        this.system.derivedStats.hp.value - outcome.directHpDamage,
+      );
+    }
+    await this.update(updates);
+
+    // Move to top of active combat Initiative Queue if in combat.
+    if (game.combat) {
+      const combatant = game.combat.combatants.find(
+        (c) => c.actor?.id === this.id,
+      );
+      if (combatant) {
+        const bestInit = CombatUtils.GetBestInit() ?? 30;
+        if (combatant.initiative !== bestInit) {
+          await combatant.update({ initiative: bestInit + 1 });
+        }
+      }
+    }
+
+    if (outcome.triggersExtremeCyberpsychosis) {
+      Rules.lawyer(false, "CPR.messages.youCyberpsycho");
+    }
+
+    const damageNote =
+      outcome.directHpDamage > 0
+        ? `<p><strong>${SystemUtils.Format(
+            "CPR.cemk.cyberware.sandevistanNegativeHumanityDamage",
+            { damage: outcome.directHpDamage },
+          )}</strong></p>`
+        : "";
+    const content = `<div class="cpr-block"><p><strong>${this.name}</strong> — ${SystemUtils.Format(
+      "CPR.cemk.cyberware.sandevistanActivated",
+      { loss: hlRoll.resultTotal },
+    )}</p>${damageNote}</div>`;
+    await ChatMessage.create(CPRChat.ChatDataSetup(content));
+    return outcome;
   }
 
   /** MOOK SPECIFIC CODE */

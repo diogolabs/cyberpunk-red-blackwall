@@ -2,6 +2,15 @@ import * as CPRRolls from "../../rolls/cpr-rolls.js";
 import Rules from "../../utils/cpr-rules.js";
 import CPRMod from "../../rolls/cpr-modifiers.js";
 import SystemUtils from "../../utils/cpr-systemUtils.js";
+import {
+  checkRecoilCriticalInjury,
+  computePowerCritBonus,
+  computeTechChargeEffects,
+  extractCarryOverPenalties,
+  hasSmartgunInterface,
+  resolveFirearmType,
+  resolveSingleShotAmmo,
+} from "../cemk-firearms.js";
 
 /**
  * The Attackable mixin is for items that can be attacked with, usually guns and
@@ -30,6 +39,9 @@ const Attackable = function Attackable() {
         break;
       case "measure-dv":
         return this._setDvTable(actor, this.system.dvTable);
+      case "toggle-charge":
+        await this.update({ "system.isCharged": !this.system.isCharged });
+        return this;
       default:
     }
     if (this.actor) {
@@ -48,6 +60,26 @@ const Attackable = function Attackable() {
   this.dischargeItem = function dischargeItem(cprRoll) {
     const discharged = this.bulletConsumption(cprRoll);
     this.setWeaponAmmo(`${-discharged}`);
+
+    // Discharge a charged Tech Weapon after firing unless its charge persists
+    // for the rest of the turn (e.g. Militech M-76e Omaha).
+    if (this.system.isCharged && !this.system.chargePersistsTurn) {
+      this.update({ "system.isCharged": false });
+    }
+
+    // Warn when a high-recoil CEMK weapon triggers a Critical Injury on firing.
+    if (this.actor) {
+      const recoilInjury = checkRecoilCriticalInjury(this, this.actor);
+      if (recoilInjury) {
+        SystemUtils.DisplayMessage(
+          "warn",
+          SystemUtils.Format("CPR.cemk.firearms.warn.recoilInjury", {
+            weapon: this.name,
+            injury: recoilInjury,
+          }),
+        );
+      }
+    }
   };
 
   /**
@@ -261,6 +293,49 @@ const Attackable = function Attackable() {
         this.hasAmmo(cprRoll),
         "CPR.messages.weaponAttackOutOfBullets",
       );
+
+      // CEMK (2070s) firearm metadata & Smart Weapon interface check
+      const firearmType = resolveFirearmType(this);
+      if (firearmType) {
+        cprRoll.rollCardExtraArgs.firearmType = firearmType;
+      }
+      if (firearmType === "smart") {
+        if (!hasSmartgunInterface(actor)) {
+          Rules.lawyer(false, "CPR.cemk.firearms.warn.smartRequiresInterface");
+        }
+        // Native Smart Weapons (without a Smart Rebuild upgrade already adding +1)
+        // gain +1 to Ranged Attack checks (CEMK p. 8).
+        const hasSmartRebuild = (this.system.installedUpgrades ?? []).some(
+          (u) => u.system?.rebuildType === "smart",
+        );
+        if (!hasSmartRebuild && cprWeaponData.attackmod === 0) {
+          cprRoll.addMod([
+            {
+              value: 1,
+              source: SystemUtils.Localize("CPR.global.firearmType.smart"),
+              category: "combat",
+              key: "bonuses.universalAttack",
+            },
+          ]);
+        }
+      }
+      if (firearmType === "tech" && cprWeaponData.isCharged) {
+        cprRoll.rollCardExtraArgs.isCharged = true;
+        cprRoll.rollCardExtraArgs.throughThinCover = true;
+        cprRoll.rollCardExtraArgs.throughThickCover = Boolean(
+          cprWeaponData.chargeThroughThickCover,
+        );
+      }
+      const loadedAmmoType = this._getLoadedAmmoProp("type");
+      if (loadedAmmoType) {
+        cprRoll.rollCardExtraArgs.ammoType = loadedAmmoType;
+      }
+      if (loadedAmmoType === "improvedSmart" && firearmType === "smart") {
+        cprRoll.rollCardExtraArgs.improvedSmartReroll = true;
+        cprRoll.rollCardExtraArgs.carryOverPenalties = JSON.stringify(
+          extractCarryOverPenalties(cprRoll.mods, cprRoll.additionalMods),
+        );
+      }
     }
     return cprRoll;
   };
@@ -301,19 +376,46 @@ const Attackable = function Attackable() {
     // the datamodel knobs can't express.
     const weaponCrit = cprWeaponData.damageCrit ?? {};
     const ammoCrit = this._getLoadedAmmoProp("overrides")?.crit;
+    const firearmType = resolveFirearmType(this);
+    const upgradeCritBonus = SystemUtils.hasMixin(this.type, "upgradable")
+      ? this.getTotalUpgradeValues("damageCritBonus").value
+      : 0;
+    // Avoid double-counting +5 if Power Rebuild already contributed +5 via damageCritBonus.
+    const powerExtraBonus =
+      firearmType === "power" && upgradeCritBonus === 0
+        ? computePowerCritBonus(0, "power", 0)
+        : upgradeCritBonus;
+    const baseCritBonus =
+      ammoCrit?.override === true ? ammoCrit.bonus : (weaponCrit.bonus ?? 5);
     const critConfig =
       ammoCrit?.override === true
         ? {
             threshold: ammoCrit.threshold,
             count: ammoCrit.count,
-            bonus: ammoCrit.bonus,
+            bonus: baseCritBonus + powerExtraBonus,
           }
         : {
             threshold: weaponCrit.threshold ?? 0,
             count: weaponCrit.count ?? 2,
-            bonus: weaponCrit.bonus ?? 5,
+            bonus: baseCritBonus + powerExtraBonus,
           };
     Hooks.callAll("cprDamageCrit", { item: this, actor, config: critConfig });
+
+    // Constitutional Arms Unity & CEMK low-ammo burst fallback (CEMK p. 31-32)
+    if (type === CPRRolls.rollTypes.AIMED && cprWeaponData.aimedShotDamage) {
+      damage = cprWeaponData.aimedShotDamage;
+    } else if (
+      cprWeaponData.isRanged &&
+      type !== CPRRolls.rollTypes.AUTOFIRE &&
+      cprWeaponData.lowAmmoDamage
+    ) {
+      const burstInfo = resolveSingleShotAmmo(this, undefined, {
+        isAimed: type === CPRRolls.rollTypes.AIMED,
+      });
+      if (burstInfo.useLowAmmoDamage) {
+        damage = burstInfo.effectiveDamage;
+      }
+    }
 
     const cprRoll = CPRRolls.CPRDamageRoll.create(
       rollName,
@@ -372,8 +474,19 @@ const Attackable = function Attackable() {
       }
     }
 
-    cprRoll.rollCardExtraArgs.ignoreArmorPercent =
-      cprWeaponData.ignoreArmorPercent;
+    const techEffects = computeTechChargeEffects(this);
+    cprRoll.rollCardExtraArgs.ignoreArmorPercent = techEffects.active
+      ? techEffects.ignoreArmorPercent
+      : cprWeaponData.ignoreArmorPercent;
+    if (techEffects.active) {
+      cprRoll.rollCardExtraArgs.isCharged = true;
+      cprRoll.rollCardExtraArgs.throughThinCover = techEffects.throughThinCover;
+      cprRoll.rollCardExtraArgs.throughThickCover =
+        techEffects.throughThickCover;
+    }
+    if (firearmType) {
+      cprRoll.rollCardExtraArgs.firearmType = firearmType;
+    }
 
     cprRoll.rollCardExtraArgs.ignoreBelowSP = cprWeaponData.ignoreBelowSP;
 

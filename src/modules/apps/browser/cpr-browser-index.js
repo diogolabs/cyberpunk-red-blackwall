@@ -88,6 +88,11 @@ export default class CPRBrowserIndex {
     "system.sdp",
     "system.seats",
     "system.speedCombat",
+    "system.firearmType",
+    "system.rebuildType",
+    "system.cemkArchetype",
+    "system.quickhackTier",
+    "system.quickhackDv",
   ];
 
   /** Index fields requested from compendium packs for Actors. */

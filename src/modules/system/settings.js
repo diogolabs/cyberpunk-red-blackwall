@@ -4,6 +4,7 @@ import CPRBrowserCompendiaSettings from "../apps/settings/cpr-browser-compendia-
 import CPRBrowserIndex from "../apps/browser/cpr-browser-index.js";
 import CPRDocumentBrowser from "../apps/browser/cpr-document-browser.js";
 import CPRHomebrewSettings from "../apps/cpr-homebrew-settings.js";
+import CPREraSettings from "../apps/settings/cpr-era-settings.js";
 import LOGGER from "../utils/cpr-logger.js";
 import SystemUtils from "../utils/cpr-systemUtils.js";
 import ModuleMigrationSettings from "../apps/settings/module-migration-settings.js";
@@ -168,6 +169,74 @@ const registerSystemSettings = () => {
     icon: "fa-solid fa-diagram-next",
     type: ModuleMigrationSettings,
     restricted: true, // Don't show to non GMs.
+  });
+
+  // Campaign Era & CEMK (2070s) Rules — opens an app holding era preset & granular 2070s toggles.
+  game.settings.registerMenu(game.system.id, "eraSettingsMenu", {
+    name: "CPR.settings.eraMenu.name",
+    label: "CPR.settings.eraMenu.button",
+    hint: "CPR.settings.eraMenu.hint",
+    icon: "fa-solid fa-microchip",
+    type: CPREraSettings,
+    restricted: true,
+  });
+
+  game.settings.register(game.system.id, "campaignEra", {
+    name: "CPR.settings.campaignEra.name",
+    hint: "CPR.settings.campaignEra.hint",
+    scope: "world",
+    config: false,
+    type: String,
+    choices: CPR.campaignEras,
+    default: "2045",
+    onChange: (value) => {
+      LOGGER.log(`Changed campaignEra to ${value}`);
+    },
+  });
+
+  game.settings.register(game.system.id, "cemkNeuroport", {
+    name: "CPR.settings.cemkNeuroport.name",
+    hint: "CPR.settings.cemkNeuroport.hint",
+    scope: "world",
+    config: false,
+    type: Boolean,
+    default: false,
+  });
+
+  game.settings.register(game.system.id, "cemkFirearms", {
+    name: "CPR.settings.cemkFirearms.name",
+    hint: "CPR.settings.cemkFirearms.hint",
+    scope: "world",
+    config: false,
+    type: Boolean,
+    default: false,
+  });
+
+  game.settings.register(game.system.id, "cemkQuickhacking", {
+    name: "CPR.settings.cemkQuickhacking.name",
+    hint: "CPR.settings.cemkQuickhacking.hint",
+    scope: "world",
+    config: false,
+    type: Boolean,
+    default: false,
+  });
+
+  game.settings.register(game.system.id, "cemkHumanityRules", {
+    name: "CPR.settings.cemkHumanityRules.name",
+    hint: "CPR.settings.cemkHumanityRules.hint",
+    scope: "world",
+    config: false,
+    type: Boolean,
+    default: false,
+  });
+
+  game.settings.register(game.system.id, "cemkRoleTweaks", {
+    name: "CPR.settings.cemkRoleTweaks.name",
+    hint: "CPR.settings.cemkRoleTweaks.hint",
+    scope: "world",
+    config: false,
+    type: Boolean,
+    default: false,
   });
 
   // Homebrew Rules — opens an app holding optional, non-RAW rule toggles.

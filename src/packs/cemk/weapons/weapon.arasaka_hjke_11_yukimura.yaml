@@ -1,0 +1,78 @@
+_id: xcDWlRzvzl9gbQQL
+_key: "!items!xcDWlRzvzl9gbQQL"
+effects: []
+flags:
+  cyberpunk-red-blackwall:
+    _migration:
+      current: 51
+      previous: "50"
+folder: null
+img: systems/cyberpunk-red-blackwall/icons/compendium/weapons/SMG.svg
+name: Arasaka HJKE-11 Yukimura
+ownership:
+  default: 0
+sort: 0
+system:
+  aimedShotDamage: ""
+  ammoPerShot: 3
+  ammoVariety:
+    - medPistol
+  attackmod: 0
+  brand: Arasaka
+  canIgnoreArmor: false
+  chargePersistsTurn: false
+  chargeThroughThickCover: false
+  chargeWithoutMove: false
+  concealable:
+    concealable: true
+    isConcealed: false
+  critFailEffect: jammed
+  damage: 3d6
+  damageCrit:
+    bonus: 5
+    count: 2
+    threshold: 0
+  description:
+    value: <p>An Exotic SMG with a Smart Rebuild (+1 to Attack, can load Improved Smart Ammunition). When fired in Single Shot, it deals 3d6 damage and expends 3 rounds per Attack Check. If fewer than 3 rounds remain, it empties the magazine and deals 2d6 damage instead.</p>
+  dvTable: DV SMG
+  equipped: owned
+  favorite: false
+  fireModes:
+    autoFire: 3
+    suppressiveFire: true
+  firearmType: smart
+  handsReq: 1
+  ignoreArmorPercent: 0
+  ignoreBelowSP: 0
+  installedItems:
+    allowed: true
+    allowedTypes:
+      - itemUpgrade
+      - ammo
+    list: []
+    slots: 0
+    usedSlots: 0
+  isCharged: false
+  isRanged: true
+  lowAmmoDamage: 2d6
+  magazine:
+    ammoData: null
+    max: 30
+    value: 0
+  price:
+    market: 500
+  quality: standard
+  recoilBodyReq: 0
+  recoilCritInjury: ""
+  requireFullBurst: false
+  revealed: true
+  rof: 1
+  sources:
+    - book: Edgerunners Mission Kit
+      page: 31
+  unarmedAutomaticCalculation: true
+  usage: equipped
+  usesType: magazine
+  weaponSkill: Handgun
+  weaponType: smg
+type: weapon

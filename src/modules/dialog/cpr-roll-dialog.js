@@ -1,6 +1,10 @@
 import CPR from "../system/config.js";
 import CPRMod from "../rolls/cpr-modifiers.js";
 import SystemUtils from "../utils/cpr-systemUtils.js";
+import {
+  computeRicochetPenalty,
+  resolveFirearmType,
+} from "../item/cemk-firearms.js";
 
 const { ApplicationV2, HandlebarsApplicationMixin } = foundry.applications.api;
 
@@ -119,6 +123,24 @@ export class CPRRollDialog extends HandlebarsApplicationMixin(ApplicationV2) {
       this.item,
       this.actor,
     );
+    // Offer CEMK Power Weapon Ricochet (-4, ignored on Aimed Shot) on attack rolls.
+    if (
+      this.item &&
+      this.prototypeChain.includes("CPRAttackRoll") &&
+      resolveFirearmType(this.item) === "power"
+    ) {
+      const isAimed = this.prototypeChain.includes("CPRAimedAttackRoll");
+      const ricochetValue = computeRicochetPenalty(true, isAimed);
+      data.filteredMods.push({
+        id: "cemk-power-ricochet",
+        source: SystemUtils.Localize("CPR.cemk.firearms.ricochetMod"),
+        value: ricochetValue,
+        isSituational: true,
+        onByDefault: false,
+        category: "combat",
+        key: "bonuses.universalAttack",
+      });
+    }
     this.filteredMods = data.filteredMods;
 
     let totalMods = 0;

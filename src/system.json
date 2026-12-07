@@ -1,11 +1,11 @@
 {
-  "version": "0.2.0",
+  "version": "0.3.0",
   "flags": {
     "featureVideoURL": ""
   },
   "id": "cyberpunk-red-blackwall",
   "title": "Cyberpunk RED - Blackwall",
-  "description": "Alternative Cyberpunk RED game system for Foundry VTT (v13 & v14), unifying Cyberpunk RED Core, Cyberpsychosis Flare, and Companion Importer.",
+  "description": "Alternative Cyberpunk RED game system for Foundry VTT (v13 & v14), unifying Cyberpunk RED Core, Edgerunners Mission Kit (2070s), Cyberpsychosis Flare, and Companion Importer.",
   "compatibility": {
     "minimum": 13,
     "verified": 14,
@@ -85,6 +85,19 @@
         "core_upgrades",
         "core_vehicles",
         "core_weapons"
+      ]
+    },
+    {
+      "name": "Cyberpunk RED: 2070s (CEMK)",
+      "sorting": "m",
+      "packs": [
+        "cemk_weapons",
+        "cemk_cyberware",
+        "cemk_upgrades",
+        "cemk_ammo",
+        "cemk_drugs",
+        "cemk_quickhacks",
+        "cemk_tables"
       ]
     },
     {
@@ -242,6 +255,66 @@
       "path": "packs/core/weapons",
       "system": "cyberpunk-red-blackwall",
       "banner": "systems/cyberpunk-red-blackwall/images/compendium-banner.webp"
+    },
+    {
+      "label": "CEMK Weapons (2070s)",
+      "type": "Item",
+      "name": "cemk_weapons",
+      "path": "packs/cemk/weapons",
+      "system": "cyberpunk-red-blackwall",
+      "banner": "systems/cyberpunk-red-blackwall/images/compendium-banner.webp"
+    },
+    {
+      "label": "CEMK Cyberware (2070s)",
+      "type": "Item",
+      "name": "cemk_cyberware",
+      "path": "packs/cemk/cyberware",
+      "system": "cyberpunk-red-blackwall",
+      "banner": "systems/cyberpunk-red-blackwall/images/compendium-banner.webp"
+    },
+    {
+      "label": "CEMK Upgrades & Rebuilds (2070s)",
+      "type": "Item",
+      "name": "cemk_upgrades",
+      "path": "packs/cemk/upgrades",
+      "system": "cyberpunk-red-blackwall",
+      "banner": "systems/cyberpunk-red-blackwall/images/compendium-banner.webp"
+    },
+    {
+      "label": "CEMK Ammo (2070s)",
+      "type": "Item",
+      "name": "cemk_ammo",
+      "path": "packs/cemk/ammo",
+      "system": "cyberpunk-red-blackwall",
+      "banner": "systems/cyberpunk-red-blackwall/images/compendium-banner.webp"
+    },
+    {
+      "label": "CEMK Drugs (2070s)",
+      "type": "Item",
+      "name": "cemk_drugs",
+      "path": "packs/cemk/drugs",
+      "system": "cyberpunk-red-blackwall",
+      "banner": "systems/cyberpunk-red-blackwall/images/compendium-banner.webp"
+    },
+    {
+      "label": "CEMK Quickhacks (2070s)",
+      "type": "Item",
+      "name": "cemk_quickhacks",
+      "path": "packs/cemk/quickhacks",
+      "system": "cyberpunk-red-blackwall",
+      "banner": "systems/cyberpunk-red-blackwall/images/compendium-banner.webp"
+    },
+    {
+      "label": "CEMK Tables (2070s)",
+      "type": "RollTable",
+      "name": "cemk_tables",
+      "path": "packs/cemk/tables",
+      "system": "cyberpunk-red-blackwall",
+      "banner": "systems/cyberpunk-red-blackwall/images/compendium-banner.webp",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
     },
     {
       "label": "Critical Injury Tables",

@@ -1,0 +1,33 @@
+_id: yzM3GmkIDglR7iE5
+_key: "!items!yzM3GmkIDglR7iE5"
+effects: []
+flags:
+  cyberpunk-red-blackwall:
+    _migration:
+      current: 51
+      previous: "50"
+folder: null
+img: systems/cyberpunk-red-blackwall/icons/compendium/drugs/generic_pharmaceuticals.svg
+name: Immunoblockers
+ownership:
+  default: 0
+sort: 0
+system:
+  amount: 1
+  brand: ""
+  concealable:
+    concealable: true
+    isConcealed: false
+  consumed: None
+  description:
+    value: "<p><strong>Primary Effect:</strong> Restores [[/r 2d6 #Immunoblockers Humanity]]{2d6} Humanity (cannot exceed Maximum Humanity allowed via therapy). Lasts 1 month, though stressful moments may cause it to wear off early.</p><p><strong>Secondary Effect (DV 21):</strong> Not technically addictive. On failure, Humanity gained via the drug is lost and the user suffers -2 to all Checks for 60 seconds (20 Rounds). If they do not inject 2 doses as an Action within 60 seconds, they suffer 4d6 Humanity Loss (does not reduce Max Humanity). Negative Humanity triggers Extreme Cyberpsychosis (GM may grant +2 to Checks while active).</p>"
+  equipped: owned
+  favorite: false
+  price:
+    market: 100
+  revealed: true
+  sources:
+    - book: Edgerunners Mission Kit
+      page: 30
+  usage: snorted
+type: drug

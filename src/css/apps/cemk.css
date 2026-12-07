@@ -1,0 +1,87 @@
+/* CEMK (2070s) Applications: Quickhacking Console, Humanity Tracker, Era Settings */
+
+.cpr-quickhacking-console,
+.cpr-humanity-tracker,
+.cpr-era-settings {
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem;
+  padding: 0.5rem;
+}
+
+.cpr-quickhacking-console .qh-header,
+.cpr-quickhacking-console .qh-target-panel,
+.cpr-humanity-tracker .ht-header,
+.cpr-humanity-tracker .ht-section {
+  border: 0.0625rem solid var(--cpr-color-medium-grey);
+  border-radius: 0.25rem;
+  padding: 0.5rem;
+}
+
+.cpr-quickhacking-console .qh-header,
+.cpr-quickhacking-console .qh-target-row,
+.cpr-quickhacking-console .qh-row,
+.cpr-humanity-tracker .ht-row {
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.cpr-quickhacking-console .qh-badge,
+.cpr-humanity-tracker .ht-badge,
+.cpr-quickhacking-console .qh-floor-pill {
+  display: inline-block;
+  padding: 0.1rem 0.4rem;
+  border-radius: 0.1875rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  border: 0.0625rem solid currentcolor;
+  margin-left: 0.25rem;
+}
+
+.cpr-quickhacking-console .qh-dmg {
+  color: var(--cpr-color-red);
+}
+
+.cpr-quickhacking-console .qh-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.375rem;
+  max-height: 26.25rem;
+  overflow-y: auto;
+}
+
+.cpr-quickhacking-console .qh-row {
+  border-bottom: 0.0625rem solid var(--cpr-color-medium-grey);
+  padding: 0.35rem 0;
+}
+
+.cpr-quickhacking-console .qh-row.qh-locked {
+  opacity: 0.55;
+}
+
+.cpr-quickhacking-console .qh-actions {
+  display: flex;
+  gap: 0.25rem;
+  flex: 0 0 auto;
+}
+
+.cpr-humanity-tracker .ht-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+}
+
+.cpr-humanity-tracker .ht-check {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.35rem;
+  margin-bottom: 0.25rem;
+  cursor: pointer;
+}
+
+.cpr-humanity-tracker .ht-footer {
+  margin-top: 0.5rem;
+  display: flex;
+  justify-content: flex-end;
+}

@@ -1,0 +1,47 @@
+_id: rB17LBOVti7CZ1K0
+_key: "!items!rB17LBOVti7CZ1K0"
+effects: []
+flags:
+  cyberpunk-red-blackwall:
+    _migration:
+      current: 51
+      previous: "50"
+folder: null
+img: systems/cyberpunk-red-blackwall/icons/compendium/programs/hellbolt.svg
+name: Overheat
+ownership:
+  default: 0
+sort: 0
+system:
+  atk: 0
+  blackIceType: antipersonnel
+  class: quickhack
+  damage:
+    blackIce: ""
+    standard: "4"
+  def: 0
+  description:
+    value: <p><strong>Standard Quickhack (DV 8, Interface 2+):</strong> Target catches fire and takes <strong>4 HP direct damage</strong> at the end of their Turn until extinguished (bypasses armor, does not ablate armor, cannot cause Critical Injuries). Extinguishing takes an Action (ROF 1) on the target's Turn.</p>
+  favorite: false
+  installLocation: mall
+  interface: 2
+  isRezzed: false
+  per: 0
+  price:
+    market: 0
+  prototypeActor: ""
+  quickhackDv: 8
+  quickhackId: overheat
+  quickhackTier: standard
+  revealed: true
+  rez:
+    max: 0
+    transactions: []
+    value: 0
+  size: 0
+  sources:
+    - book: Edgerunners Mission Kit
+      page: 16
+  spd: 0
+  usage: toggled
+type: program

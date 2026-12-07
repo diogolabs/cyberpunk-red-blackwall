@@ -1,0 +1,47 @@
+_id: yPEhxZ2OtigxLmUL
+_key: "!items!yPEhxZ2OtigxLmUL"
+effects: []
+flags:
+  cyberpunk-red-blackwall:
+    _migration:
+      current: 51
+      previous: "50"
+folder: null
+img: systems/cyberpunk-red-blackwall/icons/compendium/programs/worm.svg
+name: Slow
+ownership:
+  default: 0
+sort: 0
+system:
+  atk: 0
+  blackIceType: antipersonnel
+  class: quickhack
+  damage:
+    blackIce: ""
+    standard: ""
+  def: 0
+  description:
+    value: <p><strong>Difficult Quickhack (DV 10, Interface 3+):</strong> Target's MOVE is lowered by 1d6 for 60 seconds (20 Rounds). If reduced to 0 MOVE, they cannot take a Move Action.</p>
+  favorite: false
+  installLocation: mall
+  interface: 3
+  isRezzed: false
+  per: 0
+  price:
+    market: 0
+  prototypeActor: ""
+  quickhackDv: 10
+  quickhackId: slow
+  quickhackTier: difficult
+  revealed: true
+  rez:
+    max: 0
+    transactions: []
+    value: 0
+  size: 0
+  sources:
+    - book: Edgerunners Mission Kit
+      page: 17
+  spd: 0
+  usage: toggled
+type: program

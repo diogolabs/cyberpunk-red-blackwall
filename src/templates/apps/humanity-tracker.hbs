@@ -1,0 +1,73 @@
+<section class="cpr-humanity-tracker">
+  <header class="ht-header flexrow">
+    <div>
+      <strong>{{actor.name}}</strong>
+      <span class="ht-badge">{{localize "CPR.characterSheet.leftPane.humanity"}}: {{humanity.value}} / {{humanity.max}}</span>
+      <span class="ht-badge">EMP: {{emp.value}} / {{emp.max}}</span>
+    </div>
+  </header>
+
+  <section class="ht-section">
+    <h3>{{localize "CPR.humanityTracker.incidentsHeading"}}</h3>
+    <div class="ht-grid">
+      <div class="ht-col">
+        <h4>{{localize "CPR.humanityTracker.lossHeading"}}</h4>
+        {{#each lossIncidents as |inc|}}
+          <div class="ht-row flexrow">
+            <span class="text-small">{{localize inc.labelKey}}</span>
+            <button type="button"
+                    data-action="applyIncident"
+                    data-incident-id="{{inc.id}}"
+                    class="ht-btn ht-loss">
+              -{{inc.formula}}
+            </button>
+          </div>
+        {{/each}}
+      </div>
+      <div class="ht-col">
+        <h4>{{localize "CPR.humanityTracker.gainHeading"}}</h4>
+        {{#each gainIncidents as |inc|}}
+          <div class="ht-row flexrow">
+            <span class="text-small">{{localize inc.labelKey}}</span>
+            <button type="button"
+                    data-action="applyIncident"
+                    data-incident-id="{{inc.id}}"
+                    class="ht-btn ht-gain">
+              +{{inc.formula}}
+            </button>
+          </div>
+        {{/each}}
+      </div>
+    </div>
+  </section>
+
+  <section class="ht-section">
+    <h3>{{localize "CPR.humanityTracker.monthlyTitle"}}</h3>
+    <p class="text-small">{{localize "CPR.humanityTracker.livingGoodLifeHint"}}</p>
+    <div class="ht-grid">
+      <div class="ht-col">
+        <h4>{{localize "CPR.humanityTracker.envLossHeading"}}</h4>
+        {{#each lossEnvironmental as |env|}}
+          <label class="ht-check text-small">
+            <input type="checkbox" name="envLoss" value="{{env.id}}" {{#if env.checked}}checked{{/if}} />
+            <span>[{{env.formula}}] {{localize env.labelKey}}</span>
+          </label>
+        {{/each}}
+      </div>
+      <div class="ht-col">
+        <h4>{{localize "CPR.humanityTracker.envGainHeading"}}</h4>
+        {{#each gainEnvironmental as |env|}}
+          <label class="ht-check text-small">
+            <input type="checkbox" name="envGain" value="{{env.id}}" {{#if env.checked}}checked{{/if}} />
+            <span>[{{env.formula}}] {{localize env.labelKey}}</span>
+          </label>
+        {{/each}}
+      </div>
+    </div>
+    <footer class="ht-footer">
+      <button type="button" data-action="runMonthly" class="ht-btn ht-primary">
+        <i class="fas fa-calendar-check"></i> {{localize "CPR.humanityTracker.runMonthlyButton"}}
+      </button>
+    </footer>
+  </section>
+</section>

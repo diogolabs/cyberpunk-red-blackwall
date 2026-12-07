@@ -1,0 +1,78 @@
+_id: S474k01hJlh6dfHh
+_key: "!items!S474k01hJlh6dfHh"
+effects: []
+flags:
+  cyberpunk-red-blackwall:
+    _migration:
+      current: 51
+      previous: "50"
+folder: null
+img: systems/cyberpunk-red-blackwall/icons/compendium/weapons/AssaultRifle.svg
+name: Arasaka HJSH-18 Masamune
+ownership:
+  default: 0
+sort: 0
+system:
+  aimedShotDamage: ""
+  ammoPerShot: 3
+  ammoVariety:
+    - rifle
+  attackmod: 0
+  brand: Arasaka
+  canIgnoreArmor: false
+  chargePersistsTurn: false
+  chargeThroughThickCover: false
+  chargeWithoutMove: false
+  concealable:
+    concealable: false
+    isConcealed: false
+  critFailEffect: jammed
+  damage: 5d6
+  damageCrit:
+    bonus: 5
+    count: 2
+    threshold: 0
+  description:
+    value: <p>An Exotic Assault Rifle with a Power Rebuild (+5 extra Critical Injury bonus damage; can ricochet shots at -4). Its proprietary magazine holds 24 rounds. Single Shot deals 5d6 damage, expending 3 rounds per Attack Check (or empties the magazine for 4d6 if fewer than 3 remain).</p>
+  dvTable: DV Assault Rifle
+  equipped: owned
+  favorite: false
+  fireModes:
+    autoFire: 4
+    suppressiveFire: true
+  firearmType: power
+  handsReq: 2
+  ignoreArmorPercent: 0
+  ignoreBelowSP: 0
+  installedItems:
+    allowed: true
+    allowedTypes:
+      - itemUpgrade
+      - ammo
+    list: []
+    slots: 0
+    usedSlots: 0
+  isCharged: false
+  isRanged: true
+  lowAmmoDamage: 4d6
+  magazine:
+    ammoData: null
+    max: 24
+    value: 0
+  price:
+    market: 500
+  quality: standard
+  recoilBodyReq: 0
+  recoilCritInjury: ""
+  requireFullBurst: false
+  revealed: true
+  rof: 1
+  sources:
+    - book: Edgerunners Mission Kit
+      page: 32
+  unarmedAutomaticCalculation: true
+  usage: equipped
+  usesType: magazine
+  weaponSkill: Shoulder Arms
+  weaponType: assaultRifle
+type: weapon

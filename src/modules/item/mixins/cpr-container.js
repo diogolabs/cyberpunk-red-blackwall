@@ -1,6 +1,7 @@
 import LOGGER from "../../utils/cpr-logger.js";
 import SystemUtils from "../../utils/cpr-systemUtils.js";
 import { cprFormPrompt } from "../../dialog/cpr-dialog.js";
+import { validateRebuildInstall } from "../cemk-firearms.js";
 
 export class ContainerUtils {
   /**
@@ -232,6 +233,24 @@ const Container = function Container() {
           }),
         );
         result = false;
+      }
+
+      if (this.type === "weapon") {
+        const existingUpgrades = this.getInstalledItems("itemUpgrade");
+        for (const candidate of itemList) {
+          const check = validateRebuildInstall(
+            this,
+            candidate,
+            existingUpgrades,
+          );
+          if (!check.ok) {
+            SystemUtils.DisplayMessage(
+              "error",
+              SystemUtils.Localize(check.reasonKey),
+            );
+            result = false;
+          }
+        }
       }
     }
 

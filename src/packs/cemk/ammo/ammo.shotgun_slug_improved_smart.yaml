@@ -1,0 +1,48 @@
+_id: nCRJAgaBCmsAu2Oe
+_key: "!items!nCRJAgaBCmsAu2Oe"
+effects: []
+flags:
+  cyberpunk-red-blackwall:
+    _migration:
+      current: 51
+      previous: "50"
+folder: null
+img: systems/cyberpunk-red-blackwall/icons/compendium/ammo/shotgun_slug_smart.svg
+name: Shotgun Slug (Improved Smart)
+ownership:
+  default: 0
+sort: 0
+system:
+  ablationValue: 1
+  amount: 10
+  brand: ""
+  concealable:
+    concealable: true
+    isConcealed: false
+  description:
+    value: <p>Only operates in a <strong>Smart Weapon</strong> (does not operate in a 2045 Smartgun Link). Ignores all penalties from darkness, smoke, fog, or visual obscurement. If you miss a Ranged Attack DV by 5 or less, immediately attempt a second roll using <strong>14 + 1d10</strong> (you may add LUCK; all penalties from the first shot carry over).</p>
+  favorite: false
+  installLocation: mall
+  overrides:
+    autofire:
+      minimum: 3
+      mode: none
+      value: -1
+    crit:
+      bonus: 5
+      count: 2
+      override: false
+      threshold: 0
+    damage:
+      minimum: 1d6
+      mode: none
+      value: 3d6
+  price:
+    market: 50
+  size: 0
+  sources:
+    - book: Edgerunners Mission Kit
+      page: 31
+  type: improvedSmart
+  variety: shotgunSlug
+type: ammo

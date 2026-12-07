@@ -1,0 +1,75 @@
+_id: 5LkYakdL7QWya4Dk
+_key: "!items!5LkYakdL7QWya4Dk"
+effects: []
+flags:
+  cyberpunk-red-blackwall:
+    _migration:
+      current: 51
+      previous: "50"
+folder: null
+img: systems/cyberpunk-red-blackwall/icons/compendium/cyberware/sandevistan.svg
+name: David's Experimental Sandevistan
+ownership:
+  default: 0
+sort: 0
+system:
+  ammoVariety: []
+  attackmod: 0
+  brand: ""
+  canIgnoreArmor: true
+  cemkArchetype: experimentalSandevistan
+  concealable:
+    concealable: false
+    isConcealed: false
+  core: false
+  critFailEffect: jammed
+  damage: 1d6
+  damageCrit:
+    bonus: 5
+    count: 2
+    threshold: 0
+  description:
+    value: "<p>Neuralware Option / Borgware / Speedware (requires 2 Neuralware Option Slots; limit 1 Speedware). Activating requires no Action and inflicts <strong>2d6 Humanity Loss</strong>: immediately moves user to the top of the Initiative Queue and grants an additional Move or other Action if activated on their Turn. If activated at negative Humanity, user takes HP damage equal to the Humanity Loss rolled (bypasses armor, no ablation) and enters Extreme Cyberpsychosis.</p>"
+  dvTable: ""
+  exemptMaxHumanity: false
+  favorite: false
+  fireModes:
+    autoFire: 0
+    suppressiveFire: false
+  humanityLoss:
+    roll: 4d6
+    static: 14
+  ignoreArmorPercent: 50
+  ignoreBelowSP: 0
+  installLocation: hospital
+  installedItems:
+    allowed: false
+    allowedTypes:
+      - cyberware
+    list: []
+    slots: 0
+    usedSlots: 0
+  isElectronic: true
+  isFoundational: false
+  isRanged: false
+  isWeapon: false
+  magazine:
+    ammoData: null
+    max: 0
+    value: 0
+  price:
+    market: 250000
+  providesHardening: false
+  revealed: true
+  rof: 1
+  size: 2
+  sources:
+    - book: Edgerunners Mission Kit
+      page: 34
+  type: borgware
+  unarmedAutomaticCalculation: false
+  usage: installed
+  usesType: magazine
+  weaponSkill: Melee Weapon
+  weaponType: heavyMelee
+type: cyberware

@@ -20,10 +20,26 @@
            data-interface-ability="{{ia}}"
            data-cyberdeck-id="{{../fightData.cyberdeck.id}}"
            data-tooltip="{{localize "CPR.characterSheet.bottomPane.fight.clickToPerformAction"}}">
-          {{localize intAbility}}
+          {{#if (cprCompare (cprCemkSetting "cemkQuickhacking") "&&" (cprCompare ia "===" "backdoor")) }}
+            {{localize "CPR.quickhacking.breach"}}
+          {{else}}
+            {{localize intAbility}}
+          {{/if}}
+          {{#if (cprCompare (cprCemkSetting "cemkQuickhacking") "&&" (cprCompare ia "===" "scanner")) }}
+            <span class="text-smallest">({{localize "CPR.quickhacking.netActionBadge"}})</span>
+          {{/if}}
         </a>
       </li>
     {{/each}}
+    {{#if (cprCemkSetting "cemkQuickhacking") }}
+      <hr/>
+      <li class="items-header text-padding-left-smallest flexrow">
+        <a class="open-quickhacking"
+           data-tooltip="{{localize "CPR.quickhacking.openConsoleTooltip"}}">
+          <i class="fas fa-terminal"></i> {{localize "CPR.quickhacking.title"}}
+        </a>
+      </li>
+    {{/if}}
     <hr/>
     <li class="items-header text-padding-left-smallest flexrow">
       <a class="rollable"
