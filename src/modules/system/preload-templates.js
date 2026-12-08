@@ -4,6 +4,7 @@ export default function preloadHandlebarsTemplates() {
   LOGGER.log("Calling Preload Handlebars");
   return foundry.applications.handlebars.loadTemplates([
     // Actor: Character - Left Pane
+    `systems/${game.system.id}/templates/actor/cpr-companion-character-sheet.hbs`,
     `systems/${game.system.id}/templates/actor/character/cpr-left-pane.hbs`,
     `systems/${game.system.id}/templates/actor/character/left-pane/cpr-left-pane-info.hbs`,
     `systems/${game.system.id}/templates/actor/character/left-pane/cpr-left-pane-stats.hbs`,

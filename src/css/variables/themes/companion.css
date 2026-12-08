@@ -1,0 +1,115 @@
+/*
+ * Cyberpunk RED Companion — Dark / Crimson theme ("companion")
+ * High-contrast dark-first palette inspired by cyberpunkred.com.
+ */
+html[data-cpr-theme="companion"] {
+  --cpr-color-scheme: dark;
+
+  /* Core Companion Palette */
+  --cpr-companion-bg: #0c0d10;
+  --cpr-companion-surface: #14171d;
+  --cpr-companion-surface-elevated: #1c2029;
+  --cpr-companion-surface-hover: #242936;
+  --cpr-companion-border: #2c313d;
+  --cpr-companion-border-strong: #464e61;
+  --cpr-companion-accent: #e5192e;
+  --cpr-companion-accent-soft: rgb(229 25 46 / 18%);
+  --cpr-companion-accent-hover: #ff2e44;
+  --cpr-companion-cyan: #21d4fd;
+  --cpr-companion-amber: #f59e0b;
+  --cpr-companion-green: #22c55e;
+  --cpr-companion-text: #f1f5f9;
+  --cpr-companion-text-muted: #94a3b8;
+
+  /* Map to System Tokens */
+  --cpr-color-red: var(--cpr-companion-accent);
+  --cpr-color-white: var(--cpr-companion-text);
+  --cpr-color-near-black: var(--cpr-companion-bg);
+  --cpr-color-off-black: var(--cpr-companion-surface);
+  --cpr-color-dark-grey: var(--cpr-companion-surface-elevated);
+  --cpr-color-medium-grey: var(--cpr-companion-border-strong);
+  --cpr-color-light-grey: var(--cpr-companion-text-muted);
+
+  /* Backgrounds */
+  --cpr-background-border: var(--cpr-companion-accent);
+  --cpr-background-box: var(--cpr-companion-surface);
+  --cpr-background-chat-border: var(--cpr-companion-border);
+  --cpr-background-chat-card-block-before: var(--cpr-companion-surface-elevated);
+  --cpr-background-chat-card-block: var(--cpr-companion-accent);
+  --cpr-background-chat-card: var(--cpr-companion-surface);
+  --cpr-background-code: var(--cpr-companion-surface-elevated);
+  --cpr-background-content-link: var(--cpr-companion-surface-elevated);
+  --cpr-background-cyberdeck-section-header: var(--cpr-companion-surface-elevated);
+  --cpr-background-dialog-border: var(--cpr-companion-accent);
+  --cpr-background-dialog-hr-gradient-end: var(--cpr-companion-bg);
+  --cpr-background-dialog-hr-gradient-middle: var(--cpr-companion-accent);
+  --cpr-background-dialog-hr-gradient-start: var(--cpr-companion-bg);
+  --cpr-background-dialog-selected: var(--cpr-companion-accent-soft);
+  --cpr-background-editor-button-active: var(--cpr-companion-accent);
+  --cpr-background-editor-button-hover: var(--cpr-companion-surface-hover);
+  --cpr-background-editor-button-selected: var(--cpr-companion-surface-elevated);
+  --cpr-background-editor-button: var(--cpr-companion-border);
+  --cpr-background-editor-header: var(--cpr-companion-bg);
+  --cpr-background-foundry-button: var(--cpr-companion-surface-elevated);
+  --cpr-background-foundry-hover: var(--cpr-companion-accent);
+  --cpr-background-foundry-input: var(--cpr-companion-surface-elevated);
+  --cpr-background-header: var(--cpr-companion-bg);
+  --cpr-background-journal-blockquote: var(--cpr-companion-surface-elevated);
+  --cpr-background-pill: var(--cpr-companion-surface-elevated);
+  --cpr-background-row-even: var(--cpr-companion-surface);
+  --cpr-background-row-odd: var(--cpr-companion-surface-elevated);
+  --cpr-background-tab-active: var(--cpr-companion-accent);
+  --cpr-background-tab-inactive: var(--cpr-companion-bg);
+  --cpr-background-tab-underlay: var(--cpr-companion-border);
+  --cpr-background-toggle-checked: var(--cpr-companion-accent);
+  --cpr-background-window: var(--cpr-companion-bg);
+
+  /* UI Colors */
+  --cpr-checkbox-disabled-color: var(--cpr-companion-border-strong);
+  --cpr-checkbox-unchecked-color: var(--cpr-companion-text-muted);
+
+  /* Chips */
+  --cpr-chip-blue: #3b82f6;
+  --cpr-chip-gray: var(--cpr-chip-grey);
+  --cpr-chip-green: var(--cpr-companion-green);
+  --cpr-chip-grey: #64748b;
+  --cpr-chip-pink: #ec4899;
+  --cpr-chip-red: var(--cpr-companion-accent);
+  --cpr-chip-yellow: var(--cpr-companion-amber);
+
+  /* Text Colors */
+  --cpr-text-chat-failure: var(--cpr-companion-accent);
+  --cpr-text-chat-normal: var(--cpr-companion-text);
+  --cpr-text-chat-success: var(--cpr-companion-green);
+  --cpr-text-content-link-icon: var(--cpr-companion-text);
+  --cpr-text-dir-list: var(--cpr-companion-text);
+  --cpr-text-editor-button: var(--cpr-companion-text);
+  --cpr-text-editor-header: var(--cpr-companion-text);
+  --cpr-text-foundry-hint: var(--cpr-companion-text-muted);
+  --cpr-text-foundry-hover: var(--cpr-companion-text);
+  --cpr-text-foundry-input: var(--cpr-companion-text);
+  --cpr-text-header-arrow: var(--cpr-companion-accent);
+  --cpr-text-header-line-box: var(--cpr-companion-border-strong);
+  --cpr-text-header-line: var(--cpr-companion-accent);
+  --cpr-text-header: var(--cpr-companion-text);
+  --cpr-text-hint: var(--cpr-companion-text-muted);
+  --cpr-text-icon-dimmed: var(--cpr-companion-border-strong);
+  --cpr-text-icon-highlight: var(--cpr-companion-accent);
+  --cpr-text-icon-normal: var(--cpr-companion-text);
+  --cpr-text-input: var(--cpr-companion-text);
+  --cpr-text-mook-normal: var(--cpr-companion-text);
+  --cpr-text-normal: var(--cpr-companion-text);
+  --cpr-text-placeholder: var(--cpr-companion-text-muted);
+  --cpr-text-pill: var(--cpr-companion-text);
+  --cpr-text-tab-normal: var(--cpr-companion-text);
+  --cpr-text-window: var(--cpr-companion-text);
+
+  /* Foundry overrides */
+  --color-border-light-1: var(--cpr-companion-border);
+  --color-border-light-primary: var(--cpr-companion-border-strong);
+  --color-shadow-primary: var(--cpr-companion-accent);
+
+  /* Icon Colors */
+  --cpr-icon-actor-image-overlay-border: var(--cpr-companion-accent);
+  --cpr-icon-actor-image-overlay: var(--cpr-companion-text);
+}

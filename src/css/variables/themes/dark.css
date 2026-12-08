@@ -84,4 +84,17 @@ html[data-cpr-theme="dark"] {
   /* Icon Colors */
   --cpr-icon-actor-image-overlay-border: #3b444b;
   --cpr-icon-actor-image-overlay: var(--cpr-color-white);
+
+  /* Companion Sheet Tokens for classic dark theme */
+  --cpr-companion-bg: #121617;
+  --cpr-companion-surface: #1d2426;
+  --cpr-companion-surface-elevated: #283236;
+  --cpr-companion-surface-hover: #334045;
+  --cpr-companion-border: #3b444b;
+  --cpr-companion-border-strong: #52606d;
+  --cpr-companion-accent: #c62828;
+  --cpr-companion-accent-soft: rgb(198 40 40 / 20%);
+  --cpr-companion-accent-hover: #e53935;
+  --cpr-companion-text: var(--cpr-dark-text-main);
+  --cpr-companion-text-muted: #9aa5b1;
 }

@@ -4,6 +4,7 @@ import CPRActiveEffectSheet from "./modules/cpr-active-effect-sheet.js";
 import { actorConstructor, itemConstructor } from "./modules/entity-factory.js";
 import CPRBlackIceActorSheet from "./modules/actor/sheet/cpr-black-ice-sheet.js";
 import CPRCharacterActorSheet from "./modules/actor/sheet/cpr-character-sheet.js";
+import CPRCompanionCharacterSheet from "./modules/actor/sheet/cpr-companion-character-sheet.js";
 import CPRContainerActorSheet from "./modules/actor/sheet/cpr-container-sheet.js";
 import CPRDemonActorSheet from "./modules/actor/sheet/cpr-demon-sheet.js";
 import CPRMookActorSheet from "./modules/actor/sheet/cpr-mook-sheet.js";
@@ -70,10 +71,18 @@ Hooks.once("init", async () => {
   // Register Actor Sheet Application Classes
   // (Foundry v13 registers no "core" default sheet for Actor/Item, so there is
   // nothing to unregister — our sheets are the defaults via makeDefault.)
+  Actors.registerSheet(game.system.id, CPRCompanionCharacterSheet, {
+    label: SystemUtils.Localize("CPR.sheets.companionCharacterSheet"),
+    types: ["character"],
+    makeDefault: true,
+  });
+  Actors.registerSheet(game.system.id, CPRCompanionCharacterSheet, {
+    label: SystemUtils.Localize("CPR.sheets.companionCharacterSheet"),
+    types: ["mook"],
+  });
   Actors.registerSheet(game.system.id, CPRCharacterActorSheet, {
     label: SystemUtils.Localize("CPR.sheets.characterSheet"),
     types: ["character"],
-    makeDefault: true,
   });
   Actors.registerSheet(game.system.id, CPRCharacterActorSheet, {
     label: SystemUtils.Localize("CPR.sheets.characterSheet"),
@@ -131,6 +140,7 @@ Hooks.once("init", async () => {
       CPRActiveEffectSheet,
       CPRBlackIceActorSheet,
       CPRCharacterActorSheet,
+      CPRCompanionCharacterSheet,
       CPRContainerActorSheet,
       CPRDemonActorSheet,
       CPRMookActorSheet,

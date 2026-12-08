@@ -936,6 +936,7 @@ CPR.defaultSituationalMods = {
 };
 
 CPR.themes = {
+  companion: "CPR.settings.theme.name.companion",
   auto: "CPR.settings.theme.name.auto",
   light: "CPR.settings.theme.name.light",
   dark: "CPR.settings.theme.name.dark",

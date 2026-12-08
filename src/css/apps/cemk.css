@@ -85,3 +85,24 @@
   display: flex;
   justify-content: flex-end;
 }
+
+@media (width <= 48rem) {
+  .cpr-quickhacking-app,
+  .cpr-humanity-tracker-app,
+  #cpr-era-config {
+    width: 100vw;
+    max-width: 100vw;
+    max-height: 100dvh;
+  }
+
+  .cpr-humanity-tracker .ht-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cpr-quickhacking-console .qh-header,
+  .cpr-quickhacking-console .qh-target-row,
+  .cpr-quickhacking-console .qh-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}

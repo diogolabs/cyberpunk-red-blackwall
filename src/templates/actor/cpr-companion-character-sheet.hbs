@@ -1,0 +1,390 @@
+<div class="actor-sheet companion-character">
+  {{!-- Top Identity & Vitals Header --}}
+  <header class="companion-header">
+    <div class="companion-identity">
+      <div class="companion-avatar">
+        <img class="profile-img"
+             src="{{actor.img}}"
+             data-action="editImage"
+             data-edit="img"
+             data-tooltip="{{actor.name}}"/>
+        {{#if isHardened.value }}
+          <i class="fa-solid fa-shield companion-hardened-badge"
+             data-tooltip="{{localize 'CPR.characterSheet.leftPane.hardened.reasons.isHardened'}}"></i>
+        {{/if}}
+      </div>
+      <div class="companion-identity-fields">
+        <input class="companion-handle"
+               name="name"
+               type="text"
+               value="{{actor.name}}"
+               placeholder="{{localize "CPR.characterSheet.leftPane.handle"}}"/>
+        <div class="companion-subline">
+          <input class="companion-role-input"
+                 name="system.roleInfo.activeRole"
+                 type="text"
+                 value="{{actor.system.roleInfo.activeRole}}"
+                 placeholder="{{localize "CPR.global.generic.role"}}"/>
+          <span class="companion-wound-pill companion-severity-{{companionVitals.hpSeverity}}">
+            {{localize (cprFindConfigValue "woundState" companionVitals.woundState)}}
+          </span>
+          <span class="companion-sp-pill"
+                data-tooltip="{{localize "CPR.global.location.head"}} / {{localize "CPR.global.location.body"}} SP">
+            <i class="fas fa-shield-halved"></i>
+            {{companionVitals.headSp}}/{{companionVitals.bodySp}}
+          </span>
+        </div>
+      </div>
+    </div>
+
+    <div class="companion-vitals-bars">
+      {{!-- Hit Points Card --}}
+      <div class="companion-vital-card companion-severity-{{companionVitals.hpSeverity}}">
+        <div class="companion-vital-top">
+          <a class="calculate-hp companion-vital-label"
+             data-tooltip="{{localize "CPR.characterSheet.leftPane.calculateMaxHp"}}">
+            <i class="fas fa-heart"></i>
+            {{localize "CPR.global.generic.hitpoints"}}
+          </a>
+          <div class="companion-vital-inputs">
+            <input name="system.derivedStats.hp.value"
+                   type="text"
+                   value="{{actor.system.derivedStats.hp.value}}"
+                   data-dtype="Number"/>
+            <span>/</span>
+            <input name="system.derivedStats.hp.max"
+                   type="text"
+                   value="{{actor.system.derivedStats.hp.max}}"
+                   data-dtype="Number"/>
+          </div>
+        </div>
+        <div class="companion-progress">
+          <div class="companion-progress-fill" style="width: {{companionVitals.hpPercent}}%;"></div>
+        </div>
+      </div>
+
+      {{!-- Humanity Card --}}
+      <div class="companion-vital-card companion-humanity-{{companionVitals.humanitySeverity}}">
+        <div class="companion-vital-top">
+          <div class="companion-vital-label-group">
+            <a class="calculate-humanity companion-vital-label"
+               data-tooltip="{{localize "CPR.characterSheet.leftPane.calculateMaxHumanity"}}">
+              <i class="fas fa-brain"></i>
+              {{localize "CPR.characterSheet.leftPane.humanity"}}
+            </a>
+            <a class="roll-cyberpsychosis companion-inline-icon"
+               data-tooltip="{{localize "CPR.cyberpsychosis.sheetTooltip"}}">
+              <i class="fas fa-bolt"></i>
+            </a>
+            {{#if (cprCemkSetting "cemkHumanityRules") }}
+              <a class="open-humanity-tracker companion-inline-icon"
+                 data-tooltip="{{localize "CPR.humanityTracker.sheetTooltip"}}">
+                <i class="fas fa-heart-pulse"></i>
+              </a>
+            {{/if}}
+          </div>
+          <div class="companion-vital-inputs">
+            <input name="system.derivedStats.humanity.value"
+                   type="text"
+                   value="{{actor.system.derivedStats.humanity.value}}"
+                   data-dtype="Number"/>
+            <span>/</span>
+            <input name="system.derivedStats.humanity.max"
+                   type="text"
+                   value="{{actor.system.derivedStats.humanity.max}}"
+                   data-dtype="Number"/>
+          </div>
+        </div>
+        <div class="companion-progress">
+          <div class="companion-progress-fill" style="width: {{companionVitals.humanityPercent}}%;"></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  {{!-- Unified Tab Strip (Top on Desktop, Bottom App Bar on Mobile <= 768px) --}}
+  <nav class="companion-nav-tabs" data-group="companion">
+    {{#each companionTabs as |tab| }}
+      <a class="companion-tab-btn" data-tab="{{tab.id}}">
+        <i class="{{tab.icon}}"></i>
+        <span>{{localize tab.labelKey}}</span>
+      </a>
+    {{/each}}
+  </nav>
+
+  {{!-- Scrollable Tab Content Area --}}
+  <section class="companion-body">
+    <div class="companion-tab-panels">
+      {{!-- TAB 1: OVERVIEW (STATS, RESOURCES & QUICK ACTIONS) --}}
+      <div class="tab companion-panel" data-group="companion" data-tab="overview">
+        <div class="companion-card">
+          <div class="companion-card-header">
+            <span><i class="fas fa-sliders"></i> {{localize "CPR.companionSheet.sections.stats"}}</span>
+            <span class="companion-card-hint">{{localize "CPR.companionSheet.tapToRoll"}}</span>
+          </div>
+          <div class="companion-stats-grid">
+            {{#each actor.system.stats as |stat s| }}
+              <div class="companion-stat-tile">
+                <a class="rollable companion-stat-btn"
+                   data-roll-type="stat"
+                   data-roll-title="{{s}}"
+                   data-tooltip="{{cprGetStatToolTip s}}">
+                  {{localize (cprFindConfigValue "statList" s)}}
+                </a>
+                {{#unless (cprIsDefined this.max)}}
+                  <input class="companion-stat-input"
+                         name="system.stats.{{s}}.value"
+                         type="text"
+                         data-dtype="Number"
+                         value="{{this.value}}"/>
+                {{else}}
+                  <div class="companion-stat-pair">
+                    <input class="companion-stat-input"
+                           name="system.stats.{{s}}.value"
+                           type="text"
+                           data-dtype="Number"
+                           value="{{this.value}}"/>
+                    <span>/</span>
+                    <input class="companion-stat-input"
+                           name="system.stats.{{s}}.max"
+                           type="text"
+                           data-dtype="Number"
+                           value="{{this.max}}"/>
+                  </div>
+                {{/unless}}
+              </div>
+            {{/each}}
+          </div>
+        </div>
+
+        <div class="companion-resources-grid">
+          {{!-- Death Save --}}
+          <div class="companion-card companion-resource-tile">
+            <div class="companion-resource-head">
+              <a class="rollable companion-resource-title"
+                 data-roll-title="{{localize "CPR.characterSheet.leftPane.deathSave.title"}}"
+                 data-tooltip="{{localize "CPR.characterSheet.leftPane.deathSave.roll"}}"
+                 data-roll-type="deathsave">
+                <i class="fas fa-skull"></i>
+                {{localize "CPR.characterSheet.leftPane.deathSave.title"}}
+              </a>
+              <div class="companion-resource-actions">
+                <a class="reset-deathsave-value"
+                   data-tooltip="{{localize "CPR.characterSheet.leftPane.deathSave.reset"}}">
+                  <i class="fa-solid fa-arrow-rotate-left"></i>
+                </a>
+                <a class="increase-deathsave-value"
+                   data-tooltip="{{localize "CPR.characterSheet.leftPane.deathSave.increase"}}">
+                  <i class="far fa-circle-up"></i>
+                </a>
+              </div>
+            </div>
+            <div class="companion-resource-value">
+              {{actor.system.derivedStats.deathSave.value}}
+              <span class="companion-resource-sub">
+                (+{{actor.system.derivedStats.deathSave.penalty}})
+              </span>
+            </div>
+          </div>
+
+          {{!-- Reputation & Facedown --}}
+          <div class="companion-card companion-resource-tile">
+            <div class="companion-resource-head">
+              <a class="rollable companion-resource-title"
+                 data-tooltip="{{localize "CPR.characterSheet.bottomPane.fight.facedown"}}"
+                 data-roll-type="facedown"
+                 data-roll-title="{{localize "CPR.characterSheet.bottomPane.fight.facedown"}}">
+                <i class="far fa-face-angry"></i>
+                {{localize "CPR.characterSheet.bottomPane.reputation"}}
+              </a>
+              <a class="reputation-open-ledger"
+                 data-tooltip="{{localize "CPR.ledger.ledgerOpen"}}">
+                <i class="fas fa-note-sticky"></i>
+              </a>
+            </div>
+            <div class="companion-resource-value">{{actor.system.reputation.value}}</div>
+          </div>
+
+          {{!-- Eurobucks --}}
+          <div class="companion-card companion-resource-tile">
+            <div class="companion-resource-head">
+              <span class="companion-resource-title">
+                <i class="fas fa-euro-sign"></i>
+                {{localize "CPR.characterSheet.rightPane.eurobucks.eurobucks"}}
+              </span>
+              {{#if (cprCompare actor.type "===" "character")}}
+                <a class="eurobucks-open-ledger"
+                   data-tooltip="{{localize "CPR.ledger.ledgerOpen"}}">
+                  <i class="fas fa-note-sticky"></i>
+                </a>
+              {{/if}}
+            </div>
+            <div class="companion-resource-value">
+              {{#if (cprCompare actor.type "===" "character")}}
+                {{cprNumberFormat actor.system.wealth.value}} eb
+              {{else}}
+                {{localize "CPR.global.generic.notApplicable"}}
+              {{/if}}
+            </div>
+          </div>
+
+          {{!-- Improvement Points --}}
+          <div class="companion-card companion-resource-tile">
+            <div class="companion-resource-head">
+              <span class="companion-resource-title">
+                <i class="fas fa-arrow-up-right-dots"></i>
+                {{localize "CPR.characterSheet.leftPane.improvementPointsShort"}}
+              </span>
+              {{#if (cprCompare actor.type "===" "character")}}
+                <a class="improvement-points-open-ledger"
+                   data-tooltip="{{localize "CPR.ledger.ledgerOpen"}}">
+                  <i class="fas fa-note-sticky"></i>
+                </a>
+              {{/if}}
+            </div>
+            <div class="companion-resource-value">
+              {{#if (cprCompare actor.type "===" "character")}}
+                {{cprNumberFormat actor.system.improvementPoints.value}}
+              {{else}}
+                {{localize "CPR.global.generic.notApplicable"}}
+              {{/if}}
+            </div>
+          </div>
+        </div>
+
+        {{!-- Quick Action Bar (Facedown, Death Save, Cyberpsychosis, CEMK 2070s) --}}
+        <div class="companion-card">
+          <div class="companion-card-header">
+            <span><i class="fas fa-bolt"></i> {{localize "CPR.companionSheet.sections.quickActions"}}</span>
+          </div>
+          <div class="companion-quick-actions">
+            <a class="companion-action-chip rollable"
+               data-roll-type="facedown"
+               data-roll-title="{{localize "CPR.characterSheet.bottomPane.fight.facedown"}}">
+              <i class="far fa-face-angry"></i>
+              {{localize "CPR.characterSheet.bottomPane.fight.facedown"}}
+            </a>
+            <a class="companion-action-chip rollable"
+               data-roll-type="deathsave"
+               data-roll-title="{{localize "CPR.characterSheet.leftPane.deathSave.title"}}">
+              <i class="fas fa-skull"></i>
+              {{localize "CPR.characterSheet.leftPane.deathSave.title"}}
+            </a>
+            <a class="companion-action-chip roll-cyberpsychosis">
+              <i class="fas fa-brain"></i>
+              {{localize "CPR.cyberpsychosis.headerControl"}}
+            </a>
+            {{#if (cprCemkSetting "cemkHumanityRules") }}
+              <a class="companion-action-chip open-humanity-tracker">
+                <i class="fas fa-heart-pulse"></i>
+                {{localize "CPR.humanityTracker.title"}}
+              </a>
+            {{/if}}
+            {{#if (cprCemkSetting "cemkQuickhacking") }}
+              <a class="companion-action-chip open-quickhacking">
+                <i class="fas fa-terminal"></i>
+                {{localize "CPR.quickhacking.title"}}
+              </a>
+            {{/if}}
+          </div>
+        </div>
+      </div>
+
+      {{!-- TAB 2: FIGHT & NETRUNNING --}}
+      <div class="tab companion-panel" data-group="companion" data-tab="fight">
+        <div class="companion-fight-toolbar">
+          {{#if (cprCompare fightData.fightOptions "===" "both") }}
+            <div class="companion-mode-toggle">
+              <a class="companion-mode-btn toggle-fight-state {{#if (cprCompare fightData.fightState "===" "Meatspace") }}active{{/if }}"
+                 data-state="Meatspace">
+                <i class="fas fa-crosshairs"></i>
+                {{localize "CPR.characterSheet.bottomPane.fight.meat"}}
+              </a>
+              <a class="companion-mode-btn toggle-fight-state {{#if (cprCompare fightData.fightState "===" "Netspace") }}active{{/if }}"
+                 data-state="Netspace">
+                <i class="fas fa-network-wired"></i>
+                {{localize "CPR.characterSheet.bottomPane.fight.net"}}
+              </a>
+            </div>
+          {{/if}}
+          {{#if (cprCemkSetting "cemkQuickhacking") }}
+            <a class="companion-action-chip open-quickhacking">
+              <i class="fas fa-terminal"></i>
+              {{localize "CPR.quickhacking.title"}}
+            </a>
+          {{/if}}
+        </div>
+        <div class="companion-card companion-embedded-pane">
+          {{> "systems/cyberpunk-red-blackwall/templates/actor/character/bottom-pane/cpr-fight-tab.hbs"}}
+        </div>
+      </div>
+
+      {{!-- TAB 3: SKILLS --}}
+      <div class="tab companion-panel" data-group="companion" data-tab="skills">
+        <div class="companion-filter-bar">
+          <i class="fas fa-magnifying-glass"></i>
+          <input class="filter-contents"
+                 type="text"
+                 value="{{options.cprContentFilter}}"
+                 placeholder="{{localize 'CPR.characterSheet.leftPane.filter.placeholder'}}"/>
+          <a class="reset-content-filter"
+             data-tooltip="{{localize "CPR.actorSheets.clearFilter"}}">
+            <i class="fas fa-xmark"></i>
+          </a>
+        </div>
+        <div class="companion-card companion-embedded-pane">
+          {{> "systems/cyberpunk-red-blackwall/templates/actor/character/right-pane/cpr-skills.hbs"}}
+        </div>
+      </div>
+
+      {{!-- TAB 4: GEAR --}}
+      <div class="tab companion-panel" data-group="companion" data-tab="gear">
+        <div class="companion-filter-bar">
+          <i class="fas fa-magnifying-glass"></i>
+          <input class="filter-contents"
+                 type="text"
+                 value="{{options.cprContentFilter}}"
+                 placeholder="{{localize 'CPR.characterSheet.leftPane.filter.placeholder'}}"/>
+          <a class="reset-content-filter"
+             data-tooltip="{{localize "CPR.actorSheets.clearFilter"}}">
+            <i class="fas fa-xmark"></i>
+          </a>
+        </div>
+        <div class="companion-card companion-embedded-pane">
+          {{> "systems/cyberpunk-red-blackwall/templates/actor/character/right-pane/cpr-gear.hbs"}}
+        </div>
+      </div>
+
+      {{!-- TAB 5: CYBERWARE --}}
+      <div class="tab companion-panel" data-group="companion" data-tab="cyberware">
+        <div class="companion-card companion-embedded-pane">
+          {{> "systems/cyberpunk-red-blackwall/templates/actor/character/right-pane/cpr-cyberware.hbs"}}
+        </div>
+      </div>
+
+      {{!-- TAB 6: ROLE, EFFECTS & LIFEPATH --}}
+      <div class="tab companion-panel" data-group="companion" data-tab="role">
+        <div class="companion-card companion-embedded-pane">
+          <div class="companion-card-header">
+            <span><i class="fas fa-user-secret"></i> {{localize "CPR.global.role.role"}}</span>
+          </div>
+          {{> "systems/cyberpunk-red-blackwall/templates/actor/character/bottom-pane/cpr-role-tab.hbs"}}
+        </div>
+
+        <div class="companion-card companion-embedded-pane">
+          <div class="companion-card-header">
+            <span><i class="fas fa-sparkles"></i> {{localize "CPR.characterSheet.rightPane.effects.title"}}</span>
+          </div>
+          {{> "systems/cyberpunk-red-blackwall/templates/actor/character/right-pane/cpr-effects.hbs"}}
+        </div>
+
+        <div class="companion-card companion-embedded-pane">
+          <div class="companion-card-header">
+            <span><i class="fas fa-book-open"></i> {{localize "CPR.characterSheet.bottomPane.lifepath.title"}}</span>
+          </div>
+          {{> "systems/cyberpunk-red-blackwall/templates/actor/character/bottom-pane/cpr-lifepath-tab.hbs"}}
+        </div>
+      </div>
+    </div>
+  </section>
+</div>

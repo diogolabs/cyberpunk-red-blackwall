@@ -149,4 +149,20 @@
   /* Icon Colors */
   --cpr-icon-actor-image-overlay-border: var(--cpr-color-red);
   --cpr-icon-actor-image-overlay: var(--cpr-color-white);
+
+  /* Companion Sheet Tokens (fallbacks for light/dark themes) */
+  --cpr-companion-bg: var(--cpr-background-window);
+  --cpr-companion-surface: var(--cpr-background-box);
+  --cpr-companion-surface-elevated: var(--cpr-background-row-odd);
+  --cpr-companion-surface-hover: var(--cpr-background-tab-underlay);
+  --cpr-companion-border: var(--cpr-color-light-grey);
+  --cpr-companion-border-strong: var(--cpr-color-medium-grey);
+  --cpr-companion-accent: var(--cpr-color-red);
+  --cpr-companion-accent-soft: rgb(185 2 2 / 14%);
+  --cpr-companion-accent-hover: var(--cpr-color-red);
+  --cpr-companion-cyan: var(--cpr-color-blue);
+  --cpr-companion-amber: var(--cpr-chip-yellow);
+  --cpr-companion-green: var(--cpr-color-green);
+  --cpr-companion-text: var(--cpr-text-normal);
+  --cpr-companion-text-muted: var(--cpr-text-placeholder);
 }

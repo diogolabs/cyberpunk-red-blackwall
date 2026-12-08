@@ -93,23 +93,37 @@ export default class CPRCharacterActorSheet extends CPRActorSheet {
     const root = this.element;
 
     // Two independent tab strips (right pane + bottom pane), preserved per render.
-    new Tabs({
-      navSelector: ".navtabs-right",
-      contentSelector: ".right-content-section",
-      initial: this.#rightTab,
-      callback: (event, tabs, active) => {
-        this.#rightTab = active;
-      },
-    }).bind(root);
-    new Tabs({
-      navSelector: ".navtabs-bottom",
-      contentSelector: ".bottom-content-section",
-      initial: this.#bottomTab,
-      callback: (event, tabs, active) => {
-        this.#bottomTab = active;
-      },
-    }).bind(root);
+    if (root.querySelector(".navtabs-right")) {
+      new Tabs({
+        navSelector: ".navtabs-right",
+        contentSelector: ".right-content-section",
+        initial: this.#rightTab,
+        callback: (event, tabs, active) => {
+          this.#rightTab = active;
+        },
+      }).bind(root);
+    }
+    if (root.querySelector(".navtabs-bottom")) {
+      new Tabs({
+        navSelector: ".navtabs-bottom",
+        contentSelector: ".bottom-content-section",
+        initial: this.#bottomTab,
+        callback: (event, tabs, active) => {
+          this.#bottomTab = active;
+        },
+      }).bind(root);
+    }
 
+    this._bindCharacterListeners();
+  }
+
+  /**
+   * Bind all character-sheet interactive listeners so both the classic sheet
+   * and the mobile-first Companion sheet share identical behavior.
+   *
+   * @protected
+   */
+  _bindCharacterListeners() {
     // A select-on-click + change-to-handler pairing used by the numeric inputs.
     const onInput = (selector, changeHandler) => {
       this._on(selector, "click", (event) => event.target.select());

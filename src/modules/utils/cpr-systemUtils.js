@@ -150,18 +150,20 @@ export default class CPRSystemUtils {
     // application and interface variants aligned. Comparing before writing is
     // important because updating core.uiConfig fires clientSettingChanged,
     // which calls SetTheme again.
+    const foundryTargetScheme =
+      themeSetting === "companion" ? "dark" : themeSetting;
     const isFoundryVariant =
-      themeSetting === "light" || themeSetting === "dark";
+      foundryTargetScheme === "light" || foundryTargetScheme === "dark";
     const foundryThemeMatches =
-      uiConfig.colorScheme?.applications === themeSetting &&
-      uiConfig.colorScheme?.interface === themeSetting;
+      uiConfig.colorScheme?.applications === foundryTargetScheme &&
+      uiConfig.colorScheme?.interface === foundryTargetScheme;
     if (!node && themeFoundry && isFoundryVariant && !foundryThemeMatches) {
       return game.settings.set("core", "uiConfig", {
         ...uiConfig,
         colorScheme: {
           ...uiConfig.colorScheme,
-          applications: themeSetting,
-          interface: themeSetting,
+          applications: foundryTargetScheme,
+          interface: foundryTargetScheme,
         },
       });
     }

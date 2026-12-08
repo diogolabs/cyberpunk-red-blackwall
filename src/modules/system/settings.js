@@ -24,9 +24,9 @@ const registerSystemSettings = () => {
     type: new foundry.data.fields.StringField({
       required: true,
       choices: () => SystemUtils.GetThemes(CPR.themes),
-      initial: "auto",
+      initial: "companion",
     }),
-    default: "auto",
+    default: "companion",
     onChange: () => {
       SystemUtils.SetTheme();
     },

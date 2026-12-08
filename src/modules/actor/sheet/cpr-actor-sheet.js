@@ -1769,7 +1769,9 @@ export default class CPRActorSheet extends CPRScrollableSheetMixin(
     const filterValue = event.currentTarget.value;
     this.cprContentFilter = filterValue;
     await this.render();
-    const input = this.element.querySelector(".filter-contents");
+    const input =
+      this.element.querySelector(".tab.active .filter-contents") ??
+      this.element.querySelector(".filter-contents");
     if (input) {
       input.focus();
       // Re-set the value so the caret lands at the end after re-render.
