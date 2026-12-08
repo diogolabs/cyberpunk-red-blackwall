@@ -1,0 +1,96 @@
+_id: bfYlpC0tVC1gQ1hH
+_key: '!tables!bfYlpC0tVC1gQ1hH'
+description: What or who is found inside a Corporate office or facility room (Single Player Mode+, p. 4).
+displayRoll: true
+flags:
+  cyberpunk-red-blackwall:
+    _migration:
+      current: 51
+      previous: '50'
+folder: null
+formula: 1d6
+img: icons/svg/d20-grey.svg
+name: 'SPM+: Encounters in a Corp Building'
+ownership:
+  default: 0
+replacement: true
+results:
+  - _id: NrhH303POgH1jCZd
+    _key: '!tables.results!bfYlpC0tVC1gQ1hH.NrhH303POgH1jCZd'
+    _stats: {}
+    description: Empty room.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Empty room.
+    range:
+      - 1
+      - 1
+    type: text
+    weight: 1
+  - _id: tDWpfDtq5oLLtGUf
+    _key: '!tables.results!bfYlpC0tVC1gQ1hH.tDWpfDtq5oLLtGUf'
+    _stats: {}
+    description: Service/support staff (custodian, secretary, etc).
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Service/support staff (custodian, secretary, ...
+    range:
+      - 2
+      - 2
+    type: text
+    weight: 1
+  - _id: gI6INzwWL2y4EOaP
+    _key: '!tables.results!bfYlpC0tVC1gQ1hH.gI6INzwWL2y4EOaP'
+    _stats: {}
+    description: Executive (Exec, paper pusher, etc.).
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Executive (Exec, paper pusher, etc.).
+    range:
+      - 3
+      - 3
+    type: text
+    weight: 1
+  - _id: TIsSLdILqOEqO2T6
+    _key: '!tables.results!bfYlpC0tVC1gQ1hH.TIsSLdILqOEqO2T6'
+    _stats: {}
+    description: Technical staff (lab tech, researcher, etc).
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Technical staff (lab tech, researcher, etc).
+    range:
+      - 4
+      - 4
+    type: text
+    weight: 1
+  - _id: S7yAS7rTwyvqByNX
+    _key: '!tables.results!bfYlpC0tVC1gQ1hH.S7yAS7rTwyvqByNX'
+    _stats: {}
+    description: Security.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Security.
+    range:
+      - 5
+      - 5
+    type: text
+    weight: 1
+  - _id: WnqOjmfj4IwMyVb6
+    _key: '!tables.results!bfYlpC0tVC1gQ1hH.WnqOjmfj4IwMyVb6'
+    _stats: {}
+    description: Drone/turret.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Drone/turret.
+    range:
+      - 6
+      - 6
+    type: text
+    weight: 1
+sort: 0

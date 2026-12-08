@@ -1,0 +1,96 @@
+_id: Jlw93k0WFoJTM02i
+_key: '!tables!Jlw93k0WFoJTM02i'
+description: Determine how aggressively an NPC reacts in tense situations or combat (Single Player Mode+, p. 2).
+displayRoll: true
+flags:
+  cyberpunk-red-blackwall:
+    _migration:
+      current: 51
+      previous: '50'
+folder: null
+formula: 1d10
+img: icons/svg/d20-grey.svg
+name: 'SPM+: NPC Aggression'
+ownership:
+  default: 0
+replacement: true
+results:
+  - _id: APFUnNlaI9ftF04w
+    _key: '!tables.results!Jlw93k0WFoJTM02i.APFUnNlaI9ftF04w'
+    _stats: {}
+    description: Very Cautious
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Very Cautious
+    range:
+      - 1
+      - 2
+    type: text
+    weight: 2
+  - _id: gLhgdBmXL3cmm1VS
+    _key: '!tables.results!Jlw93k0WFoJTM02i.gLhgdBmXL3cmm1VS'
+    _stats: {}
+    description: Cautious
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Cautious
+    range:
+      - 3
+      - 4
+    type: text
+    weight: 2
+  - _id: T1QKgzzTanmCYC97
+    _key: '!tables.results!Jlw93k0WFoJTM02i.T1QKgzzTanmCYC97'
+    _stats: {}
+    description: Neutral
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Neutral
+    range:
+      - 5
+      - 6
+    type: text
+    weight: 2
+  - _id: Duz8t35UJF3qqJPw
+    _key: '!tables.results!Jlw93k0WFoJTM02i.Duz8t35UJF3qqJPw'
+    _stats: {}
+    description: Aggressive
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Aggressive
+    range:
+      - 7
+      - 8
+    type: text
+    weight: 2
+  - _id: ehwGA4NlpbTqXQlN
+    _key: '!tables.results!Jlw93k0WFoJTM02i.ehwGA4NlpbTqXQlN'
+    _stats: {}
+    description: Very Aggressive
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Very Aggressive
+    range:
+      - 9
+      - 9
+    type: text
+    weight: 1
+  - _id: NySCa1PgMKAp3Zac
+    _key: '!tables.results!Jlw93k0WFoJTM02i.NySCa1PgMKAp3Zac'
+    _stats: {}
+    description: Berserker
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Berserker
+    range:
+      - 10
+      - 10
+    type: text
+    weight: 1
+sort: 0

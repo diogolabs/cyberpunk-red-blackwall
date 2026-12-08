@@ -4,6 +4,7 @@ import CPRCompanionImporter from "../importer/cpr-companion-importer.js";
 import CPRCharacterGenerator from "../generator/cpr-character-generator.js";
 import CPRQuickhacking from "../quickhacking/cpr-quickhacking.js";
 import CPRHumanityTracker from "../cyberpsychosis/cpr-humanity-tracker.js";
+import CPRSinglePlayer from "../solo/cpr-single-player.js";
 
 /**
  * Loads actor functions from predefined modules and returns them as an object.
@@ -44,6 +45,7 @@ function initializeAPI() {
     importer: CPRCompanionImporter,
     quickhacking: CPRQuickhacking,
     humanity: CPRHumanityTracker,
+    solo: CPRSinglePlayer,
   };
 }
 

@@ -1,0 +1,174 @@
+_id: C6isDAzzkZlWzOm4
+_key: '!tables!C6isDAzzkZlWzOm4'
+description: Determine an orbital Highrider NPC's career or profession (Single Player Mode+, p. 3).
+displayRoll: true
+flags:
+  cyberpunk-red-blackwall:
+    _migration:
+      current: 51
+      previous: '50'
+folder: null
+formula: 1d100
+img: icons/svg/d20-grey.svg
+name: 'SPM+: Highrider Careers'
+ownership:
+  default: 0
+replacement: true
+results:
+  - _id: 1KPp4fyk0jnZehmB
+    _key: '!tables.results!C6isDAzzkZlWzOm4.1KPp4fyk0jnZehmB'
+    _stats: {}
+    description: Workganger
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Workganger
+    range:
+      - 1
+      - 25
+    type: text
+    weight: 25
+  - _id: hCnXm36QZb0pYSVj
+    _key: '!tables.results!C6isDAzzkZlWzOm4.hCnXm36QZb0pYSVj'
+    _stats: {}
+    description: Support Staff
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Support Staff
+    range:
+      - 26
+      - 35
+    type: text
+    weight: 10
+  - _id: O6d8OdjoKmTJ6lgf
+    _key: '!tables.results!C6isDAzzkZlWzOm4.O6d8OdjoKmTJ6lgf'
+    _stats: {}
+    description: Tech/Medtech
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Tech/Medtech
+    range:
+      - 36
+      - 55
+    type: text
+    weight: 20
+  - _id: vENFyka16oAv3H15
+    _key: '!tables.results!C6isDAzzkZlWzOm4.vENFyka16oAv3H15'
+    _stats: {}
+    description: Exec
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Exec
+    range:
+      - 56
+      - 60
+    type: text
+    weight: 5
+  - _id: Opu6K4uCkPcxcZu3
+    _key: '!tables.results!C6isDAzzkZlWzOm4.Opu6K4uCkPcxcZu3'
+    _stats: {}
+    description: Security
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Security
+    range:
+      - 61
+      - 66
+    type: text
+    weight: 6
+  - _id: oKx7lP8chpmWS4wi
+    _key: '!tables.results!C6isDAzzkZlWzOm4.oKx7lP8chpmWS4wi'
+    _stats: {}
+    description: Marine
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Marine
+    range:
+      - 67
+      - 72
+    type: text
+    weight: 6
+  - _id: 1jnqdAtQilw2XOp1
+    _key: '!tables.results!C6isDAzzkZlWzOm4.1jnqdAtQilw2XOp1'
+    _stats: {}
+    description: Shuttle Pilot
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Shuttle Pilot
+    range:
+      - 73
+      - 78
+    type: text
+    weight: 6
+  - _id: YKD1UsgZpN6eGXSm
+    _key: '!tables.results!C6isDAzzkZlWzOm4.YKD1UsgZpN6eGXSm'
+    _stats: {}
+    description: OTV Pilot
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: OTV Pilot
+    range:
+      - 79
+      - 84
+    type: text
+    weight: 6
+  - _id: AMJCAvm8yzAT6EZJ
+    _key: '!tables.results!C6isDAzzkZlWzOm4.AMJCAvm8yzAT6EZJ'
+    _stats: {}
+    description: Military Pilot
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Military Pilot
+    range:
+      - 85
+      - 89
+    type: text
+    weight: 5
+  - _id: 0FHUEHuDRs14S7xt
+    _key: '!tables.results!C6isDAzzkZlWzOm4.0FHUEHuDRs14S7xt'
+    _stats: {}
+    description: Scavver
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Scavver
+    range:
+      - 90
+      - 90
+    type: text
+    weight: 1
+  - _id: 4lEg4L44KJRQmrMG
+    _key: '!tables.results!C6isDAzzkZlWzOm4.4lEg4L44KJRQmrMG'
+    _stats: {}
+    description: Entertainer
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Entertainer
+    range:
+      - 91
+      - 94
+    type: text
+    weight: 4
+  - _id: m4Vxd1j28hkXqHqE
+    _key: '!tables.results!C6isDAzzkZlWzOm4.m4Vxd1j28hkXqHqE'
+    _stats: {}
+    description: Government Official
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Government Official
+    range:
+      - 95
+      - 100
+    type: text
+    weight: 6
+sort: 0

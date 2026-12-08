@@ -1,0 +1,135 @@
+_id: ErNHL52bVL5yJQGf
+_key: '!tables!ErNHL52bVL5yJQGf'
+description: Determine what drives an NPC's decisions and priorities (Single Player Mode+, p. 2).
+displayRoll: true
+flags:
+  cyberpunk-red-blackwall:
+    _migration:
+      current: 51
+      previous: '50'
+folder: null
+formula: 1d10
+img: icons/svg/d20-grey.svg
+name: 'SPM+: NPC Motivation'
+ownership:
+  default: 0
+replacement: true
+results:
+  - _id: 0E3fzkCcr96IvMH3
+    _key: '!tables.results!ErNHL52bVL5yJQGf.0E3fzkCcr96IvMH3'
+    _stats: {}
+    description: Desire for wealth.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Desire for wealth.
+    range:
+      - 1
+      - 2
+    type: text
+    weight: 2
+  - _id: a6aaCtJwscYdxo0b
+    _key: '!tables.results!ErNHL52bVL5yJQGf.a6aaCtJwscYdxo0b'
+    _stats: {}
+    description: Desire to connect to others.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Desire to connect to others.
+    range:
+      - 3
+      - 3
+    type: text
+    weight: 1
+  - _id: BSJmE8XkbOKzS3t0
+    _key: '!tables.results!ErNHL52bVL5yJQGf.BSJmE8XkbOKzS3t0'
+    _stats: {}
+    description: Desire for power.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Desire for power.
+    range:
+      - 4
+      - 4
+    type: text
+    weight: 1
+  - _id: 98J5sfkLGMPWyr0g
+    _key: '!tables.results!ErNHL52bVL5yJQGf.98J5sfkLGMPWyr0g'
+    _stats: {}
+    description: Personal honor.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Personal honor.
+    range:
+      - 5
+      - 5
+    type: text
+    weight: 1
+  - _id: LS7qeQSp8d7VkId8
+    _key: '!tables.results!ErNHL52bVL5yJQGf.LS7qeQSp8d7VkId8'
+    _stats: {}
+    description: Love of duty.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Love of duty.
+    range:
+      - 6
+      - 6
+    type: text
+    weight: 1
+  - _id: H48jIsApT5cTHq9J
+    _key: '!tables.results!ErNHL52bVL5yJQGf.H48jIsApT5cTHq9J'
+    _stats: {}
+    description: Love of pleasure.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Love of pleasure.
+    range:
+      - 7
+      - 7
+    type: text
+    weight: 1
+  - _id: MSl7BCdNl3OB94mg
+    _key: '!tables.results!ErNHL52bVL5yJQGf.MSl7BCdNl3OB94mg'
+    _stats: {}
+    description: Love of order.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Love of order.
+    range:
+      - 8
+      - 8
+    type: text
+    weight: 1
+  - _id: rulm2XnCxwW0ChBh
+    _key: '!tables.results!ErNHL52bVL5yJQGf.rulm2XnCxwW0ChBh'
+    _stats: {}
+    description: Hatred or a desire for revenge.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Hatred or a desire for revenge.
+    range:
+      - 9
+      - 9
+    type: text
+    weight: 1
+  - _id: gTu4PdSlvu6xFkuC
+    _key: '!tables.results!ErNHL52bVL5yJQGf.gTu4PdSlvu6xFkuC'
+    _stats: {}
+    description: Personal egotism.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Personal egotism.
+    range:
+      - 10
+      - 10
+    type: text
+    weight: 1
+sort: 0

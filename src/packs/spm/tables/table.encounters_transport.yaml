@@ -1,0 +1,96 @@
+_id: 8AiicoBuP1Wiuubf
+_key: '!tables!8AiicoBuP1Wiuubf'
+description: Who the Crew runs into aboard an AV, shuttle, ship, or long-distance transport (Single Player Mode+, p. 3).
+displayRoll: true
+flags:
+  cyberpunk-red-blackwall:
+    _migration:
+      current: 51
+      previous: '50'
+folder: null
+formula: 1d6
+img: icons/svg/d20-grey.svg
+name: 'SPM+: Encounters on a Transport'
+ownership:
+  default: 0
+replacement: true
+results:
+  - _id: 41g7QFBVV6sVR0Np
+    _key: '!tables.results!8AiicoBuP1Wiuubf.41g7QFBVV6sVR0Np'
+    _stats: {}
+    description: Crew going about their business.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Crew going about their business.
+    range:
+      - 1
+      - 1
+    type: text
+    weight: 1
+  - _id: bKXgkTvCYpo994Uq
+    _key: '!tables.results!8AiicoBuP1Wiuubf.bKXgkTvCYpo994Uq'
+    _stats: {}
+    description: Passengers.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Passengers.
+    range:
+      - 2
+      - 2
+    type: text
+    weight: 1
+  - _id: 1HqbkDiO1xy75vmg
+    _key: '!tables.results!8AiicoBuP1Wiuubf.1HqbkDiO1xy75vmg'
+    _stats: {}
+    description: Security.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Security.
+    range:
+      - 3
+      - 3
+    type: text
+    weight: 1
+  - _id: KbFuWN2MQhwPa9O9
+    _key: '!tables.results!8AiicoBuP1Wiuubf.KbFuWN2MQhwPa9O9'
+    _stats: {}
+    description: An entertainer, possibly famous.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: An entertainer, possibly famous.
+    range:
+      - 4
+      - 4
+    type: text
+    weight: 1
+  - _id: aqvDr2xWqTMPVs0q
+    _key: '!tables.results!8AiicoBuP1Wiuubf.aqvDr2xWqTMPVs0q'
+    _stats: {}
+    description: An old enemy (from Lifepath).
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: An old enemy (from Lifepath).
+    range:
+      - 5
+      - 5
+    type: text
+    weight: 1
+  - _id: lWFIV6pmr7MAqA22
+    _key: '!tables.results!8AiicoBuP1Wiuubf.lWFIV6pmr7MAqA22'
+    _stats: {}
+    description: An old friend (from Lifepath).
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: An old friend (from Lifepath).
+    range:
+      - 6
+      - 6
+    type: text
+    weight: 1
+sort: 0

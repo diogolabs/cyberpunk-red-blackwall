@@ -2,6 +2,41 @@
 
 # Changelog
 
+## Version 0.5.0
+
+### Novos Recursos — Single Player Mode+ (DLC)
+
+- **Compêndio RollTable Dedicado (`spm_tables`):** Adicionadas todas as 22 tabelas do DLC *Cyberpunk RED: Single Player Mode+* em 6 categorias (*Personagem*, *Encontro*, *Coisa*, *Atmosfera*, *Mecânica* e *Médica*) na pasta própria `"Cyberpunk RED: Single Player Mode+"` (todas validadas contra `schema/table.json`; *Medical Symptoms* normalizada para `1d6` para corresponder às 6 entradas publicadas).
+- **Painel Interativo Solo (`CPRSinglePlayerApp`):** Novo console responsivo `ApplicationV2` acessível pelo botão no rodapé da aba **Rollable Tables**, por `game.cpr.api.solo.open()` ou `game.cpr.apps.CPRSinglePlayerApp`. Inclui filtros por categoria, busca em tempo real, rolagem nativa via `RollTable#draw` (com fallback `CPRRoll`), atalho para abrir a RollTable do compêndio, modo **Privado** (whisper), gerador **Perfil Rápido de NPC** (Motivação + Agressividade + Competência em 1 clique) e histórico das últimas 8 rolagens.
+- **Localização & Testes:** Tradução completa em EN e PT-BR (`CPR.solo.*`) e suíte unitária em `tests/unit/single-player-mode.test.js`.
+
+## Version 0.4.0
+
+### Novos Recursos — Ficha Companion (Mobile-First) e Tema Escuro/Vermelho
+
+- **Tema Companion Escuro / Vermelho:** Novo tema padrão de alto contraste (`companion`) sincronizado com o modo escuro do Foundry, mantendo `auto`, `light` e `dark` disponíveis.
+- **Nova Ficha Padrão (`CPRCompanionCharacterSheet`):** Registrada como ficha padrão para personagens (a ficha clássica `CPRCharacterActorSheet` continua selecionável). Traz cabeçalho compacto com retrato angular, barras visuais de PV e Humanidade, badges de SP Cabeça/Corpo, navegação unificada em 6 abas, grid *tap-to-roll* de atributos e barra de Ações Rápidas.
+- **Modo Mobile Tela Cheia:** Ativação automática em `<= 768px` com barra de abas inferior estilo app nativo, botões ampliados para toque e adaptação responsiva dos apps CEMK.
+
+## Version 0.3.1
+
+### Correções de Estabilidade e Foundry v14
+
+- `CPRActor.create` agora sempre retorna o ator criado e preserva os 5 slots opcionais do Neuroport em vez de sobrescrevê-los com 7 slots de cyberware core.
+- `CPRSystemUtils.GetCompendiumDoc` garante `await comp.getIndex()` antes de consultar o compêndio.
+- Repasse dos argumentos de fase do Foundry v14 em `CPRActor#applyActiveEffects(...args)` e uso de `foundry.applications.ux.DragDrop.implementation` em `CPRActorSheet`.
+- Correções de bindings em `cpr-role-tab.hbs` e `quickhacking-console.hbs`.
+
+## Version 0.3.0
+
+### Novos Recursos — Edgerunners Mission Kit (CEMK / Era 2070s)
+
+- **Configurações de Era & Feature Flags:** Menu `ApplicationV2` (presets `2045` / `2070s` + 5 toggles independentes), novos campos nos DataModels e Migration 051.
+- **7 Compêndios CEMK Separados (53 documentos):** `cemk_weapons`, `cemk_upgrades`, `cemk_ammo`, `cemk_cyberware`, `cemk_drugs`, `cemk_quickhacks` e `cemk_tables`, preservando os compêndios `core_*` de 2045 intactos.
+- **Armas e Cyberware 2070s:** Armas Power, Tech (*Charged*), Smart e *Improved Smart Ammo*, Rebuilds e Exóticas, Neuroport gratuito automático na criação de personagem, Self-ICE, EX-Disk, Berserk, Experimental Sandevistan e Immunoblockers.
+- **Console de Quickhacking e Dano Direto Meat:** `CPRQuickhackingApp`, 11 Quickhacks e dano direto em PV (`location === "quickhack"`) para *Synapse Burnout* e *Overheat* (ignora blindagem/escudos, 0 ablação, sem ferimento crítico).
+- **Rastreador de Humanidade 2070s, Role Tweaks, Gerador e Importer:** Incidentes de perda/ganho e checagem ambiental mensal, Role Tweaks 2070s, seletor de era no Character Generator e aliases CEMK no Companion Importer.
+
 ## Version 0.93
 
 ### Action Needed

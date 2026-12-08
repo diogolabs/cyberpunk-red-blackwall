@@ -1,0 +1,90 @@
+<section class="cpr-solo-console">
+  <header class="solo-toolbar">
+    <div class="solo-search-wrap">
+      <i class="fas fa-magnifying-glass"></i>
+      <input class="solo-search-input"
+             type="text"
+             value="{{searchQuery}}"
+             placeholder="{{localize "CPR.solo.searchPlaceholder"}}"/>
+    </div>
+    <div class="solo-toolbar-actions">
+      <button type="button"
+              data-action="rollNpcProfile"
+              class="solo-btn solo-primary"
+              data-tooltip="{{localize "CPR.solo.quickNpcTooltip"}}">
+        <i class="fas fa-user-plus"></i> {{localize "CPR.solo.quickNpcProfile"}}
+      </button>
+      <button type="button"
+              data-action="toggleWhisper"
+              class="solo-btn {{#if whisper}}active{{/if}}"
+              data-tooltip="{{localize "CPR.solo.whisperTooltip"}}">
+        <i class="fas {{#if whisper}}fa-eye-slash{{else}}fa-eye{{/if}}"></i>
+        {{localize "CPR.solo.whisper"}}
+      </button>
+    </div>
+  </header>
+
+  <nav class="solo-categories">
+    {{#each categories as |cat|}}
+      <button type="button"
+              data-action="selectCategory"
+              data-category="{{cat.id}}"
+              class="solo-cat-btn {{#if cat.active}}active{{/if}}">
+        <i class="{{cat.icon}}"></i>
+        <span>{{localize cat.labelKey}}</span>
+      </button>
+    {{/each}}
+  </nav>
+
+  <div class="solo-table-list">
+    {{#if tables.length}}
+      {{#each tables as |tbl|}}
+        <article class="solo-table-card">
+          <div class="solo-table-info">
+            <div class="solo-table-title">
+              <strong>{{tbl.shortName}}</strong>
+              <span class="solo-formula-badge">{{tbl.formula}}</span>
+            </div>
+            <p class="solo-table-desc">{{tbl.description}}</p>
+          </div>
+          <div class="solo-table-actions">
+            <button type="button"
+                    data-action="rollTable"
+                    data-table-id="{{tbl.id}}"
+                    class="solo-btn solo-primary">
+              <i class="fas fa-dice-d20"></i> {{localize "CPR.solo.roll"}}
+            </button>
+            <button type="button"
+                    data-action="openTable"
+                    data-table-id="{{tbl.id}}"
+                    class="solo-btn"
+                    data-tooltip="{{localize "CPR.solo.openCompendiumTable"}}">
+              <i class="fas fa-table-list"></i>
+            </button>
+          </div>
+        </article>
+      {{/each}}
+    {{else}}
+      <p class="solo-empty">{{localize "CPR.solo.noMatchingTables"}}</p>
+    {{/if}}
+  </div>
+
+  {{#if history.length}}
+    <footer class="solo-history">
+      <div class="solo-history-head">
+        <strong><i class="fas fa-clock-rotate-left"></i> {{localize "CPR.solo.recentRolls"}}</strong>
+        <button type="button" data-action="clearHistory" class="solo-clear-btn">
+          {{localize "CPR.solo.clearHistory"}}
+        </button>
+      </div>
+      <ul class="solo-history-list">
+        {{#each history as |item|}}
+          <li class="solo-history-item">
+            <span class="solo-history-meta">[{{item.rollTotal}}] {{item.tableName}}:</span>
+            <span class="solo-history-text">{{item.text}}</span>
+          </li>
+        {{/each}}
+      </ul>
+    </footer>
+  {{/if}}
+</section>

@@ -26,6 +26,7 @@ const hooksImports = [
   "external/drag-ruler.js",
   "external/popout.js",
   "foundry/delete-folder.js",
+  "foundry/ui/add-solo-panel-button.js",
   "foundry/ui/directory-browser-buttons.js",
   "foundry/ui/item-folder-upgraded-display.js",
   "foundry/ui/pause-animation.js",

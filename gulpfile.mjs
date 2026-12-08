@@ -50,6 +50,7 @@ const config = new Config({
       "other_scenes",
       "other_macros",
       "cemk_tables",
+      "spm_tables",
     ],
     generatedPacks: ["other_changelog"],
     babeleMappings: { dvTable: "system.dvTable" },

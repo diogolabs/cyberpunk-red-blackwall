@@ -17,6 +17,7 @@ import { CPRCompanionImporterApp } from "./modules/importer/cpr-companion-import
 import { CPRImporterItemPicker } from "./modules/importer/item-resolver.js";
 import { CPRQuickhackingApp } from "./modules/quickhacking/cpr-quickhacking.js";
 import { CPRHumanityTrackerApp } from "./modules/cyberpsychosis/cpr-humanity-tracker.js";
+import { CPRSinglePlayerApp } from "./modules/solo/cpr-single-player.js";
 import FoundryCompat from "./modules/utils/foundry-compat.js";
 import LOGGER from "./modules/utils/cpr-logger.js";
 import CPRMacro from "./modules/utils/cpr-macros.js";
@@ -150,6 +151,7 @@ Hooks.once("init", async () => {
       CPRImporterItemPicker,
       CPRQuickhackingApp,
       CPRHumanityTrackerApp,
+      CPRSinglePlayerApp,
     },
     macro: CPRMacro,
     api: initalizeAPI(),

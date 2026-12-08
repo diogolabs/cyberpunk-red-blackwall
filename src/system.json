@@ -1,5 +1,5 @@
 {
-  "version": "0.4.0",
+  "version": "0.5.0",
   "flags": {
     "featureVideoURL": ""
   },
@@ -109,6 +109,11 @@
         "other_scenes",
         "other_changelog"
       ]
+    },
+    {
+      "name": "Cyberpunk RED: Single Player Mode+",
+      "sorting": "m",
+      "packs": ["spm_tables"]
     }
   ],
   "packs": [
@@ -421,6 +426,18 @@
       "path": "packs/other/scenes",
       "system": "cyberpunk-red-blackwall",
       "banner": "systems/cyberpunk-red-blackwall/images/compendium-banner.webp"
+    },
+    {
+      "label": "Single Player Mode+ Tables",
+      "type": "RollTable",
+      "name": "spm_tables",
+      "path": "packs/spm/tables",
+      "system": "cyberpunk-red-blackwall",
+      "banner": "systems/cyberpunk-red-blackwall/images/compendium-banner.webp",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
     }
   ],
   "languages": [

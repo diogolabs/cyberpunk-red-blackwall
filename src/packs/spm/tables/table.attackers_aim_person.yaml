@@ -1,0 +1,70 @@
+_id: dsu4ux6h50bkcaTK
+_key: '!tables!dsu4ux6h50bkcaTK'
+description: Randomly determine which hit location an NPC attacker targets on a person (Single Player Mode+, p. 6).
+displayRoll: true
+flags:
+  cyberpunk-red-blackwall:
+    _migration:
+      current: 51
+      previous: '50'
+folder: null
+formula: 1d6
+img: icons/svg/d20-grey.svg
+name: 'SPM+: Attacker''s Aim (Person)'
+ownership:
+  default: 0
+replacement: true
+results:
+  - _id: MR0geyKOlAdFxI2Z
+    _key: '!tables.results!dsu4ux6h50bkcaTK.MR0geyKOlAdFxI2Z'
+    _stats: {}
+    description: Head
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Head
+    range:
+      - 1
+      - 1
+    type: text
+    weight: 1
+  - _id: qrLzuxuW4vEk11Jd
+    _key: '!tables.results!dsu4ux6h50bkcaTK.qrLzuxuW4vEk11Jd'
+    _stats: {}
+    description: Body
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Body
+    range:
+      - 2
+      - 4
+    type: text
+    weight: 3
+  - _id: PNsCl9ZHWDTvFEpE
+    _key: '!tables.results!dsu4ux6h50bkcaTK.PNsCl9ZHWDTvFEpE'
+    _stats: {}
+    description: Hand
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Hand
+    range:
+      - 5
+      - 5
+    type: text
+    weight: 1
+  - _id: w2FjFyYG6y0DrKo3
+    _key: '!tables.results!dsu4ux6h50bkcaTK.w2FjFyYG6y0DrKo3'
+    _stats: {}
+    description: Leg
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Leg
+    range:
+      - 6
+      - 6
+    type: text
+    weight: 1
+sort: 0

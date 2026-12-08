@@ -186,5 +186,6 @@ export default function preloadHandlebarsTemplates() {
     `systems/${game.system.id}/templates/apps/settings/era-settings.hbs`,
     `systems/${game.system.id}/templates/apps/quickhacking-console.hbs`,
     `systems/${game.system.id}/templates/apps/humanity-tracker.hbs`,
+    `systems/${game.system.id}/templates/apps/single-player-console.hbs`,
   ]);
 }

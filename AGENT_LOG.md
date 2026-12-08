@@ -4,9 +4,9 @@
 
 - **Repositório:** `https://github.com/diogolabs/cyberpunk-red-blackwall`
 - **Branch principal:** `main`
-- **Última release publicada:** `v0.4.0` (em 2026-12-08)
+- **Última release publicada:** `v0.5.0` (em 2026-12-08)
 - **Compatibilidade alvo:** Foundry VTT **v13** e **v14** (ESModules, `ApplicationV2` / `HandlebarsApplicationMixin`, sem jQuery em novos componentes, `FoundryCompat` para Active Effects).
-- **Pasta de referência local:** `documentos-referência/` contém PDFs de referência (Core Rulebook + Edgerunners Mission Kit). Está no `.gitignore` e **nunca deve ser commitada**.
+- **Pasta de referência local:** `documentos-referência/` contém PDFs de referência (Core Rulebook, Edgerunners Mission Kit e Single Player Mode+). Está no `.gitignore` e **nunca deve ser commitada**.
 
 ---
 
@@ -45,12 +45,12 @@ Implementação completa e retrocompatível com campanhas **2045 Core**:
 - `CPRActor#applyActiveEffects(...args)` repassa o identificador de fase do Foundry v14 e `CPRActorSheet` usa `foundry.applications.ux.DragDrop.implementation`.
 - Correções de template em `cpr-role-tab.hbs` (`tweak.sourcing` / `tweak.notes`) e `quickhacking-console.hbs` (`quickhackTiers.label`).
 
-### Estado atual de qualidade (verificado na `v0.3.1`)
-- **Testes unitários (`npm run test:unit`):** 28/28 arquivos, 243/243 testes passando.
+### Estado atual de qualidade (verificado na `v0.5.0`)
+- **Testes unitários (`npm run test:unit`):** 30/30 arquivos, 254/254 testes passando.
 - **ESLint (`npm run lint`):** 0 erros (6 warnings pré-existentes de `TODO` no código legado).
 - **Stylelint (`npm run stylelint`):** 0 erros, 0 warnings.
-- **Schemas (`npx v8r "src/packs/cemk/*/*.yaml"`):** 53/53 válidos.
-- **CI e Release no GitHub Actions:** ambos passando (`v0.3.1` publicada automaticamente via tag `v*.*.*`).
+- **Schemas (`v8r`):** 53/53 documentos CEMK e 22/22 RollTables SPM+ válidos.
+- **CI e Release no GitHub Actions:** disparados automaticamente via tag `v*.*.*`.
 
 ---
 
@@ -82,16 +82,26 @@ Implementação completa e retrocompatível com campanhas **2045 Core**:
 
 ---
 
-## 4. Orientações para o Próximo Agente
+## 4. Single Player Mode+ (`v0.5.0` — Implementado)
+Implementação completa das **22 tabelas** do DLC *Cyberpunk RED: Single Player Mode+* (R. Talsorian Games, v1.01, setembro 2025):
+- **Compêndio RollTable separado (`spm_tables`):** pasta própria `"Cyberpunk RED: Single Player Mode+"` em `src/packs/spm/tables/` com 22 arquivos `table.*.yaml` validados contra `schema/table.json` (`v8r`), textos das entradas mantidos no inglês original (padrão dos compêndios `core_*` e `cemk_*`). Nota: *Medical Symptoms* teve o typo do PDF (`1d10` com 6 entradas) normalizado para `1d6`.
+- **Catálogo canônico & motor puro (`src/modules/solo/data/spm-tables-data.js` e `src/modules/solo/cpr-single-player.js`):** 6 categorias (*Character* [6], *Encounter* [4], *Thing* [3], *Atmosphere* [3], *Mechanical* [4], *Medical* [2]) com helpers puros testados em `tests/unit/single-player-mode.test.js`.
+- **Painel Interativo `CPRSinglePlayerApp` (`ApplicationV2`):**
+  - Acessível pelo botão **Single Player Mode+** injetado no rodapé da aba de *Rollable Tables* (`src/modules/hooks/foundry/ui/add-solo-panel-button.js`), por `game.cpr.api.solo.open()` ou `new game.cpr.apps.CPRSinglePlayerApp().render(true)`.
+  - Filtros por categoria, busca em tempo real, rolagem via `RollTable#draw` do compêndio (com fallback `CPRRoll`), botão para abrir a RollTable nativa, toggle de rolagem privada (*Private*), gerador **Quick NPC Profile** (rola Motivação + Agressividade + Competência em 1 clique) e histórico das últimas 8 rolagens.
+  - Layout responsivo (`src/css/apps/single-player.css`) com suporte a tela cheia em mobile (`@media (width <= 48rem)`), totalmente traduzido em `en.json` e `pt-BR.json` (`CPR.solo.*`).
 
-1. **Não começar a codar o redesign/mobile sem confirmar com o usuário** qual das 3 opções acima ele quer adotar (e se quer manter a ficha clássica como padrão ou a nova Companion como padrão).
-2. **Antes de qualquer PR/release**, rodar sempre a suíte completa:
+---
+
+## 5. Orientações para o Próximo Agente
+
+1. **Antes de qualquer PR/release**, rodar sempre a suíte completa:
    ```bash
    npm run test:unit
    npm run lint
    npm run stylelint
-   npx v8r "src/packs/cemk/*/*.yaml"
+   npx v8r "src/packs/cemk/*/*.yaml" "src/packs/spm/tables/*.yaml"
    npm run build
    ```
-3. **Atenção ao `gulp build`:** o task `buildChangelog` reescreve `src/packs/other/changelog/journal.*.yaml`. Antes de commitar, verificar `git status` e restaurar arquivos de changelog não modificados intencionalmente (`git restore src/packs/other/changelog/`).
-4. **Atenção ao cache do Foundry no navegador:** ao orientar o usuário a testar novas versões, lembrar que o navegador pode manter módulos JS da versão anterior em cache (usar `Ctrl + Shift + R` ou DevTools → Network → *Disable cache*).
+2. **Atenção ao `gulp build`:** o task `buildChangelog` reescreve `src/packs/other/changelog/journal.*.yaml`. Antes de commitar, verificar `git status` e restaurar arquivos de changelog não modificados intencionalmente (`git restore src/packs/other/changelog/`).
+3. **Atenção ao cache do Foundry no navegador:** ao orientar o usuário a testar novas versões, lembrar que o navegador pode manter módulos JS da versão anterior em cache (usar `Ctrl + Shift + R` ou DevTools → Network → *Disable cache*).

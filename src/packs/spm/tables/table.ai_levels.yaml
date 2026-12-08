@@ -1,0 +1,109 @@
+_id: 22AY4iwYkyqrVrqn
+_key: '!tables!22AY4iwYkyqrVrqn'
+description: Determine the sophistication and autonomy of an Artificial Intelligence (Single Player Mode+, p. 3).
+displayRoll: true
+flags:
+  cyberpunk-red-blackwall:
+    _migration:
+      current: 51
+      previous: '50'
+folder: null
+formula: 1d10
+img: icons/svg/d20-grey.svg
+name: 'SPM+: Artificial Intelligence Levels'
+ownership:
+  default: 0
+replacement: true
+results:
+  - _id: CN0IpfrpusbQO6UW
+    _key: '!tables.results!22AY4iwYkyqrVrqn.CN0IpfrpusbQO6UW'
+    _stats: {}
+    description: Mindless. Executes its programming without question, and disregards any consequences of so doing.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Mindless. Executes its programming without qu...
+    range:
+      - 1
+      - 1
+    type: text
+    weight: 1
+  - _id: VCZh2HFh1ZGYw5Ks
+    _key: '!tables.results!22AY4iwYkyqrVrqn.VCZh2HFh1ZGYw5Ks'
+    _stats: {}
+    description: Basic functionality. Similar to a small bird or hamster. Can recognize obvious threats and gifts.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Basic functionality. Similar to a small bird ...
+    range:
+      - 2
+      - 2
+    type: text
+    weight: 1
+  - _id: Ow47353SgX1EAERY
+    _key: '!tables.results!22AY4iwYkyqrVrqn.Ow47353SgX1EAERY'
+    _stats: {}
+    description: Dog-level intelligence. Able to make simple decisions on its own.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Dog-level intelligence. Able to make simple d...
+    range:
+      - 3
+      - 4
+    type: text
+    weight: 2
+  - _id: I8NKHXH7CQ7M2eRL
+    _key: '!tables.results!22AY4iwYkyqrVrqn.I8NKHXH7CQ7M2eRL'
+    _stats: {}
+    description: Childlike intelligence with a short attention span. Has a problem working out difficult concepts.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Childlike intelligence with a short attention...
+    range:
+      - 5
+      - 5
+    type: text
+    weight: 1
+  - _id: KPCBDHrIguuzaveh
+    _key: '!tables.results!22AY4iwYkyqrVrqn.KPCBDHrIguuzaveh'
+    _stats: {}
+    description: Adult intelligence. Can operate effectively with a minimum of instructions and take independent actions.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Adult intelligence. Can operate effectively w...
+    range:
+      - 6
+      - 7
+    type: text
+    weight: 2
+  - _id: Z9nQzwPet601S97Q
+    _key: '!tables.results!22AY4iwYkyqrVrqn.Z9nQzwPet601S97Q'
+    _stats: {}
+    description: Advanced intelligence. More intelligent and capable than most humans.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Advanced intelligence. More intelligent and c...
+    range:
+      - 8
+      - 9
+    type: text
+    weight: 2
+  - _id: jFk93JxYLsRdy0Gd
+    _key: '!tables.results!22AY4iwYkyqrVrqn.jFk93JxYLsRdy0Gd'
+    _stats: {}
+    description: Alien intelligence. Absolutely incapable of being understood by humans.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Alien intelligence. Absolutely incapable of b...
+    range:
+      - 10
+      - 10
+    type: text
+    weight: 1
+sort: 0

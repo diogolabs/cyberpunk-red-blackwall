@@ -1,0 +1,96 @@
+_id: Yp8NNYnn5vQvcYZU
+_key: '!tables!Yp8NNYnn5vQvcYZU'
+description: Determine an NPC's overall level of skill and effectiveness (Single Player Mode+, p. 2).
+displayRoll: true
+flags:
+  cyberpunk-red-blackwall:
+    _migration:
+      current: 51
+      previous: '50'
+folder: null
+formula: 1d10
+img: icons/svg/d20-grey.svg
+name: 'SPM+: NPC Competence'
+ownership:
+  default: 0
+replacement: true
+results:
+  - _id: iXfBZ5pU5bVcXKyn
+    _key: '!tables.results!Yp8NNYnn5vQvcYZU.iXfBZ5pU5bVcXKyn'
+    _stats: {}
+    description: Utterly Incompetent
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Utterly Incompetent
+    range:
+      - 1
+      - 2
+    type: text
+    weight: 2
+  - _id: LkVHDmsDymeu2T4W
+    _key: '!tables.results!Yp8NNYnn5vQvcYZU.LkVHDmsDymeu2T4W'
+    _stats: {}
+    description: Mildly Inept
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Mildly Inept
+    range:
+      - 3
+      - 3
+    type: text
+    weight: 1
+  - _id: Fk9YoVziTK42qmBa
+    _key: '!tables.results!Yp8NNYnn5vQvcYZU.Fk9YoVziTK42qmBa'
+    _stats: {}
+    description: Ordinarily Capable
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Ordinarily Capable
+    range:
+      - 4
+      - 6
+    type: text
+    weight: 3
+  - _id: Bl7ObJETtWIc8yPs
+    _key: '!tables.results!Yp8NNYnn5vQvcYZU.Bl7ObJETtWIc8yPs'
+    _stats: {}
+    description: Competent
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Competent
+    range:
+      - 7
+      - 8
+    type: text
+    weight: 2
+  - _id: VJWdl5tP5RXuhpZM
+    _key: '!tables.results!Yp8NNYnn5vQvcYZU.VJWdl5tP5RXuhpZM'
+    _stats: {}
+    description: Very Competent
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Very Competent
+    range:
+      - 9
+      - 9
+    type: text
+    weight: 1
+  - _id: a6BJLSVebZZ4EzVY
+    _key: '!tables.results!Yp8NNYnn5vQvcYZU.a6BJLSVebZZ4EzVY'
+    _stats: {}
+    description: Brilliant
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Brilliant
+    range:
+      - 10
+      - 10
+    type: text
+    weight: 1
+sort: 0

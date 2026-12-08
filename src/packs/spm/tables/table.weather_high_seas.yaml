@@ -1,0 +1,96 @@
+_id: aHUxwpdb3ZW5h4xm
+_key: '!tables!aHUxwpdb3ZW5h4xm'
+description: Maritime weather conditions and hazards during sea travel (Single Player Mode+, p. 4).
+displayRoll: true
+flags:
+  cyberpunk-red-blackwall:
+    _migration:
+      current: 51
+      previous: '50'
+folder: null
+formula: 1d6
+img: icons/svg/d20-grey.svg
+name: 'SPM+: Weather on the High Seas'
+ownership:
+  default: 0
+replacement: true
+results:
+  - _id: qQI0c3WhpodcUuyT
+    _key: '!tables.results!aHUxwpdb3ZW5h4xm.qQI0c3WhpodcUuyT'
+    _stats: {}
+    description: High winds. Keeping the ship on course is difficult.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: High winds. Keeping the ship on course is dif...
+    range:
+      - 1
+      - 1
+    type: text
+    weight: 1
+  - _id: nTF2WagFxx2LOekE
+    _key: '!tables.results!aHUxwpdb3ZW5h4xm.nTF2WagFxx2LOekE'
+    _stats: {}
+    description: Waves and winds. Moving on deck is difficult.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Waves and winds. Moving on deck is difficult.
+    range:
+      - 2
+      - 2
+    type: text
+    weight: 1
+  - _id: uJwIWjUZWDkbavNE
+    _key: '!tables.results!aHUxwpdb3ZW5h4xm.uJwIWjUZWDkbavNE'
+    _stats: {}
+    description: Flash flood. Chances of being swept overboard.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Flash flood. Chances of being swept overboard.
+    range:
+      - 3
+      - 3
+    type: text
+    weight: 1
+  - _id: hozHF31k9g49ydwl
+    _key: '!tables.results!aHUxwpdb3ZW5h4xm.hozHF31k9g49ydwl'
+    _stats: {}
+    description: High water. Water is flooding the hold.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: High water. Water is flooding the hold.
+    range:
+      - 4
+      - 4
+    type: text
+    weight: 1
+  - _id: n8hKgj0jRzkyt3vP
+    _key: '!tables.results!aHUxwpdb3ZW5h4xm.n8hKgj0jRzkyt3vP'
+    _stats: {}
+    description: Waterspout! The crew needs to steer away. The ship might take damage.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Waterspout! The crew needs to steer away. The...
+    range:
+      - 5
+      - 5
+    type: text
+    weight: 1
+  - _id: 0RwLO67HgNByLyyf
+    _key: '!tables.results!aHUxwpdb3ZW5h4xm.0RwLO67HgNByLyyf'
+    _stats: {}
+    description: Clear waters.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Clear waters.
+    range:
+      - 6
+      - 6
+    type: text
+    weight: 1
+sort: 0

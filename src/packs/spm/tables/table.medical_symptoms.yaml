@@ -1,0 +1,96 @@
+_id: fwj8aKurSu786Wq7
+_key: '!tables!fwj8aKurSu786Wq7'
+description: Random physical illness symptoms (Single Player Mode+, p. 6; normalized to 1d6 for the 6 published entries).
+displayRoll: true
+flags:
+  cyberpunk-red-blackwall:
+    _migration:
+      current: 51
+      previous: '50'
+folder: null
+formula: 1d6
+img: icons/svg/d20-grey.svg
+name: 'SPM+: Medical Symptoms'
+ownership:
+  default: 0
+replacement: true
+results:
+  - _id: 43OXlUSJ8ofRYonC
+    _key: '!tables.results!fwj8aKurSu786Wq7.43OXlUSJ8ofRYonC'
+    _stats: {}
+    description: Headache/Dizziness
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Headache/Dizziness
+    range:
+      - 1
+      - 1
+    type: text
+    weight: 1
+  - _id: g5vjnf7yJuXOjp4M
+    _key: '!tables.results!fwj8aKurSu786Wq7.g5vjnf7yJuXOjp4M'
+    _stats: {}
+    description: Fever/Chills
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Fever/Chills
+    range:
+      - 2
+      - 2
+    type: text
+    weight: 1
+  - _id: T7OSQ42202myZqa3
+    _key: '!tables.results!fwj8aKurSu786Wq7.T7OSQ42202myZqa3'
+    _stats: {}
+    description: Sore Throat/Coughing
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Sore Throat/Coughing
+    range:
+      - 3
+      - 3
+    type: text
+    weight: 1
+  - _id: FYbaqmh8VzL7gjrL
+    _key: '!tables.results!fwj8aKurSu786Wq7.FYbaqmh8VzL7gjrL'
+    _stats: {}
+    description: Diarrhea
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Diarrhea
+    range:
+      - 4
+      - 4
+    type: text
+    weight: 1
+  - _id: IxZGv1wn76KIQhB4
+    _key: '!tables.results!fwj8aKurSu786Wq7.IxZGv1wn76KIQhB4'
+    _stats: {}
+    description: Nausea/Vomiting
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Nausea/Vomiting
+    range:
+      - 5
+      - 5
+    type: text
+    weight: 1
+  - _id: lDiYRNi39AW5hOSR
+    _key: '!tables.results!fwj8aKurSu786Wq7.lDiYRNi39AW5hOSR'
+    _stats: {}
+    description: Rash
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Rash
+    range:
+      - 6
+      - 6
+    type: text
+    weight: 1
+sort: 0

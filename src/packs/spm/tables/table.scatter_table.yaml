@@ -1,0 +1,70 @@
+_id: Ny43hcO3aEWMHSF9
+_key: '!tables!Ny43hcO3aEWMHSF9'
+description: Determine where a missed thrown weapon, grenade, or rocket lands relative to its target (Single Player Mode+, p. 5).
+displayRoll: true
+flags:
+  cyberpunk-red-blackwall:
+    _migration:
+      current: 51
+      previous: '50'
+folder: null
+formula: 1d6
+img: icons/svg/d20-grey.svg
+name: 'SPM+: Scatter Table'
+ownership:
+  default: 0
+replacement: true
+results:
+  - _id: TAsp1iSwFxCxW69t
+    _key: '!tables.results!Ny43hcO3aEWMHSF9.TAsp1iSwFxCxW69t'
+    _stats: {}
+    description: Landed short of the target.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Landed short of the target.
+    range:
+      - 1
+      - 2
+    type: text
+    weight: 2
+  - _id: zULyb5gxt0DFNob7
+    _key: '!tables.results!Ny43hcO3aEWMHSF9.zULyb5gxt0DFNob7'
+    _stats: {}
+    description: Landed behind the target.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Landed behind the target.
+    range:
+      - 3
+      - 4
+    type: text
+    weight: 2
+  - _id: K1sNF09xnvtBVyxj
+    _key: '!tables.results!Ny43hcO3aEWMHSF9.K1sNF09xnvtBVyxj'
+    _stats: {}
+    description: Landed to the right of the target.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Landed to the right of the target.
+    range:
+      - 5
+      - 5
+    type: text
+    weight: 1
+  - _id: X6a6xxbPt6sP67ig
+    _key: '!tables.results!Ny43hcO3aEWMHSF9.X6a6xxbPt6sP67ig'
+    _stats: {}
+    description: Landed to the left of the target.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Landed to the left of the target.
+    range:
+      - 6
+      - 6
+    type: text
+    weight: 1
+sort: 0

@@ -1,0 +1,148 @@
+_id: 7QBThle9tYRbiKoV
+_key: '!tables!7QBThle9tYRbiKoV'
+description: Random events and obstacles on the NCART subway or commuter rail (Single Player Mode+, p. 3).
+displayRoll: true
+flags:
+  cyberpunk-red-blackwall:
+    _migration:
+      current: 51
+      previous: '50'
+folder: null
+formula: 1d10
+img: icons/svg/d20-grey.svg
+name: 'SPM+: Encounters on the Subway'
+ownership:
+  default: 0
+replacement: true
+results:
+  - _id: 8CKn6pvucmztEf6b
+    _key: '!tables.results!7QBThle9tYRbiKoV.8CKn6pvucmztEf6b'
+    _stats: {}
+    description: Someone's pissed on the floor, making it slippery.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Someone's pissed on the floor, making it slip...
+    range:
+      - 1
+      - 1
+    type: text
+    weight: 1
+  - _id: 3yAv7tq25Tj6SCoX
+    _key: '!tables.results!7QBThle9tYRbiKoV.3yAv7tq25Tj6SCoX'
+    _stats: {}
+    description: The crowd's particularly thick here, making it difficult to move through the train.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: The crowd's particularly thick here, making i...
+    range:
+      - 2
+      - 2
+    type: text
+    weight: 1
+  - _id: ErQggo23jf4kPH45
+    _key: '!tables.results!7QBThle9tYRbiKoV.ErQggo23jf4kPH45'
+    _stats: {}
+    description: Someone holding a radio cranks up the volume to the ear-splitting max.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Someone holding a radio cranks up the volume ...
+    range:
+      - 3
+      - 3
+    type: text
+    weight: 1
+  - _id: XLp4PaEBIG65addH
+    _key: '!tables.results!7QBThle9tYRbiKoV.XLp4PaEBIG65addH'
+    _stats: {}
+    description: The train rounds a bend, sending the whole car swaying.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: The train rounds a bend, sending the whole ca...
+    range:
+      - 4
+      - 4
+    type: text
+    weight: 1
+  - _id: RtwynSqSSf8IopFE
+    _key: '!tables.results!7QBThle9tYRbiKoV.RtwynSqSSf8IopFE'
+    _stats: {}
+    description: A giant of a choomba has planted themself in the middle of the train and refuses to move. There's no space to slide around.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: A giant of a choomba has planted themself in ...
+    range:
+      - 5
+      - 5
+    type: text
+    weight: 1
+  - _id: DOSetje0JbG8bkPh
+    _key: '!tables.results!7QBThle9tYRbiKoV.DOSetje0JbG8bkPh'
+    _stats: {}
+    description: A teenager is trying to pick a shirt to wear for an upcoming date and asks for the Crew's opinion.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: A teenager is trying to pick a shirt to wear ...
+    range:
+      - 6
+      - 6
+    type: text
+    weight: 1
+  - _id: Kfd02lqscdNLmUU2
+    _key: '!tables.results!7QBThle9tYRbiKoV.Kfd02lqscdNLmUU2'
+    _stats: {}
+    description: A panhandler steps in front of the Edgerunner, asking for money.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: A panhandler steps in front of the Edgerunner...
+    range:
+      - 7
+      - 7
+    type: text
+    weight: 1
+  - _id: moHsY31uMhsYHL6Z
+    _key: '!tables.results!7QBThle9tYRbiKoV.moHsY31uMhsYHL6Z'
+    _stats: {}
+    description: The door between this car and the next is jammed.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: The door between this car and the next is jam...
+    range:
+      - 8
+      - 8
+    type: text
+    weight: 1
+  - _id: sP6a99xgyqhLxMl1
+    _key: '!tables.results!7QBThle9tYRbiKoV.sP6a99xgyqhLxMl1'
+    _stats: {}
+    description: A streetrat exhales a disorienting cloud of some sort of drug into the air just as the Edgerunner passes through.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: A streetrat exhales a disorienting cloud of s...
+    range:
+      - 9
+      - 9
+    type: text
+    weight: 1
+  - _id: TkQm55R43e1f2Qf3
+    _key: '!tables.results!7QBThle9tYRbiKoV.TkQm55R43e1f2Qf3'
+    _stats: {}
+    description: Another passenger tries to slip their hand into an Edgerunner's pocket and steal an item.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Another passenger tries to slip their hand in...
+    range:
+      - 10
+      - 10
+    type: text
+    weight: 1
+sort: 0

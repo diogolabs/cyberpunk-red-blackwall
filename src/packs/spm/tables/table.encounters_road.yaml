@@ -1,0 +1,83 @@
+_id: LYBRBNmng1dO70Yi
+_key: '!tables!LYBRBNmng1dO70Yi'
+description: Travelers and convoys met along highways and the Badlands (Single Player Mode+, p. 4).
+displayRoll: true
+flags:
+  cyberpunk-red-blackwall:
+    _migration:
+      current: 51
+      previous: '50'
+folder: null
+formula: 1d6
+img: icons/svg/d20-grey.svg
+name: 'SPM+: Encounters on the Road'
+ownership:
+  default: 0
+replacement: true
+results:
+  - _id: x7gt1VInhoW5eoOt
+    _key: '!tables.results!LYBRBNmng1dO70Yi.x7gt1VInhoW5eoOt'
+    _stats: {}
+    description: A friendly group traveling from the opposite direction. They're willing to share camp.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: A friendly group traveling from the opposite ...
+    range:
+      - 1
+      - 1
+    type: text
+    weight: 1
+  - _id: sHuG71agyRiCNokj
+    _key: '!tables.results!LYBRBNmng1dO70Yi.sHuG71agyRiCNokj'
+    _stats: {}
+    description: A friendly group traveling in the same direction. They're willing to travel together.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: A friendly group traveling in the same direct...
+    range:
+      - 2
+      - 2
+    type: text
+    weight: 1
+  - _id: vIqnHl9vb0v6GK4b
+    _key: '!tables.results!LYBRBNmng1dO70Yi.vIqnHl9vb0v6GK4b'
+    _stats: {}
+    description: An indifferent group.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: An indifferent group.
+    range:
+      - 3
+      - 4
+    type: text
+    weight: 2
+  - _id: 3PFZVKkfCvrV2lw3
+    _key: '!tables.results!LYBRBNmng1dO70Yi.3PFZVKkfCvrV2lw3'
+    _stats: {}
+    description: A hostile group. They won't make the first move.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: A hostile group. They won't make the first move.
+    range:
+      - 5
+      - 5
+    type: text
+    weight: 1
+  - _id: ZNGBe0iFL1PUQ4td
+    _key: '!tables.results!LYBRBNmng1dO70Yi.ZNGBe0iFL1PUQ4td'
+    _stats: {}
+    description: A hostile group that mistakes the Crew for enemies.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: A hostile group that mistakes the Crew for en...
+    range:
+      - 6
+      - 6
+    type: text
+    weight: 1
+sort: 0

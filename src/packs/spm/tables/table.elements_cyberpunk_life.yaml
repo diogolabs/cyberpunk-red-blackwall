@@ -1,0 +1,148 @@
+_id: VCHP6z6FIWa75AKd
+_key: '!tables!VCHP6z6FIWa75AKd'
+description: Iconic sensory and thematic cues to enrich any Cyberpunk scene (Single Player Mode+, p. 5).
+displayRoll: true
+flags:
+  cyberpunk-red-blackwall:
+    _migration:
+      current: 51
+      previous: '50'
+folder: null
+formula: 1d10
+img: icons/svg/d20-grey.svg
+name: 'SPM+: Elements of Cyberpunk Life'
+ownership:
+  default: 0
+replacement: true
+results:
+  - _id: 3m58E45eKXMAD26l
+    _key: '!tables.results!VCHP6z6FIWa75AKd.3m58E45eKXMAD26l'
+    _stats: {}
+    description: Neon. In Cyberpunk, you can't have too many neon lights.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Neon. In Cyberpunk, you can't have too many n...
+    range:
+      - 1
+      - 1
+    type: text
+    weight: 1
+  - _id: FnejwXVB1eEuSgjY
+    _key: '!tables.results!VCHP6z6FIWa75AKd.FnejwXVB1eEuSgjY'
+    _stats: {}
+    description: Solar panels. On every roof and windowsill, even on car roofs.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Solar panels. On every roof and windowsill, e...
+    range:
+      - 2
+      - 2
+    type: text
+    weight: 1
+  - _id: s78xMB4MpOOeRulv
+    _key: '!tables.results!VCHP6z6FIWa75AKd.s78xMB4MpOOeRulv'
+    _stats: {}
+    description: Steam. Billowing from rooftop vents and rising from grates in the street.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Steam. Billowing from rooftop vents and risin...
+    range:
+      - 3
+      - 3
+    type: text
+    weight: 1
+  - _id: NSNXHJ2VYPWLE1dF
+    _key: '!tables.results!VCHP6z6FIWa75AKd.NSNXHJ2VYPWLE1dF'
+    _stats: {}
+    description: Video Screens. Advertising boards, and computer screens everywhere.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Video Screens. Advertising boards, and comput...
+    range:
+      - 4
+      - 4
+    type: text
+    weight: 1
+  - _id: ERANUhDB8ZEjLB6I
+    _key: '!tables.results!VCHP6z6FIWa75AKd.ERANUhDB8ZEjLB6I'
+    _stats: {}
+    description: Claustrophobia. Taking the form of crowds, sleeping coffins, and traffic.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Claustrophobia. Taking the form of crowds, sl...
+    range:
+      - 5
+      - 5
+    type: text
+    weight: 1
+  - _id: VnRCiBqZtvuXaSNT
+    _key: '!tables.results!VCHP6z6FIWa75AKd.VnRCiBqZtvuXaSNT'
+    _stats: {}
+    description: Internationalism. Everything comes from somewhere; why not somewhere else?
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Internationalism. Everything comes from somew...
+    range:
+      - 6
+      - 6
+    type: text
+    weight: 1
+  - _id: 03G5iSw4efMj2Ii1
+    _key: '!tables.results!VCHP6z6FIWa75AKd.03G5iSw4efMj2Ii1'
+    _stats: {}
+    description: Brand Names. It's a corporate world, and everything is trademarked.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Brand Names. It's a corporate world, and ever...
+    range:
+      - 7
+      - 7
+    type: text
+    weight: 1
+  - _id: 4ioYUxTZNR9HVBT5
+    _key: '!tables.results!VCHP6z6FIWa75AKd.4ioYUxTZNR9HVBT5'
+    _stats: {}
+    description: Squalor. From dirt to grease, rust, or garbage. Cyberpunk ain't tidy.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Squalor. From dirt to grease, rust, or garbag...
+    range:
+      - 8
+      - 8
+    type: text
+    weight: 1
+  - _id: bSzL9KvDsz5nvDj0
+    _key: '!tables.results!VCHP6z6FIWa75AKd.bSzL9KvDsz5nvDj0'
+    _stats: {}
+    description: Hyperactivity. Focused and unfocused energy formed from desperation, always one nanosecond away from lashing out.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Hyperactivity. Focused and unfocused energy f...
+    range:
+      - 9
+      - 9
+    type: text
+    weight: 1
+  - _id: PsHdATvQYyf7x7TQ
+    _key: '!tables.results!VCHP6z6FIWa75AKd.PsHdATvQYyf7x7TQ'
+    _stats: {}
+    description: Technology. "It's the technology, stupid!"
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Technology. "It's the technology, stupid!"
+    range:
+      - 10
+      - 10
+    type: text
+    weight: 1
+sort: 0

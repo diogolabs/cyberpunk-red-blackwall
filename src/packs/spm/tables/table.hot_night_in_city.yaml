@@ -1,0 +1,148 @@
+_id: AuQUU1n0bT6nmbbo
+_key: '!tables!AuQUU1n0bT6nmbbo'
+description: City-wide happenings, unrest, and public spectacles occurring tonight (Single Player Mode+, p. 5).
+displayRoll: true
+flags:
+  cyberpunk-red-blackwall:
+    _migration:
+      current: 51
+      previous: '50'
+folder: null
+formula: 1d10
+img: icons/svg/d20-grey.svg
+name: 'SPM+: A Hot Night in the City'
+ownership:
+  default: 0
+replacement: true
+results:
+  - _id: xspZLtnfEsziX6hi
+    _key: '!tables.results!AuQUU1n0bT6nmbbo.xspZLtnfEsziX6hi'
+    _stats: {}
+    description: Riots, protests, or rants.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Riots, protests, or rants.
+    range:
+      - 1
+      - 1
+    type: text
+    weight: 1
+  - _id: V9J4frUVS3MOLpWK
+    _key: '!tables.results!AuQUU1n0bT6nmbbo.V9J4frUVS3MOLpWK'
+    _stats: {}
+    description: Bad weather. Monsoon? Dust storm?
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Bad weather. Monsoon? Dust storm?
+    range:
+      - 2
+      - 2
+    type: text
+    weight: 1
+  - _id: MB0mH9uQ7tTkq6DV
+    _key: '!tables.results!AuQUU1n0bT6nmbbo.MB0mH9uQ7tTkq6DV'
+    _stats: {}
+    description: Big fires.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Big fires.
+    range:
+      - 3
+      - 3
+    type: text
+    weight: 1
+  - _id: Le4ot0ic3o8us22X
+    _key: '!tables.results!AuQUU1n0bT6nmbbo.Le4ot0ic3o8us22X'
+    _stats: {}
+    description: Parades (Corporate Appreciation Day?).
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Parades (Corporate Appreciation Day?).
+    range:
+      - 4
+      - 4
+    type: text
+    weight: 1
+  - _id: Vv6oGdt5LCWSBCpR
+    _key: '!tables.results!AuQUU1n0bT6nmbbo.Vv6oGdt5LCWSBCpR'
+    _stats: {}
+    description: Power outages and public tech failures.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Power outages and public tech failures.
+    range:
+      - 5
+      - 5
+    type: text
+    weight: 1
+  - _id: 6qFc8No9wIdaLs3x
+    _key: '!tables.results!AuQUU1n0bT6nmbbo.6qFc8No9wIdaLs3x'
+    _stats: {}
+    description: Spontaneous concerts or demonstrations.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Spontaneous concerts or demonstrations.
+    range:
+      - 6
+      - 6
+    type: text
+    weight: 1
+  - _id: XDMleDX0XdRSk6kF
+    _key: '!tables.results!AuQUU1n0bT6nmbbo.XDMleDX0XdRSk6kF'
+    _stats: {}
+    description: Drag races. Usually at night.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Drag races. Usually at night.
+    range:
+      - 7
+      - 7
+    type: text
+    weight: 1
+  - _id: AjUq1Gsd4fr5xJQY
+    _key: '!tables.results!AuQUU1n0bT6nmbbo.AjUq1Gsd4fr5xJQY'
+    _stats: {}
+    description: Gang recruitment drives and raves.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Gang recruitment drives and raves.
+    range:
+      - 8
+      - 8
+    type: text
+    weight: 1
+  - _id: 38kscuXC1isLpl5p
+    _key: '!tables.results!AuQUU1n0bT6nmbbo.38kscuXC1isLpl5p'
+    _stats: {}
+    description: Corporation-sponsored events. Demos of new products or sneak previews.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Corporation-sponsored events. Demos of new pr...
+    range:
+      - 9
+      - 9
+    type: text
+    weight: 1
+  - _id: GaoUAbHk1R43S4Fi
+    _key: '!tables.results!AuQUU1n0bT6nmbbo.GaoUAbHk1R43S4Fi'
+    _stats: {}
+    description: Buskers, barkers, and soap-box orators.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Buskers, barkers, and soap-box orators.
+    range:
+      - 10
+      - 10
+    type: text
+    weight: 1
+sort: 0

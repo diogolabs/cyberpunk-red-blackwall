@@ -1,0 +1,148 @@
+_id: A2ooBl5NiKTkd3WI
+_key: '!tables!A2ooBl5NiKTkd3WI'
+description: Where a bug or surveillance microphone is hidden in a room (Single Player Mode+, p. 4).
+displayRoll: true
+flags:
+  cyberpunk-red-blackwall:
+    _migration:
+      current: 51
+      previous: '50'
+folder: null
+formula: 1d10
+img: icons/svg/d20-grey.svg
+name: 'SPM+: Listening Device Location'
+ownership:
+  default: 0
+replacement: true
+results:
+  - _id: vPAHno6owse7y6Y0
+    _key: '!tables.results!A2ooBl5NiKTkd3WI.vPAHno6owse7y6Y0'
+    _stats: {}
+    description: Behind a picture.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Behind a picture.
+    range:
+      - 1
+      - 1
+    type: text
+    weight: 1
+  - _id: Rkr642wYIwd25ET7
+    _key: '!tables.results!A2ooBl5NiKTkd3WI.Rkr642wYIwd25ET7'
+    _stats: {}
+    description: Under a decorative object.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Under a decorative object.
+    range:
+      - 2
+      - 2
+    type: text
+    weight: 1
+  - _id: 0fq1FoR6Zm1e3fJR
+    _key: '!tables.results!A2ooBl5NiKTkd3WI.0fq1FoR6Zm1e3fJR'
+    _stats: {}
+    description: In an electrical outlet.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: In an electrical outlet.
+    range:
+      - 3
+      - 3
+    type: text
+    weight: 1
+  - _id: ok9AYQfFxFV2iMmm
+    _key: '!tables.results!A2ooBl5NiKTkd3WI.ok9AYQfFxFV2iMmm'
+    _stats: {}
+    description: Under a piece of furniture.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Under a piece of furniture.
+    range:
+      - 4
+      - 4
+    type: text
+    weight: 1
+  - _id: YgoIdKumiflQdqWf
+    _key: '!tables.results!A2ooBl5NiKTkd3WI.YgoIdKumiflQdqWf'
+    _stats: {}
+    description: Attached to the bed.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Attached to the bed.
+    range:
+      - 5
+      - 5
+    type: text
+    weight: 1
+  - _id: 5304y6SNkSkFMhIU
+    _key: '!tables.results!A2ooBl5NiKTkd3WI.5304y6SNkSkFMhIU'
+    _stats: {}
+    description: Behind the toilet.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Behind the toilet.
+    range:
+      - 6
+      - 6
+    type: text
+    weight: 1
+  - _id: BismL7wdL7mtt1Kk
+    _key: '!tables.results!A2ooBl5NiKTkd3WI.BismL7wdL7mtt1Kk'
+    _stats: {}
+    description: On a door frame.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: On a door frame.
+    range:
+      - 7
+      - 7
+    type: text
+    weight: 1
+  - _id: jsMd4yI4ht0jhrCw
+    _key: '!tables.results!A2ooBl5NiKTkd3WI.jsMd4yI4ht0jhrCw'
+    _stats: {}
+    description: Under the sink.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Under the sink.
+    range:
+      - 8
+      - 8
+    type: text
+    weight: 1
+  - _id: hKhSVmMaAZ1X2Prg
+    _key: '!tables.results!A2ooBl5NiKTkd3WI.hKhSVmMaAZ1X2Prg'
+    _stats: {}
+    description: In a shower head.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: In a shower head.
+    range:
+      - 9
+      - 9
+    type: text
+    weight: 1
+  - _id: 6d7BofPxesBOjWAe
+    _key: '!tables.results!A2ooBl5NiKTkd3WI.6d7BofPxesBOjWAe'
+    _stats: {}
+    description: Inside a light fitting.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Inside a light fitting.
+    range:
+      - 10
+      - 10
+    type: text
+    weight: 1
+sort: 0

@@ -1,0 +1,70 @@
+_id: GDb5oZj893uzRrHy
+_key: '!tables!GDb5oZj893uzRrHy'
+description: Randomly determine which part or occupant of a vehicle an NPC attacker aims at (Single Player Mode+, p. 6).
+displayRoll: true
+flags:
+  cyberpunk-red-blackwall:
+    _migration:
+      current: 51
+      previous: '50'
+folder: null
+formula: 1d6
+img: icons/svg/d20-grey.svg
+name: 'SPM+: Attacker''s Aim (Vehicle)'
+ownership:
+  default: 0
+replacement: true
+results:
+  - _id: rWBGjHnq1qZx7dgR
+    _key: '!tables.results!GDb5oZj893uzRrHy.rWBGjHnq1qZx7dgR'
+    _stats: {}
+    description: Vehicle Weak Point
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Vehicle Weak Point
+    range:
+      - 1
+      - 1
+    type: text
+    weight: 1
+  - _id: HjwnMbBnOUQHiEgQ
+    _key: '!tables.results!GDb5oZj893uzRrHy.HjwnMbBnOUQHiEgQ'
+    _stats: {}
+    description: Main Vehicle Body
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Main Vehicle Body
+    range:
+      - 2
+      - 4
+    type: text
+    weight: 3
+  - _id: T8TnHgFKCchWItIU
+    _key: '!tables.results!GDb5oZj893uzRrHy.T8TnHgFKCchWItIU'
+    _stats: {}
+    description: Driver
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Driver
+    range:
+      - 5
+      - 5
+    type: text
+    weight: 1
+  - _id: ujaFbvAyjjcLvz2R
+    _key: '!tables.results!GDb5oZj893uzRrHy.ujaFbvAyjjcLvz2R'
+    _stats: {}
+    description: Passenger
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Passenger
+    range:
+      - 6
+      - 6
+    type: text
+    weight: 1
+sort: 0

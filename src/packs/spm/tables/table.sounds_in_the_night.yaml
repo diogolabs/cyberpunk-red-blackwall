@@ -1,0 +1,148 @@
+_id: AqLkV8ifN4K825Pc
+_key: '!tables!AqLkV8ifN4K825Pc'
+description: Ambient street audio and unexpected commotion after dark in Night City (Single Player Mode+, p. 5).
+displayRoll: true
+flags:
+  cyberpunk-red-blackwall:
+    _migration:
+      current: 51
+      previous: '50'
+folder: null
+formula: 1d10
+img: icons/svg/d20-grey.svg
+name: 'SPM+: Sounds in the Night'
+ownership:
+  default: 0
+replacement: true
+results:
+  - _id: tQ39ad40De6u7wf1
+    _key: '!tables.results!AqLkV8ifN4K825Pc.tQ39ad40De6u7wf1'
+    _stats: {}
+    description: Vroom!!! An AV passed overhead.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Vroom!!! An AV passed overhead.
+    range:
+      - 1
+      - 1
+    type: text
+    weight: 1
+  - _id: H2GBc945E7UAdzme
+    _key: '!tables.results!AqLkV8ifN4K825Pc.H2GBc945E7UAdzme'
+    _stats: {}
+    description: Honk! HONK!!! Screech! Crash! A nearby traffic accident.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Honk! HONK!!! Screech! Crash! A nearby traffi...
+    range:
+      - 2
+      - 2
+    type: text
+    weight: 1
+  - _id: hwVfOk62BgNBenfx
+    _key: '!tables.results!AqLkV8ifN4K825Pc.hwVfOk62BgNBenfx'
+    _stats: {}
+    description: Chitter! Clatter! Alley rats foraging around in some trash cans.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Chitter! Clatter! Alley rats foraging around ...
+    range:
+      - 3
+      - 3
+    type: text
+    weight: 1
+  - _id: 6IdCvRRGUtcZXA6I
+    _key: '!tables.results!AqLkV8ifN4K825Pc.6IdCvRRGUtcZXA6I'
+    _stats: {}
+    description: Bang! Bang! Bang! A drive-by shooting.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Bang! Bang! Bang! A drive-by shooting.
+    range:
+      - 4
+      - 4
+    type: text
+    weight: 1
+  - _id: yknoy5j44Pk21Nz5
+    _key: '!tables.results!AqLkV8ifN4K825Pc.yknoy5j44Pk21Nz5'
+    _stats: {}
+    description: Aaaaaa!!! Someone falling off a building. Pushed? Or did they jump off?
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Aaaaaa!!! Someone falling off a building. Pus...
+    range:
+      - 5
+      - 5
+    type: text
+    weight: 1
+  - _id: Fx3xiMi8cx2KWJz5
+    _key: '!tables.results!AqLkV8ifN4K825Pc.Fx3xiMi8cx2KWJz5'
+    _stats: {}
+    description: Eeek! Help! Help! Someone in distress.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Eeek! Help! Help! Someone in distress.
+    range:
+      - 6
+      - 6
+    type: text
+    weight: 1
+  - _id: JyDfoButf0QI1eRr
+    _key: '!tables.results!AqLkV8ifN4K825Pc.JyDfoButf0QI1eRr'
+    _stats: {}
+    description: '@$*%#&!!! An argument between two street vendors.'
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: '@$*%#&!!! An argument between two street vend...'
+    range:
+      - 7
+      - 7
+    type: text
+    weight: 1
+  - _id: R67Aa9ZgbKqhR4y1
+    _key: '!tables.results!AqLkV8ifN4K825Pc.R67Aa9ZgbKqhR4y1'
+    _stats: {}
+    description: Boom-shaka-laka-boom! A nearby chromer with a suitcase-sized boom box.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Boom-shaka-laka-boom! A nearby chromer with a...
+    range:
+      - 8
+      - 8
+    type: text
+    weight: 1
+  - _id: Xoc7R4Qh5lQhQxHR
+    _key: '!tables.results!AqLkV8ifN4K825Pc.Xoc7R4Qh5lQhQxHR'
+    _stats: {}
+    description: Ahwooo Ahwooo! A police car whizzes by.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Ahwooo Ahwooo! A police car whizzes by.
+    range:
+      - 9
+      - 9
+    type: text
+    weight: 1
+  - _id: PaeZ4esvUYRTKFtI
+    _key: '!tables.results!AqLkV8ifN4K825Pc.PaeZ4esvUYRTKFtI'
+    _stats: {}
+    description: LINK YOUR DRINK! TRITI-FIZZ! A vendit loudly advertises its selection of drinks.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: LINK YOUR DRINK! TRITI-FIZZ! A vendit loudly ...
+    range:
+      - 10
+      - 10
+    type: text
+    weight: 1
+sort: 0

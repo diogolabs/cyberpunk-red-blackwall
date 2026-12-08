@@ -1,0 +1,96 @@
+_id: U3bx2vHUDs02WIEX
+_key: '!tables!U3bx2vHUDs02WIEX'
+description: Cinematic ways a defeated mook or target drops when taken out (Single Player Mode+, p. 5).
+displayRoll: true
+flags:
+  cyberpunk-red-blackwall:
+    _migration:
+      current: 51
+      previous: '50'
+folder: null
+formula: 1d6
+img: icons/svg/d20-grey.svg
+name: 'SPM+: Hollywood Overacting Effects'
+ownership:
+  default: 0
+replacement: true
+results:
+  - _id: 0mrkM3UiTC5CVJKl
+    _key: '!tables.results!U3bx2vHUDs02WIEX.0mrkM3UiTC5CVJKl'
+    _stats: {}
+    description: Target screams, windmills arms, and falls.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Target screams, windmills arms, and falls.
+    range:
+      - 1
+      - 1
+    type: text
+    weight: 1
+  - _id: ekuyxVaKK3R642Ks
+    _key: '!tables.results!U3bx2vHUDs02WIEX.ekuyxVaKK3R642Ks'
+    _stats: {}
+    description: Target crumples like a rag doll.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Target crumples like a rag doll.
+    range:
+      - 2
+      - 2
+    type: text
+    weight: 1
+  - _id: JZUFSNYqX3TcIFoX
+    _key: '!tables.results!U3bx2vHUDs02WIEX.JZUFSNYqX3TcIFoX'
+    _stats: {}
+    description: Target spins around in place and falls.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Target spins around in place and falls.
+    range:
+      - 3
+      - 3
+    type: text
+    weight: 1
+  - _id: 5W6kaivLtx4ezUWE
+    _key: '!tables.results!U3bx2vHUDs02WIEX.5W6kaivLtx4ezUWE'
+    _stats: {}
+    description: Target clutches wound, staggers, and falls.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Target clutches wound, staggers, and falls.
+    range:
+      - 4
+      - 4
+    type: text
+    weight: 1
+  - _id: 0C6yk28073zx7K5i
+    _key: '!tables.results!U3bx2vHUDs02WIEX.0C6yk28073zx7K5i'
+    _stats: {}
+    description: Target stares stupidly at wound, then falls.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Target stares stupidly at wound, then falls.
+    range:
+      - 5
+      - 5
+    type: text
+    weight: 1
+  - _id: UqIAR0irLPGHzE0M
+    _key: '!tables.results!U3bx2vHUDs02WIEX.UqIAR0irLPGHzE0M'
+    _stats: {}
+    description: Target slumps to the ground, moaning.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Target slumps to the ground, moaning.
+    range:
+      - 6
+      - 6
+    type: text
+    weight: 1
+sort: 0

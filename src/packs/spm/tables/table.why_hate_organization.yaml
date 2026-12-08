@@ -1,0 +1,96 @@
+_id: 1CqGeOCZEP2rdl6S
+_key: '!tables!1CqGeOCZEP2rdl6S'
+description: Determine why a Character holds a grudge against a Corporation, gang, or faction (Single Player Mode+, p. 2).
+displayRoll: true
+flags:
+  cyberpunk-red-blackwall:
+    _migration:
+      current: 51
+      previous: '50'
+folder: null
+formula: 1d6
+img: icons/svg/d20-grey.svg
+name: 'SPM+: Why Do They Hate the Organization?'
+ownership:
+  default: 0
+replacement: true
+results:
+  - _id: 71TxcQoYR0Tlk9SJ
+    _key: '!tables.results!1CqGeOCZEP2rdl6S.71TxcQoYR0Tlk9SJ'
+    _stats: {}
+    description: The organization is responsible for the death of a loved one.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: The organization is responsible for the death...
+    range:
+      - 1
+      - 1
+    type: text
+    weight: 1
+  - _id: m2BJJiSASzNeah0d
+    _key: '!tables.results!1CqGeOCZEP2rdl6S.m2BJJiSASzNeah0d'
+    _stats: {}
+    description: The organization defaulted on a deal.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: The organization defaulted on a deal.
+    range:
+      - 2
+      - 2
+    type: text
+    weight: 1
+  - _id: dliYM3INOCOYqLCF
+    _key: '!tables.results!1CqGeOCZEP2rdl6S.dliYM3INOCOYqLCF'
+    _stats: {}
+    description: The organization tried to kill the Character in the past.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: The organization tried to kill the Character ...
+    range:
+      - 3
+      - 3
+    type: text
+    weight: 1
+  - _id: dyHn20I7Bd0gZPQt
+    _key: '!tables.results!1CqGeOCZEP2rdl6S.dyHn20I7Bd0gZPQt'
+    _stats: {}
+    description: They crossed the organization in the past, and the organization has been hassling them ever since.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: They crossed the organization in the past, an...
+    range:
+      - 4
+      - 4
+    type: text
+    weight: 1
+  - _id: H9tWtphPsYlND6h9
+    _key: '!tables.results!1CqGeOCZEP2rdl6S.H9tWtphPsYlND6h9'
+    _stats: {}
+    description: Faulty equipment manufactured/sold/provided by the organization caused the injury or death of a loved one.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Faulty equipment manufactured/sold/provided b...
+    range:
+      - 5
+      - 5
+    type: text
+    weight: 1
+  - _id: iZOFaHNFB0ptE6qp
+    _key: '!tables.results!1CqGeOCZEP2rdl6S.iZOFaHNFB0ptE6qp'
+    _stats: {}
+    description: Character was affiliated with a group absorbed or destroyed by the organization.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Character was affiliated with a group absorbe...
+    range:
+      - 6
+      - 6
+    type: text
+    weight: 1
+sort: 0

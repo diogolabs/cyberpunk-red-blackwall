@@ -1,0 +1,96 @@
+_id: CurG6c9azg5UVROE
+_key: '!tables!CurG6c9azg5UVROE'
+description: Possible post-op complications following risky or back-alley surgery (Single Player Mode+, p. 6).
+displayRoll: true
+flags:
+  cyberpunk-red-blackwall:
+    _migration:
+      current: 51
+      previous: '50'
+folder: null
+formula: 1d10
+img: icons/svg/d20-grey.svg
+name: 'SPM+: Surgical Complications'
+ownership:
+  default: 0
+replacement: true
+results:
+  - _id: mBlyrH0aiVQufBRR
+    _key: '!tables.results!CurG6c9azg5UVROE.mBlyrH0aiVQufBRR'
+    _stats: {}
+    description: None.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: None.
+    range:
+      - 1
+      - 5
+    type: text
+    weight: 5
+  - _id: E4H5SeEOBLmsdfpV
+    _key: '!tables.results!CurG6c9azg5UVROE.E4H5SeEOBLmsdfpV'
+    _stats: {}
+    description: Infection. Recovery requires 1 day of rest.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Infection. Recovery requires 1 day of rest.
+    range:
+      - 6
+      - 6
+    type: text
+    weight: 1
+  - _id: ZFZLoznA9VRyY683
+    _key: '!tables.results!CurG6c9azg5UVROE.ZFZLoznA9VRyY683'
+    _stats: {}
+    description: Scarring on the body.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Scarring on the body.
+    range:
+      - 7
+      - 7
+    type: text
+    weight: 1
+  - _id: EX8dp6prr3QftNFn
+    _key: '!tables.results!CurG6c9azg5UVROE.EX8dp6prr3QftNFn'
+    _stats: {}
+    description: In a coma for 1d6 days.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: In a coma for 1d6 days.
+    range:
+      - 8
+      - 8
+    type: text
+    weight: 1
+  - _id: jTua5tz1mfiS0ah4
+    _key: '!tables.results!CurG6c9azg5UVROE.jTua5tz1mfiS0ah4'
+    _stats: {}
+    description: Damage. Reduce a STAT by 1 for 1d6 days.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Damage. Reduce a STAT by 1 for 1d6 days.
+    range:
+      - 9
+      - 9
+    type: text
+    weight: 1
+  - _id: mrQrG28MB8uNMRmb
+    _key: '!tables.results!CurG6c9azg5UVROE.mrQrG28MB8uNMRmb'
+    _stats: {}
+    description: Potential drug addiction. Pick a drug.
+    drawn: false
+    flags: {}
+    img: icons/svg/d20-black.svg
+    name: Potential drug addiction. Pick a drug.
+    range:
+      - 10
+      - 10
+    type: text
+    weight: 1
+sort: 0
